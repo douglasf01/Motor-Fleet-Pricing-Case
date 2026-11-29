@@ -1,0 +1,18 @@
+# The case data belongs to the company and is not published
+*.xlsx
+*.zip
+
+# Textbook PDFs used while working on the case are copyrighted
+sources/
+
+# Python
+.venv/
+__pycache__/
+
+# LaTeX build files
+*.aux
+*.log
+*.out
+*.fls
+*.fdb_latexmk
+*.synctex.gz

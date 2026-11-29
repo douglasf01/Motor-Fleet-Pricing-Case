@@ -1,0 +1,684 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{amsmath}
+\usepackage{booktabs}
+\usepackage{caption}
+\usepackage{float}
+\usepackage{graphicx}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{xcolor}
+\usepackage[colorlinks=true, allcolors=blue!50!black]{hyperref}
+
+\hypersetup{pdftitle={Pricing a Motor Fleet for 2026},
+            pdfsubject={Case Protector Analyst 2026},
+            pdfauthor={Douglas Fernstedt}}
+
+% Link to an assumption in Section 3, for example \as{A3}.
+\newcommand{\as}[1]{\hyperref[as:#1]{#1}}
+
+\DeclareMathOperator{\Var}{Var}
+
+% Paragraphs: no indent, a small gap between them.
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.6em}
+
+% Headings: the default space around them, less the paragraph gap that would
+% otherwise be added on top.
+\titlespacing*{\section}{0pt}{1.6em plus 0.4em minus 0.2em}{0.4em}
+\titlespacing*{\subsection}{0pt}{1.1em plus 0.3em minus 0.2em}{0.2em}
+
+% Lists: tighter than the default, which adds the paragraph gap twice.
+\setlist{topsep=0.2em, partopsep=0pt, parsep=0.2em, itemsep=0.25em}
+\setlist[description]{leftmargin=2.2em, labelindent=0pt, itemsep=0.4em}
+
+% Tables: caption above the table, in a smaller size with a bold label.
+\captionsetup{font=small, labelfont=bf, labelsep=period,
+              justification=justified, singlelinecheck=false}
+\captionsetup[table]{position=top, skip=0.6em}
+% Keep the line that introduces a list on the same page as the list.
+\makeatletter
+\@beginparpenalty=10000
+\makeatother
+
+% Tables are placed exactly where they are written (the [H] option), so each
+% one stays next to the text that discusses it.
+\setlength{\intextsep}{1.0em plus 0.3em minus 0.2em}
+
+% Do not stretch the spacing to fill a page that ends early.
+\raggedbottom
+
+\begin{document}
+
+{\LARGE\bfseries Pricing a Motor Fleet for 2026\par}
+\vspace{0.4em}
+{\large Case Protector Analyst 2026\hfill Douglas Fernstedt, November 2026\par}
+\vspace{0.5em}
+\hrule
+\vspace{0.5em}
+
+% ---------------------------------------------------------------
+\section{Summary}
+
+\begin{enumerate}
+  \item \textbf{Number of claims in 2026:} about 36 reported claims, of
+        which 18 are expected to lead to a payment. The 95\% range is about
+        21 to 50 claims.
+  \item \textbf{Claim cost in 2026:} about 261,000 SEK.
+        The standard error of this estimate is 68,000 SEK, or 26\%.
+        With the random variation of a single year added, the standard
+        deviation of the actual cost is 116,000 SEK.
+  \item \textbf{Premium:} 400,000 SEK.
+        The expected margin is 139,000 SEK (loss ratio 65\%), with a loss in
+        about one year in eight. It is 11\% below the nearest competitor.
+  \item \textbf{Inflation:} yes. Historical claim amounts are moved to the 2026 price level.
+        This raises the expected claim cost by 8\%.
+\end{enumerate}
+
+The model is deliberately simple. The data has no rating factors, so a larger
+model would give the same expected values. The effort is spent on the
+assumptions and on measuring the uncertainty.
+
+% ---------------------------------------------------------------
+\section{Data}
+
+The case gives four years of claims for one fleet.
+Table~\ref{tab:data} is built from the 68 individual claims in the second tab.
+
+\begin{table}[H]
+\centering
+\caption{Claims and exposure by year. Vehicles is the exposure in vehicle
+years (\protect\as{A1}). Claims includes the nil claims, which are claims with
+zero cost. Claim cost is in the prices of the claim year, before any
+adjustment for inflation. The last two columns are claims and claim cost
+divided by vehicles, in every row including the total.}
+\label{tab:data}
+\begin{tabular}{lrrrrrr}
+\toprule
+Year & Vehicles & Claims & Nil claims & Claim cost & Claims per & Cost per \\
+     &          &        &            & (SEK)      & vehicle    & vehicle (SEK) \\
+\midrule
+2022 & 1   & 1  & 0  & 11,586  & 1.00 & 11,586 \\
+2023 & 2   & 2  & 0  & 16,417  & 1.00 & 8,208  \\
+2024 & 87  & 31 & 17 & 217,901 & 0.36 & 2,505  \\
+2025 & 100 & 34 & 17 & 211,863 & 0.34 & 2,119  \\
+\midrule
+Total & 190 & 68 & 34 & 457,767 & 0.36 & 2,409 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Five observations shape the analysis.
+
+\begin{enumerate}
+  \item \textbf{The early years are very small.}
+        The years 2022 and 2023 make up only 3 of the 190 vehicle years in the data.
+        A frequency of 1.00 from one or two vehicles says very little.
+  \item \textbf{Half of the claims are nil claims.}
+        34 of the 68 claims have zero cost.
+        The case sheet counts them as claims, so this report does the same.
+  \item \textbf{The claim amounts are right skewed.}
+        Most claims are small and a few are large. Among the 34 paid claims
+        the mean is 13,464 SEK and the median is 8,983 SEK.
+        Across all four years, the five largest of the 68 claims make up about
+        half of the total cost.
+  \item \textbf{Some amounts repeat.}
+        Eight claims in 2025 share three amounts: 14,173.93 SEK three times,
+        9,841.69 SEK three times and 4,303.17 SEK twice.
+        They look like case reserves \cite[p.~3]{wm} and not like final payments.
+        The case says the years are fully run off, so the amounts are used as given.
+  \item \textbf{Inflation cannot be seen in the data.}
+        The average claim fell from 7,029 SEK in 2024 to 6,231 SEK in 2025,
+        where the 5\% inflation given by the case would suggest a rise. With
+        this few claims that says nothing either way. It is not a reason to
+        leave inflation out (question 4).
+\end{enumerate}
+
+% ---------------------------------------------------------------
+\section{Assumptions}
+
+The assumptions are split into two lists: those given by the case and those
+made in this report.
+
+\subsection{Given by the case}
+
+The case states four conditions. They are used as given.
+
+\begin{description}
+  \item[G1. Run-off.]\phantomsection\label{as:G1}
+        The accident years are fully run off (closed). The claim amounts are
+        final. No development of open claims and no allowance for late
+        reported claims is needed.
+
+  \item[G2. Inflation.]\phantomsection\label{as:G2}
+        The annual inflation rate is 5\%.
+
+  \item[G3. Costs.]\phantomsection\label{as:G3}
+        The operating and administrative cost is zero.
+
+  \item[G4. Fleet size.]\phantomsection\label{as:G4}
+        There will be 100 vehicles in 2026.
+\end{description}
+
+The case also states that the nearest competitor offers 450,000 SEK for the
+100 vehicles. This is used as information in the premium decision.
+
+\subsection{Made in this report}
+
+Each assumption is listed with the reason for it.
+
+\begin{description}
+  \item[A1. Exposure.]\phantomsection\label{as:A1}
+        The exposure \cite[p.~6]{oj} is measured in vehicle years. The case
+        does not state whether its vehicle count is earned or in-force exposure
+        \cite[p.~2]{wm}. It is taken as earned exposure, so each vehicle is
+        insured for the full year. Claims occur in every month of 2024 and
+        2025, which is consistent with this. The 100 vehicles in 2026 are likewise
+        taken as insured for the full year.
+
+  \item[A2. Claim events.]\phantomsection\label{as:A2}
+        The case does not say whether a claim can involve more than one
+        vehicle. Each row in the claims tab is taken as one claim event, and
+        its cost as the full amount paid for that event. The number of claims
+        and the uncertainty figures rely on this. The expected claim cost
+        does not, because it is the total claim cost divided by the exposure.
+
+  \item[A3. Independence.]\phantomsection\label{as:A3}
+        Claims are independent between vehicles and between time periods.
+        These are the first two basic assumptions in \cite[pp.~6 to 7]{oj}.
+        Claims are also assumed not to cluster, so one event does not give
+        several claims at once \cite[p.~18]{oj}.
+        The assumption could be violated by a collision between two vehicles
+        in the fleet, which gives two claims that depend on each other. The
+        effect of neglecting this should be small \cite[p.~7]{oj}. The data
+        gives no cause for a claim, so this cannot be checked directly. The
+        dates show no sign of it: only two dates have more than one claim,
+        and those four claims are all nil claims.
+
+  \item[A4. Homogeneity.]\phantomsection\label{as:A4}
+        All vehicle years have the same claim distribution, apart from the price
+        level (inflation). This is the third basic assumption in \cite[pp.~7 to 8]{oj}.
+        The case gives no information on what could change the risk.
+        Examples of what is assumed to stay unchanged in 2026 are the type of
+        vehicles, their use, the cover and the deductible.
+
+  \item[A5. Claims inflation.]\phantomsection\label{as:A5}
+        The case does not say which prices the 5\% refers to. It is taken as
+        the rise in claim costs. The claim amounts in the data are assumed to
+        be unadjusted for inflation.
+
+        Homogeneity (\as{A4}) also means homogeneity over time. Inflation breaks
+        this, because prices were lower in the earlier years. The remedy is to
+        recalculate the claim amounts to one price level
+        \cite[pp.~7 to 8]{oj}. Each claim is therefore raised by 5\% for
+        every year between its own year and 2026 \cite[pp.~109 and 113]{wm}.
+        All four years are then on the 2026 price level.
+
+  \item[A6. Other costs and income.]\phantomsection\label{as:A6}
+        The zero cost in \as{G3} is read to include claims handling. Reinsurance
+        and investment income are left out.
+
+  \item[A7. Years used.]\phantomsection\label{as:A7}
+        All four years are used and none is removed. Three totals are taken
+        over the four years: the number of claims, the claim cost at the
+        2026 price level, and the vehicle years. The frequency and the
+        severity are calculated from these totals. Every vehicle year and
+        every claim therefore counts the same, whichever year it comes from. The effect of this choice is shown in Section~\ref{sec:sens}.
+\end{description}
+
+% ---------------------------------------------------------------
+\section{Model}
+
+\subsection{Choice of model}
+\label{sec:why}
+
+The standard model in insurance pricing is the generalized linear model
+(GLM) \cite[p.~vii]{oj}. It estimates how the claim cost depends on rating
+factors, for example the type of vehicle \cite[pp.~2 and 15]{oj}.
+The case data has one fleet and no rating factors. The vehicles may well
+differ, but the data does not show it, so there are no groups to compare.
+
+A GLM could still be fitted, with a Poisson distribution for the number of
+claims and a gamma distribution for the claim amounts, weighted by the
+exposure and by the number of claims \cite[pp.~18 and 20]{oj}. It would
+give the same
+expected values as the plain averages used below. With a single rating
+factor, a GLM returns the plain average of each class, whatever distribution
+and link function are chosen \cite[p.~29]{glm}. With no rating factors it
+returns the overall average.
+
+The two approaches would differ only in the uncertainty. The GLM describes
+the claim amounts with a fitted gamma distribution. This report uses the
+observed amounts directly and assumes nothing about their shape. The Poisson
+distribution for the number of claims is needed, and it follows from \as{A3}
+and \as{A4}. The gamma distribution does not follow from anything already
+assumed, and 34 paid claims are too few to check it well. The simpler model
+is therefore chosen.
+
+Neither approach helps with the small amount of data. The estimates of a GLM
+take no account of how few claims they are based on \cite[p.~28]{glm}, and
+the plain averages have the same weakness. This report deals with it
+separately, by measuring the uncertainty of the estimates and adding a margin
+to the premium (Section~\ref{sec:results}).
+
+What remains is the split of the total claim cost into frequency and severity
+\cite[p.~4]{oj}:
+\begin{equation}
+  \text{total claim cost} = \text{exposure} \times \text{frequency} \times \text{severity}.
+  \label{eq:cost}
+\end{equation}
+
+\subsection{Definition}
+
+Let $w$ be the exposure in vehicle years. The number of claims $N$ and the
+total claim cost $S$ are
+\[
+  N \sim \text{Poisson}(w\lambda), \qquad S = X_1 + X_2 + \dots + X_N .
+\]
+Here $\lambda$ is the frequency, the expected number of claims per vehicle
+year, and $X_1, X_2, \dots$ are the claim amounts at the 2026 price level.
+The claim amounts are independent of each other and of $N$. Their mean $\mu$
+is the severity.
+The Poisson distribution is the standard choice for the number of claims.
+Under assumptions \as{A3} and \as{A4} the claims arrive as a Poisson process, so the
+number of claims in a year is Poisson distributed \cite[p.~18]{oj}.
+
+Two results follow from the model.
+\begin{equation}
+  E[S] = w\lambda\mu, \qquad \Var[S] = w\lambda\,E[X^2].
+  \label{eq:moments}
+\end{equation}
+The first result, $E[S] = w\lambda\mu$, is \eqref{eq:cost} written in
+symbols: $w$ is the exposure, $\lambda$ the frequency and $\mu$
+the severity.
+
+They are derived as follows. Let $\sigma^2$ be the variance of a claim amount.
+Given $N$, the sum $S$ has mean $N\mu$ and variance $N\sigma^2$, so
+$E[S] = E[N\mu] = w\lambda\mu$. The variance is the expected conditional
+variance plus the variance of the conditional mean:
+\[
+  \Var[S] = E[N\sigma^2] + \Var[N\mu]
+               = w\lambda\sigma^2 + w\lambda\mu^2
+               = w\lambda\,E[X^2].
+\]
+The last two steps use that a Poisson variable has variance equal to its mean,
+and that $E[X^2] = \sigma^2 + \mu^2$. This is the standard variance of a
+compound Poisson sum.
+
+No distribution is fitted to the claim amounts. The 68 observed amounts are
+used directly, for the reasons given in Section~\ref{sec:why}.
+
+\subsection{Estimation}
+
+Let $n_t$ be the number of claims and $w_t$ the exposure in year $t$.
+A claim of $c$ SEK in year $t$ is moved to the 2026 price level by
+\[
+  x = c \times 1.05^{\,2026 - t}.
+\]
+The estimates are
+\begin{equation}
+  \hat\lambda = \frac{\sum_t n_t}{\sum_t w_t}, \qquad
+  \hat\mu = \frac{\sum_i x_i}{\sum_t n_t},
+  \label{eq:est}
+\end{equation}
+where the sum over $i$ runs over all 68 claims. The first estimate,
+$\hat\lambda$, is the frequency. It is total claims divided by total
+exposure, and not the average of the four yearly frequencies. This is how
+the four years are used together in \as{A7}. The second estimate,
+$\hat\mu$, is the severity. It is the total claim cost at the 2026 price
+level divided by the number of claims.
+
+Nil claims are included in both $\hat\lambda$ and $\hat\mu$. They could instead be
+left out of both, which halves the frequency and doubles the severity.
+The expected claim cost is the same either way, because it depends only on
+their product. Expected number of claims does depend on the choice: 36
+if nil claims are counted and 18 if they are not. Both figures are given in
+the answer to question 1.
+What matters is to treat nil claims the same way in both estimates
+\cite[p.~4]{oj}.
+
+Large claims are not capped. Capping protects the estimates for individual
+groups from a few extreme claims \cite[pp.~63 to 64]{oj}. With no rating
+factors there is only the overall level, and capping and adding the excess
+back leaves it unchanged.
+
+The main numbers in this report are produced by the Python script \texttt{analysis.py}.
+
+% ---------------------------------------------------------------
+\section{Results}
+\label{sec:results}
+
+\subsection{Question 1: number of claims in 2026}
+\label{sec:q1}
+
+The frequency is estimated from all four years and applied to the 100
+vehicles in 2026.
+\[
+  \hat\lambda = \frac{68}{190} = 0.358, \qquad
+  \widehat{E}[N_{2026}] = 100\,\hat\lambda = 100 \times 0.358 = 35.8 .
+\]
+
+About 36 claims are expected. Half of the historical claims are nil claims,
+so 18 of the 36 are expected to be paid claims. By homogeneity (\as{A4}),
+the share of nil claims is the same in 2026.
+
+This estimate has two sources of uncertainty.
+
+\begin{itemize}
+  \item \textbf{Estimation error.} The estimate rests on 68 historical
+        claims. A Poisson count has variance equal to its mean, so the
+        standard deviation of the 68 is estimated by $\sqrt{68}$. The
+        standard error of the estimate is $100 \times \sqrt{68}/190 = 4.3$
+        claims.
+  \item \textbf{Random variation.} Even if the expected number were known
+        exactly, the actual number in a single year would vary around it.
+        Taking the expected number as 35.8, the standard deviation of a
+        Poisson count is $\sqrt{35.8} = 6.0$ claims.
+\end{itemize}
+
+The first source comes from the history and the second from 2026, so by \as{A3}
+they are independent and their variances add. Together they give a standard
+deviation of $\sqrt{4.3^2 + 6.0^2} = 7.4$ claims. The number of
+claims in 2026 is the sum of the claims of 100 independent vehicles. By the
+central limit theorem such a sum is approximately normally distributed
+\cite[p.~210]{ross}, and a common rule of thumb is that 30 terms are enough
+\cite[p.~218]{ross}. For a normal distribution, 95\% of the outcomes lie within
+1.96 standard deviations of the centre: $35.8 \pm 1.96 \times 7.4$, a range
+of about 21 to 50 claims.
+
+\subsection{Question 2: claim cost in 2026}
+\label{sec:q2}
+
+The claim cost of each year is first moved to the 2026 price level
+(Table~\ref{tab:index}).
+
+\begin{table}[H]
+\centering
+\caption{Claim cost moved to the 2026 price level. The inflation factor is
+5\% per year from the claim year to 2026 (\protect\as{A5}). The last column
+is the claim cost multiplied by the factor. Its total, 495,780 SEK, is the
+claim cost used in the estimates below.}
+\label{tab:index}
+\begin{tabular}{lrrr}
+\toprule
+Year & Claim cost (SEK) & Inflation factor & Cost at 2026 price level (SEK) \\
+\midrule
+2022 & 11,586  & $1.05^4 = 1.2155$ & 14,083  \\
+2023 & 16,417  & $1.05^3 = 1.1576$ & 19,005  \\
+2024 & 217,901 & $1.05^2 = 1.1025$ & 240,236 \\
+2025 & 211,863 & $1.05^1 = 1.0500$ & 222,456 \\
+\midrule
+Total & 457,767 & & 495,780 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\[
+  \hat\mu = \frac{495{,}780}{68} = 7{,}291 \text{ SEK}, \qquad
+  \widehat{E}[S_{2026}] = 100\,\hat\lambda\,\hat\mu
+    = 100 \times \frac{68}{190} \times \frac{495{,}780}{68} = 260{,}937 \text{ SEK}.
+\]
+
+This is \eqref{eq:cost} with the estimates \eqref{eq:est} and an exposure
+of 100 vehicle years. The expected claim cost is about 261,000 SEK, or 2,609
+SEK per vehicle.
+The number of claims cancels, so the expected claim cost does not depend
+on how the claims are counted (\as{A2}).
+
+The same two sources of uncertainty apply.
+
+\begin{itemize}
+  \item \textbf{Estimation error.} By \eqref{eq:moments} the variance of the
+        historical total claim cost is $190\,\lambda\,E[X^2]$. Replacing
+        $190\,\lambda$ by the 68 claims and $E[X^2]$ by $\sum_i x_i^2/68$
+        gives $\sum_i x_i^2$. The standard error of the estimate is about
+        68,000 SEK, or 26\%:
+        \[ 100 \times \sqrt{\textstyle\sum_i x_i^2}\,/\,190 = 67{,}844 \text{ SEK}. \]
+  \item \textbf{Random variation.} As for the number of claims, the cost
+        in a single year varies around its expected value. By
+        \eqref{eq:moments} with
+        $w = 100$ and the same replacements, its standard deviation is about
+        94,000 SEK:
+        \[ \sqrt{100 \times \hat\lambda \times \textstyle\sum_i x_i^2 / 68} = 93{,}517 \text{ SEK}. \]
+\end{itemize}
+
+The two variances add in the same way as in Section~\ref{sec:q1}. Together they give a standard
+deviation of about 116,000 SEK ($\sqrt{68^2 + 94^2} \approx 116$, in
+thousands).
+
+The distribution of the cost is skewed, so a simulation is used for the
+percentiles. The method is the bootstrap \cite[pp.~623 to 625]{ross}: the
+observed claims stand in for the unknown claim distribution, and new data is
+drawn from them. It has two steps and is repeated 100,000 times.
+\begin{enumerate}
+  \item Draw a new history: a new number of claims from a Poisson distribution
+        with mean 68, and that many claims drawn at random from the 68 observed claims.
+        This reflects the estimation error.
+  \item Simulate 2026 from that history: a Poisson number of claims for 100
+        vehicles, with claim amounts drawn from the same history.
+        This reflects the random variation.
+\end{enumerate}
+The percentiles of the simulated cost are in Table~\ref{tab:pct}.
+
+\begin{table}[H]
+\centering
+\caption{Percentiles of the claim cost in 2026, from the 100,000 simulated
+years. The simulation includes both the estimation error and the random
+variation. A percentile is the cost that is not exceeded in that share of
+the years: in 90\% of the years the cost is at most 415,000 SEK. The 50\%
+percentile, the median, is below the expected 261,000 SEK because the
+distribution is right skewed.}
+\label{tab:pct}
+\begin{tabular}{lrrrr}
+\toprule
+Percentile & 50\% & 75\% & 90\% & 95\% \\
+\midrule
+Claim cost 2026 (SEK) & 244,000 & 328,000 & 415,000 & 473,000 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Question 3: premium}
+
+The premium must cover the expected claim cost, the other costs and a margin
+for risk and profit \cite[p.~141]{wm}. The other costs are zero by \as{G3} and \as{A6}, so
+\[
+  \text{premium} = \text{expected claim cost} + \text{margin}.
+\]
+
+The margin has to be chosen. The choice rests on three considerations.
+
+\begin{itemize}
+  \item \textbf{The estimate is uncertain.} The standard error of the
+        expected claim cost is 26\% (Section~\ref{sec:q2}). A common standard
+        says that claims data can be relied on alone once it holds 1,082
+        claims, enough for the claim count to be within 5\% of its expected
+        value with 90\% probability \cite[pp.~217 to 218]{wm}. The fleet has
+        68 claims, about 6\% of that.
+  \item \textbf{The competitor asks 450,000 SEK.} A competitor price also
+        carries information about the risk when our own data is thin
+        \cite[p.~231]{wm}. It is well above our estimate. This may be a business
+        opportunity, but it may also mean that the competitor expects higher
+        claims than we do. We cannot tell which, because their price includes
+        their costs and margin and their expected claim cost is not known.
+  \item \textbf{The premium should be above the 75th percentile.}
+        At 328,000 SEK the claims would exceed the premium in one year out
+        of four.
+\end{itemize}
+
+Table~\ref{tab:premium} shows the expected loss ratio and the risk of a loss
+for a range of premiums.
+
+\begin{table}[H]
+\centering
+\caption{Premium levels. The loss ratio is the expected claim cost of
+260,937 SEK divided by the premium. The probability is the share of
+simulated years in which the claim cost exceeds the premium, from the same
+simulation as Table~\ref{tab:pct}. The recommended premium is in bold.}
+\label{tab:premium}
+\begin{tabular}{rrr}
+\toprule
+Premium (SEK) & Expected loss ratio & Probability that claims \\
+              &                     & exceed the premium \\
+\midrule
+300,000 & 87\% & 32\% \\
+330,000 & 79\% & 25\% \\
+375,000 & 70\% & 16\% \\
+\textbf{400,000} & \textbf{65\%} & \textbf{12\%} \\
+425,000 & 61\% & 9\% \\
+450,000 & 58\% & 7\% \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\textbf{Recommended premium: 400,000 SEK}, or 4,000 SEK per vehicle.
+
+\begin{itemize}
+  \item The expected margin is 139,000 SEK, about 1.2 times the standard
+        deviation of the claim cost (116,000 SEK).
+  \item The premium is close to the expected claim cost plus two standard
+        errors of the estimate: $260{,}937 + 2 \times 67{,}844 = 396{,}625$
+        SEK. It therefore holds even if the true expected cost is well above
+        our estimate.
+  \item The claims exceed the premium in about one year out of eight
+        (Figure~\ref{fig:sim}).
+\end{itemize}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.95\textwidth]{plots/simulated_cost.png}
+\caption{The simulated claim cost in 2026, from the same simulation as
+Table~\ref{tab:pct}, with the expected claim cost, the recommended premium
+and the competitor price. The claim cost exceeds the premium in 12\% of the
+simulated years. The bars are 10,000 SEK wide. The 0.2\% of simulated years
+with a cost above 700,000 SEK are not shown.}
+\label{fig:sim}
+\end{figure}
+
+The premium is set 50,000 SEK below the competitor, 11\% lower. That is a
+saving large enough to give the customer a clear reason to choose us. A
+smaller undercut, for example 425,000 SEK, would earn 25,000 SEK more if we
+win, but the saving of 6\% is a weaker reason to switch. A larger one gives
+away margin on a risk we know little about.
+
+If the customer is known to choose on more than price, 425,000 SEK is the
+better quote. A quote below 330,000 SEK should not be made: the claims would
+exceed the premium in about one year out of four, or more often.
+
+\subsection{Question 4: inflation}
+
+Yes. The premium for 2026 pays for claims at 2026 prices, and the historical
+claims were paid at lower prices. They are moved to the 2026 price level as
+described in \as{A5} and shown in Table~\ref{tab:index}.
+
+\begin{itemize}
+  \item Inflation is applied to the claim amounts only. The number of claims
+        per vehicle does not depend on the price level.
+  \item The effect is an increase from 240,930 to 260,937 SEK, or 8.3\%.
+        Ignoring inflation would make the price too low.
+  \item The competitor price is already a 2026 price and is not adjusted.
+\end{itemize}
+
+One caution: nil claims stay nil under inflation, but a fleet policy normally has a
+deductible. With a fixed deductible, inflation pushes more claims above it and
+the insurer's cost rises by more than 5\%. The data does not allow this to be measured.
+
+% ---------------------------------------------------------------
+\section{Sensitivity}
+\label{sec:sens}
+
+Two choices could have been made differently: which years to use (\as{A7})
+and whether to adjust for inflation (\as{A5}). Table~\ref{tab:sens} shows
+their effect.
+
+\begin{table}[H]
+\centering
+\caption{Effect of the main choices on the expected number of claims and
+the expected claim cost in 2026. Each row changes one choice from the base
+case, which is in bold: the years used, or whether inflation is applied.}
+\label{tab:sens}
+\begin{tabular}{lrr}
+\toprule
+Choice & Claims 2026 & Claim cost 2026 (SEK) \\
+\midrule
+\textbf{Base case: all years, 5\% inflation} & \textbf{35.8} & \textbf{260,937} \\
+All years, no inflation        & 35.8 & 240,930 \\
+Only 2024 and 2025, 5\% inflation & 34.8 & 247,429 \\
+Only 2024, 5\% inflation       & 35.6 & 276,133 \\
+Only 2025, 5\% inflation       & 34.0 & 222,456 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{itemize}
+  \item Leaving out 2022 and 2023 lowers the cost by 5\%. These three vehicle years had three paid claims, where the rate of the
+        later years would give about half a claim, so their cost per vehicle
+        is much higher. The difference is small next to the standard error of 26\%.
+  \item The two full years differ: 2024 alone gives 276,000 SEK and 2025
+        alone gives 222,000 SEK. The base case lies between them.
+  \item The five cases give a cost between 222,000 and 276,000 SEK. The
+        premium of 400,000 SEK is well above all of them.
+\end{itemize}
+
+% ---------------------------------------------------------------
+\section{Limitations}
+
+\begin{itemize}
+  \item \textbf{One fleet, two full years.} Almost all information comes from
+        2024 and 2025. A change in the fleet or in how it is used is not captured.
+  \item \textbf{Large claims.} The largest observed claim is 67,050 SEK. A motor
+        policy can produce far larger claims, for example bodily injury.
+        The data cannot say how likely that is. The margin has to cover it, or reinsurance, which is left out of this report (\as{A6}).
+  \item \textbf{Repeated amounts in 2025.} If these are case reserves and not final
+        payments, the cost for 2025 may still change.
+  \item \textbf{Exposure.} If the vehicle count is in-force exposure at year
+        end for a growing fleet, the earned exposure is lower and the
+        frequency higher.
+  \item \textbf{No link between claims and vehicles.} The claims cannot be
+        linked to individual vehicles. It is not possible to see whether a few
+        vehicles cause most of the claims.
+  \item \textbf{Poisson fit.} The frequencies of 2024 and 2025 are consistent
+        with one common frequency. The monthly claim counts are more even than a
+        Poisson process would give, with a variance of about one seventh of
+        the mean, which is more regular than real claims would be. The Poisson
+        model is kept as the standard description of real claims. It gives
+        the wider and more cautious ranges.
+\end{itemize}
+
+% ---------------------------------------------------------------
+% The reference list is kept in one block so it is not split over two pages.
+\begin{minipage}{\textwidth}
+\small
+\begin{thebibliography}{9}
+\setlength{\itemsep}{0.2em}
+
+\bibitem{oj}
+E.~Ohlsson and B.~Johansson.
+\emph{Non-Life Insurance Pricing with Generalized Linear Models}.
+Springer, 2010.
+
+\bibitem{wm}
+G.~Werner and C.~Modlin.
+\emph{Basic Ratemaking}, fifth edition.
+Casualty Actuarial Society, 2016.
+
+\bibitem{glm}
+M.~Goldburd, A.~Khare, D.~Tevet and D.~Guller.
+\emph{Generalized Linear Models for Insurance Rating}, second edition.
+CAS Monograph Series Number 5, Casualty Actuarial Society, 2020.
+
+\bibitem{ross}
+S.~M.~Ross.
+\emph{Introduction to Probability and Statistics for Engineers and
+Scientists}, fifth edition.
+Academic Press, 2014.
+
+\end{thebibliography}
+\end{minipage}
+
+\end{document}
