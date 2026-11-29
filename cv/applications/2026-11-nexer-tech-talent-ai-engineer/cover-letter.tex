@@ -1,0 +1,55 @@
+% Personligt brev for Nexer Tech Talent, AI Engineer (Stockholm).
+% Build from the cv/ root:
+%   latexmk -pdf -outdir=build/applications/2026-11-nexer-tech-talent-ai-engineer applications/2026-11-nexer-tech-talent-ai-engineer/cover-letter.tex
+\documentclass{cv}
+\usepackage[swedish]{babel}
+\geometry{hmargin=2.4cm,top=1.6cm,bottom=2cm}
+\AtBeginDocument{\hypersetup{pdftitle={Douglas Fernstedt -- Personligt brev}}}
+
+\input{applications/2026-11-nexer-tech-talent-ai-engineer/header}
+
+\begin{document}
+\makecvheader
+\fontsize{10.5}{14.5}\selectfont
+\setlength{\parskip}{9pt}
+\vspace{18pt}
+
+Göteborg, 11 november 2026
+
+\textbf{Ansökan: AI Engineer, Stockholm}
+
+Hej Ellen,
+
+Jag söker rollen som AI Engineer hos er kund. I januari 2027 tar jag min masterexamen i matematisk statistik vid
+Göteborgs universitet, med inriktning mot statistisk inlärning och AI.
+
+Det som lockar mig i annonsen är att rollen sträcker sig från data och modell ända fram till en lösning i
+produktion. Så har jag arbetat i mitt examensarbete, som jag skriver tillsammans med investeringsbolaget Himode. Jag
+har byggt ett system som med förstärkningsinlärning bestämmer hur en portfölj av svenska aktier ska viktas. Systemet går automatiskt en gång i veckan: ny data hämtas, modellen körs, ordrar planeras och en rapport skapas. I dag används systemet för paper trading, det vill säga handel till verkliga kurser men utan riktiga pengar. Varje resultat kan återskapas från sparad random seed,
+konfiguration och kodversion. Jag vet att steget därifrån till produktion i en stor organisation är långt. Det steget vill jag lära mig att ta tillsammans med erfarna kollegor.
+
+Modellutveckling, träning och utvärdering arbetade jag mest med hos Himode i somras. Där byggde jag en pipeline som
+finjusterar språkmodellerna Gemma och Qwen så att de kan läsa svenska bolagsnyheter och ge en köp-, behåll- eller säljsignal. Träningen kördes på hyrda GPU:er via en molntjänst, med experimentspårning i MLflow. Jag förde en gemensam journal över
+alla experiment, också de som misslyckades, så att kollegorna kunde se vad som redan var prövat.
+
+Jag har också arbetat med djupinlärning på annat än finansdata. I höst har jag deltagit i NATO NCIA:s datautmaning om
+drönarbekämpning, där uppgiften var att följa små drönare utifrån rapporter från radar, radiosensorer, kameror
+och akustiska sensorer. Jag kombinerade ett Kalmanfilter, som följer drönarna, med transformermodeller i PyTorch som
+skiljer drönare från störningar. Bildanalys har jag arbetat med i kursen Applied Machine Learning, där vi byggde
+bildklassificerare med CNN, både från grunden och med transfer learning. C++ har jag använt i ett eget
+projekt, en krypterad lösenordshanterare.
+
+Att integrera AI i andra system har jag prövat i liten skala. I en kodutmaning från logistikföretaget Sendify byggde
+jag en server som ger en AI-assistent ett verktyg för att slå upp försändelser. Arbetet lärde mig att ett verktyg för en
+språkmodell måste skrivas för modellen. När en sökning misslyckas ska felmeddelandet tala om vad modellen ska göra härnäst.
+
+Upplägget hos Nexer Tech Talent passar mig: en konsultchef som coachar, utbildning tillsammans med aktörer som NVIDIA
+och AI Sweden samt ett uppdrag med sikte på anställning hos kunden. Jag är svensk medborgare och införstådd med att
+tjänsten kräver säkerhetsprövning. Jag bor i Göteborg och kan arbeta på plats i Stockholm. Jag kan börja i
+februari 2027 och berättar gärna mer i en intervju.
+
+Med vänliga hälsningar,
+
+Douglas Fernstedt
+
+\end{document}

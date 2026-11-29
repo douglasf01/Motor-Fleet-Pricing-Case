@@ -1,0 +1,21 @@
+Gothenburg, 14 November 2026
+
+Application: AI Engineer
+
+Dear hiring team,
+
+I am applying for the AI Engineer role at Voi. What caught my attention is that close to 400 colleagues already use your AI platform every day, and building tools that others rely on is the work I want to do. I finish my master's in mathematical statistics at the University of Gothenburg in January 2027.
+
+This autumn I built and deployed an assistant in which a team of LLM agents answers questions about Swedish listed companies. A supervisor plans each question and hands it to specialist agents, which call search and SQL tools in a loop. I did not want to rely on the model behaving, so the limits sit in the code around it. The agent that writes SQL cannot change or delete anything, because it is only allowed to read one table. If an answer does not point to a source the system retrieved, the user gets a refusal instead of a guess. It runs as a FastAPI service on Google Cloud, with the infrastructure in Terraform. I tested it on 32 questions. It answered all 25 that have an answer in the sources. The other 7 have no answer there, and it correctly refused 6 of them.
+
+Two other things I have built are close to your list. One is an MCP server that gives an LLM assistant a tool for looking up shipments, where the error messages tell the model what to do next. The other is from last summer at the investment firm Himode, where I ran open-weight models (Gemma and Qwen) on GPUs with vLLM and added a backend that loads the base model once and swaps fine-tuned adapters per request. I work in Claude Code every day, and I have built a full-stack app in TypeScript and React that shows live stock prices in the browser.
+
+You ask for an experienced engineer, and I should be clear that I am not one yet and have not run a platform that hundreds of people use. My work on access control stops at the limits above and an encrypted password manager I wrote in C++, so identity and permissions are something I would have to learn on the job. What I can offer is that I take what I build all the way to a deployed service, and then test whether it does what it should.
+
+I have also applied for your Data Scientist role in Monetisation. This role fits what I build, and that one fits my training in statistics.
+
+I live in Gothenburg and will move to Stockholm. I can start in February 2027 and would be glad to tell you more in an interview.
+
+Kind regards,
+
+Douglas Fernstedt

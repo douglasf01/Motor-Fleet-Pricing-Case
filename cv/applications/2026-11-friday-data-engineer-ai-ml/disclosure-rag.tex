@@ -1,0 +1,10 @@
+% Fakta kontrollerade 2026-11-24 mot repot (commit f020ebb): README, disclosures/job.py, infra/*.tf och deploy.yml.
+\cvproject{Datapipeline och RAG-assistent för svenska börsbolag}{Python, SQL, BigQuery, LangGraph, Terraform}{Swedish-Disclosure-RAG}{https://github.com/douglasf01/Swedish-Disclosure-RAG}{2026}
+\begin{cvitems}
+  \item Byggde en datapipeline som två gånger varje vardag hämtar pressmeddelanden, rapporter i PDF-format och
+        insynshandel från två externa källor. Pipelinen sparar allt i SQLite, bygger två sökindex och laddar insynshandeln till BigQuery.
+  \item Ett schemalagt jobb på Google Cloud Run kör pipelinen. Infrastrukturen är definierad i Terraform och varje del
+        har ett eget tjänstekonto med bara nödvändiga rättigheter. Vid varje kodändring körs 53 enhetstester automatiskt.
+  \item AI-agenter svarar på frågor om bolagen med källhänvisningar. Varje sökning och SQL-fråga begränsas i koden
+        till data som publicerades före frågans datum. Kvaliteten mäts med testfrågor som har facit.
+\end{cvitems}

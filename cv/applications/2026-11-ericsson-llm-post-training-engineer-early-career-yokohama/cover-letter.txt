@@ -1,0 +1,22 @@
+Gothenburg, 12 November 2026
+
+Application: LLM Post-Training Engineer, Early Career Program
+Req ID: 793035
+
+Dear hiring team,
+
+I finish my master's in mathematical statistics at the University of Gothenburg in January 2027, and I am applying for the role of LLM Post-Training Engineer in your Early Career Program.
+
+Your ad describes, almost step by step, the work I did last summer. As a quantitative researcher at the investment firm Himode I built a post-training pipeline for language models. It trains Gemma and Qwen models to read Swedish company news and give a buy, hold or sell signal. The first stage is supervised fine-tuning with LoRA adapters, also on 4-bit quantised base models (QLoRA). The second is reinforcement learning with GRPO. I wrote the reward functions that score the model's answers, which taught me how much of the result depends on what the reward actually pays for.
+
+The practical side of training runs is familiar to me as well. I ran the jobs on rented H100 GPUs and on AMD machines, served the models with vLLM for evaluation, tracked every run in MLflow and kept datasets and adapter checkpoints on Hugging Face Hub. I also kept a shared journal of every experiment, including the ones that failed, so that colleagues could see what had already been tried and repeat it.
+
+Reinforcement learning is also the subject of my thesis, written with Himode. There I trained a PPO agent that allocates an equity portfolio, evaluated it with 40 seeds over seven time periods, and corrected for the number of models tried before it went into live paper trading. The same care carries over to language models, where one good run proves little.
+
+There are parts of your ad I have not done. I have not used DPO or SAPO, and I have not worked with telecom. Synthetic training data I have tried in another setting. In the NATO NCIA counter-drone data challenge this autumn I created extra training examples of rare situations by reusing real drone tracks. I have also built and deployed a system of LLM agents with its own evaluation set, which is the kind of system your team trains models for. The telecom domain I would like to learn from your specialists.
+
+I live in Gothenburg and would relocate to Yokohama. I am a Swedish citizen, so I would need a work visa for Japan. I can start in February 2027 and would be glad to tell you more in an interview.
+
+Kind regards,
+
+Douglas Fernstedt

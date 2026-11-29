@@ -1,0 +1,21 @@
+Gothenburg, 17 November 2026
+
+Application: ABB Discovery Graduate Program
+
+Dear recruitment team,
+
+I am applying for the ABB Discovery Graduate Program. I finish my master's in mathematical statistics at the University of Gothenburg in January 2027. My training is in mathematics and machine learning, and I want to work with it in industry. The programme's three assignments would let me try different parts of ABB before I settle in one.
+
+The closest I have come to your field is a NATO data challenge this year. I built a system that tracks small drones by combining reports from radar, radio, camera and acoustic sensors. Most of the work was finding out how each sensor was wrong and correcting it, which cut the position error by more than half. In my master's thesis I started from an open question from an investment firm, built the system to test it, and it now runs every week. In both cases the point was a system that works when it meets real data.
+
+I also know industry from the floor. Before university I worked full-time for eight months as a process operator at a food producer, and I have worked in assembly and as a glass technician during other periods. The production weeks in your programme appeal to me for that reason. I would rather understand how a plant runs before suggesting how to improve it.
+
+You ask for leadership potential and a collaborative mindset. I have not held a formal leadership role, but I have been responsible for work that other people depended on. For four years alongside my studies I worked in the finance office of Partille Municipality, where I ran payments of up to SEK 100 million a day. There I also built Power BI reports that gave the municipality's departments an overview for their budget planning. Since 2026 I tutor a mathematically gifted child every week as a volunteer. Last summer at the investment firm Himode I presented my progress to the team every week, including the ideas that did not hold up.
+
+I should be clear that my degree is in mathematical statistics and not engineering, and that I have not worked with electrification or industrial automation. That is what I would have to learn, and it is a reason I am applying to a programme and not to a single role.
+
+I am a Swedish citizen, Swedish is my native language and I am fluent in English. I live in Gothenburg and will move to Västerås for the programme, and an assignment abroad suits me well. I would be glad to tell you more in an interview.
+
+Kind regards,
+
+Douglas Fernstedt

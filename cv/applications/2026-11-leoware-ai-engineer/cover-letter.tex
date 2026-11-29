@@ -1,0 +1,38 @@
+% Cover letter for Leoware, AI Engineer.
+% Build from the cv/ root:
+%   latexmk -pdf -outdir=build/applications/2026-11-leoware-ai-engineer applications/2026-11-leoware-ai-engineer/cover-letter.tex
+\documentclass{cv}
+\geometry{hmargin=2.4cm,top=1.6cm,bottom=2cm}
+\AtBeginDocument{\hypersetup{pdftitle={Douglas Fernstedt -- Cover letter}}}
+
+\input{applications/2026-11-leoware-ai-engineer/header}
+
+\begin{document}
+\makecvheader
+\fontsize{10.5}{14.5}\selectfont
+\setlength{\parskip}{9pt}
+\vspace{18pt}
+
+Gothenburg, 17 November 2026
+
+\textbf{Application: Artificial Intelligence (AI) Engineer}
+
+Dear Leoware team,
+
+I am applying for your AI Engineer role. Your ad asks for applications built on LLMs, RAG and AI agents, and that is what I have spent this autumn building and deploying. I finish my master's in mathematical statistics at the University of Gothenburg in January 2027, and I want to do this work for clients.
+
+The project is an assistant that answers questions about Swedish listed companies from press releases, financial reports and insider trades. A supervisor agent plans each question and hands it to specialist agents, which call search and SQL tools in a loop. The search combines keywords with embeddings, and I compared keyword, embedding and hybrid search on labelled questions before choosing. I did not want to rely on the model behaving, so the limits sit in the code around it. If an answer does not point to a source the system retrieved, the user gets a refusal instead of a guess. The agent that writes SQL cannot change or delete anything, because it is only allowed to read one table.
+
+I took it all the way to a running service. It is a REST API in a Docker container on Google Cloud that calls Gemini through Vertex AI, with the infrastructure in Terraform and the tests run by GitHub Actions on every push. To find out whether it works I wrote 32 test questions with known answers. It answered all 25 that have an answer in the sources and refused 6 of the 7 that do not. Every question to the live service is logged to a dashboard of volume, latency and cost.
+
+Two other things are close to your list. Last summer at the investment firm Himode I fine-tuned open-weight language models in PyTorch and served them on GPUs, and added an inference backend that serves each new model version without reloading the model. I have also built an MCP server that gives an LLM assistant a tool for looking up shipments, which is a small case of connecting AI to an existing system.
+
+Three things in your ad I have not done. My cloud work is on Google Cloud, not Azure or AWS. The assistant keeps its embedding index in memory, so I have not run a vector database. And I have not worked as a consultant, or kept an AI system in production for a client. What I do have is four years in the finance office of Partille Municipality alongside my studies, where I found out what colleagues who do not write code needed and built it, for example reports on IT purchasing costs.
+
+I live in Gothenburg and am open to assignments in Stockholm as well. Swedish is my native language and I am fluent in English. I can start in February 2027 and would be glad to show you the assistant in an interview.
+
+Kind regards,
+
+Douglas Fernstedt
+
+\end{document}

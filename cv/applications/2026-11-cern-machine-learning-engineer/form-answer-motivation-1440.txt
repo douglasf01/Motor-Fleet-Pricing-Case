@@ -1,0 +1,5 @@
+The role centres on machine-learning experiments, benchmarking, data quality and privacy, which is the work I have done.
+
+At Himode I designed and ran experiments in PyTorch on multi-GPU machines, benchmarked fine-tuned language models against gradient-boosted classifiers, and documented every result, negative ones included. In a NATO data challenge I fused reports from many separate sensors, built a stage that removes 89-97% of clutter reports and validated every model on held-out scenarios. I have also built AES-256-GCM encrypted storage in C++, deployed a cloud service with tests in CI, and analysed biomedical data with survival and mixed models.
+
+Federated learning is new to me, but it builds on optimisation and statistics, the core of my MSc, and I want to learn it on a platform used in real healthcare projects.

@@ -1,0 +1,15 @@
+To: jobs@hopsworks.ai
+Subject: Application: Software Engineer & Data Scientist
+Attachments: CV_Douglas_Fernstedt.pdf, Transcript_Douglas_Fernstedt.pdf
+
+Hi,
+
+I would like to apply for the Software Engineer & Data Scientist position. I finish my MSc in Mathematical Statistics (statistical learning and AI) at the University of Gothenburg in January 2027 and can then work full time in Stockholm.
+
+Your AI Lakehouse addresses problems I have run into in my own work. In a RAG system I built, every search and SQL query is limited to data published before the question's date. At Himode I built training datasets from PostgreSQL to fine-tune language models. Point-in-time correctness and getting data into a shape that models can use is the kind of work I want to keep doing.
+
+I program mainly in Python and SQL, and in Java I have built a desktop application with a model-view-controller design. My CV and transcript are attached.
+
+Best regards,
+Douglas Fernstedt
++46 76 027 99 59

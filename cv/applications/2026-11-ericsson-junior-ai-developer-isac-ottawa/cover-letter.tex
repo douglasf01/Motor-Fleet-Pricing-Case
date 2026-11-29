@@ -1,0 +1,53 @@
+% Cover letter for Ericsson, Junior AI Developer, ISAC System Verification (Ottawa).
+% Build from the cv/ root:
+%   latexmk -pdf -outdir=build/applications/2026-11-ericsson-junior-ai-developer-isac-ottawa applications/2026-11-ericsson-junior-ai-developer-isac-ottawa/cover-letter.tex
+\documentclass{cv}
+\geometry{hmargin=2.4cm,top=1.6cm,bottom=2cm}
+\AtBeginDocument{\hypersetup{pdftitle={Douglas Fernstedt -- Cover letter}}}
+
+\input{applications/2026-11-ericsson-junior-ai-developer-isac-ottawa/header}
+
+\begin{document}
+\makecvheader
+\fontsize{10.5}{14.5}\selectfont
+\setlength{\parskip}{9pt}
+\vspace{18pt}
+
+Gothenburg, 12 November 2026
+
+\textbf{Application: Junior AI Developer, ISAC System Verification (Job ID 788716)}
+
+Dear hiring team,
+
+I finish my master's in mathematical statistics at the University of Gothenburg in January 2027, and I am applying
+for the role of Junior AI Developer in your ISAC System Verification team.
+
+Your ad asks for applications built on large language models, RAG and agents, and that is what I have built most
+recently. This month I put a multi-agent assistant into operation on Google Cloud. Built with LangGraph, it answers
+questions from several thousand company documents and a table of trades. A supervisor delegates each question to
+three specialist agents, two that search text and one that writes SQL, and a final agent combines their findings
+into one answer with sources. The code is public on my GitHub.
+
+What I think suits a verification team is how I tested it. Every claim in an answer must cite a source the system
+actually retrieved, or the answer is replaced by a refusal. A set of labelled questions measures the quality of
+the answers, and 58 unit tests run on every change without calling a model. While testing I found that one agent
+could read data it was not meant to see, and I closed that hole and added a test for it. A dashboard built from
+the service's logs shows latency and cost per question.
+
+The sensing side of ISAC is close to something I worked on this autumn. In the NATO NCIA counter-drone data
+challenge I built a tracker from radar and RF sensor reports, where much of the work was finding out how each
+sensor was wrong in its own way before any model could use its data. I have not worked with telecommunications,
+and I would like to learn that from your engineers.
+
+I also have practice building for people who do other work. At the investment firm Himode last summer I built a
+pipeline that fine-tunes language models and kept a shared journal of every experiment. For four years I worked
+part-time in a municipal finance office, where I built Power BI reports for colleagues who do not program.
+
+I am a Swedish citizen living in Gothenburg and would relocate to Ottawa for this role. I can start in February
+2027 and would be glad to tell you more in an interview.
+
+Kind regards,
+
+Douglas Fernstedt
+
+\end{document}

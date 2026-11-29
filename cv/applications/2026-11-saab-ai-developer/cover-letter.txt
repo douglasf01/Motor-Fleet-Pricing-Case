@@ -1,0 +1,21 @@
+Göteborg, 15 november 2026
+
+Ansökan: AI developer, Solna
+
+Hej,
+
+Jag söker rollen som AI-utvecklare hos er i Solna. I januari 2027 tar jag min masterexamen i matematisk statistik vid Göteborgs universitet, med inriktning mot statistisk inlärning och AI.
+
+Det som lockar mig är att ni bygger en AI-plattform från ett tidigt skede och att arbetet går genom hela utvecklingskedjan, från data och modeller till lösningar som människor använder. Så har jag själv arbetat i höstas, när jag byggde en assistent som svarar på frågor om svenska börsbolag. Den består av flera AI-agenter som söker i pressmeddelanden, rapporter och insynsaffärer. Tjänsten har ett REST API i FastAPI och körs som container på Google Cloud. Ett schemalagt dataflöde hämtar nya dokument två gånger varje vardag.
+
+Kvaliteten har jag lagt mest tid på. Varje påstående i ett svar måste hänvisa till en källa som systemet har hämtat. Saknas källan får användaren i stället beskedet att frågan inte går att besvara. Själva koden kontrolleras av 53 enhetstester. Svarens kvalitet mäter jag separat med 32 frågor som har facit. Där besvarade systemet alla 25 som har ett svar i källorna och avstod från 6 av de 7 som saknar svar.
+
+Flera av era meriterande punkter har jag arbetat med. I somras arbetade jag med fine-tuning av öppna språkmodeller hos investeringsbolaget Himode, med verktyg från Hugging Face. Där lade jag också till en inferensmotor som laddar basmodellen en gång och väljer adapter per anrop. I en kodutmaning från logistikföretaget Sendify byggde jag en MCP-server, alltså en integration som ger en AI-assistent ett verktyg mot ett annat system. I TypeScript har jag byggt en tjänst som visar aktiekurser i realtid.
+
+Det jag har byggt är egna projekt och en sommaranställning, så två saker i er annons saknar jag erfarenhet av. Jag har inte arbetat med integrationer i en stor IT-miljö med många befintliga system och Kubernetes har jag bara kört på en egen server hemma. Båda delarna vill jag lära mig tillsammans med erfarna kollegor.
+
+Jag är svensk medborgare och införstådd med att befattningen kräver säkerhetsprövning. I dag bor jag i Göteborg och jag flyttar till Stockholm för rollen. Jag har också sökt rollen som Data & Machine Learning Engineer hos er i Göteborg. Start i februari 2027 passar mig bra och jag berättar gärna mer i en intervju.
+
+Med vänliga hälsningar,
+
+Douglas Fernstedt

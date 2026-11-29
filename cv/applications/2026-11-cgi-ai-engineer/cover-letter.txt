@@ -1,0 +1,21 @@
+Göteborg, 15 november 2026
+
+Ansökan: AI Engineer, Stockholm
+
+Hej,
+
+Jag söker rollen som AI Engineer hos er. I januari 2027 tar jag min masterexamen i matematisk statistik vid Göteborgs universitet, med inriktning mot statistisk inlärning och AI.
+
+Ni skriver att en fungerande demo bara är början och att AI engineering handlar om att bygga hela lösningen runt modellen. Det fick jag själv lära mig i höstas, när jag byggde en assistent som svarar på frågor om svenska börsbolag. Modellen var den minsta delen av arbetet. Det mesta handlade om det ni frågar efter i annonsen: att modellen får rätt data, att kvaliteten går att mäta och att tjänsten går att driva.
+
+Assistenten består av flera AI-agenter som söker i pressmeddelanden, rapporter och insynsaffärer med en kombination av nyckelord och embeddings. Varje påstående i ett svar måste hänvisa till en källa som systemet har hämtat. Saknas källan får användaren i stället beskedet att frågan inte går att besvara. För att veta hur bra det fungerar skrev jag 32 testfrågor med facit. Systemet besvarade alla 25 som har ett svar i källorna och avstod från 6 av de 7 som saknar svar. Tjänsten körs på Google Cloud bakom ett REST API. Varje fråga loggas så att jag kan följa svarstid och kostnad.
+
+I somras arbetade jag hos investeringsbolaget Himode, där jag finjusterade öppna språkmodeller på GPU:er och varje vecka redovisade för teamet vilka idéer som höll och vilka som inte gjorde det. I en kodutmaning från logistikföretaget Sendify har jag också byggt en MCP-server som ger en AI-assistent ett verktyg för att slå upp försändelser.
+
+Jag har inte arbetat i Azure. Det jag har byggt ligger i Google Cloud, med Gemini via Vertex AI, Cloud Run och Terraform, så jag behöver lära mig Azures motsvarigheter även om sättet att bygga är detsamma. Jag har heller inte arbetat i en kunds IT-miljö. Det steget vill jag lära mig att ta tillsammans med erfarna kollegor.
+
+Det som lockar mig hos er är att lösningarna inte stannar vid proof of concept utan blir en del av kundernas verksamhet. Jag är svensk medborgare, bor i Göteborg och flyttar till Stockholm för rollen. Att rekryteringen innefattar bakgrundskontroll och kreditupplysning är jag införstådd med. Start i februari 2027 passar mig bra och jag berättar gärna mer i en intervju.
+
+Med vänliga hälsningar,
+
+Douglas Fernstedt

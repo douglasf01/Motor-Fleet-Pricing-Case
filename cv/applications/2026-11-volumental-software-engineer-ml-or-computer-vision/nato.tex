@@ -1,0 +1,10 @@
+\cvproject{NATO NCIA Counter-Drone Data Challenge}{Python, PyTorch, scikit-learn}{}{}{2026, results pending}
+\begin{cvitems}
+  \item Built a multi-sensor fusion system that combines radar, RF, EO/IR, acoustic and cyber sensor reports into tracks
+        of small drones, each with position, uncertainty, classification and identity.
+  \item Combined a physical model (IMM Kalman filter with Hungarian assignment and a gradient-boosted association
+        model) with transformer models that separate drones from clutter (AUC 0.92 per report).
+  \item Trained per-radar models that correct each radar's systematic position error, cutting median error from
+        30--49 m to 10--20 m, and a declutter stage that removes 89--97\% of clutter reports. All models were validated
+        leave-one-scenario-out.
+\end{cvitems}

@@ -1,0 +1,10 @@
+\cventry{Quantitative Researcher}{Himode}{summer position at an investment firm, on-site}{Jun 2026 -- Aug 2026}
+\begin{cvitems}
+  \item Fine-tuned open-weight language models (Gemma, Qwen) with supervised fine-tuning and reinforcement learning
+        (GRPO with LoRA adapters), with multi-GPU training on NVIDIA H100 and AMD ROCm machines.
+  \item Ran vLLM inference and training on the same GPU by capping the engine's memory share and releasing its cache
+        during the backward pass. Traced out-of-memory failures to their cause, for example a vision encoder that
+        tried to allocate about 64 GiB at startup.
+  \item Added an SGLang inference backend that loads the base model once and swaps LoRA adapters per request, instead
+        of reloading the model for every checkpoint. Tracked experiments in MLflow and documented negative results.
+\end{cvitems}

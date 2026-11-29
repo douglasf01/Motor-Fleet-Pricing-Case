@@ -1,0 +1,8 @@
+Jag har arbetat med språkmodeller på Himode, där jag gjorde fine-tuning av öppna modeller (Gemma, Qwen) med LoRA och körde dem med vLLM och SGLang.
+
+Exempel: en RAG-assistent för svenska börsbolag som jag har byggt och driftsatt ensam. Jag ansvarade alltså för hela lösningen:
+- Dokumentbearbetning: drygt 3 000 pressmeddelanden och 682 rapporter i PDF-format delas upp i textavsnitt.
+- Informationssökning: hybridsökning med BM25 och embeddings från den öppna modellen multilingual E5.
+- Agenter: en koordinerande agent fördelar frågan till specialistagenter för sökning och SQL.
+- Källtrogenhet: ett svar utan hänvisning till en hämtad källa stoppas i koden. Rapporter citeras med sidnummer.
+- Utvärdering: testfrågor med facit. Systemet besvarade alla 25 frågor som går att besvara och hänvisade till rätt källa i samtliga 21 fall där facit anger en.

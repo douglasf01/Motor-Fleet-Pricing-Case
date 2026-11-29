@@ -1,0 +1,10 @@
+\cventry{Quantitative Researcher}{Himode}{sommaranställning hos ett investeringsbolag, på plats}{jun 2026 -- aug 2026}
+\begin{cvitems}
+  \item Finjusterade de öppna språkmodellerna Gemma och Qwen så att de ger köp-, behåll- eller säljsignaler utifrån
+        bolagsnyheter. Tränade på H100-GPU:er och AMD-maskiner (ROCm), med inferens i vLLM och experimentspårning i MLflow.
+  \item Lade till SGLang som inferensmotor. Basmodellen laddas en gång och LoRA-adaptern väljs per anrop, i stället för
+        att modellen laddas om för varje checkpoint.
+  \item Körde inferens och träning på samma GPU. Begränsade hur stor del av GPU-minnet vLLM fick använda och
+        felsökte körningar som fick slut på minne.
+  \item Dokumenterade alla experiment (även negativa resultat) och redovisade på veckomöten vilka idéer som höll.
+\end{cvitems}

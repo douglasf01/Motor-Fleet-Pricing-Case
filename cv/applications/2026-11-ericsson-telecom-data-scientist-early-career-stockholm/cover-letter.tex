@@ -1,0 +1,56 @@
+% Cover letter for Ericsson, Telecom Data Scientist, Applied Generative AI (Early Career Program, Stockholm).
+% Build from the cv/ root:
+%   latexmk -pdf -outdir=build/applications/2026-11-ericsson-telecom-data-scientist-early-career-stockholm applications/2026-11-ericsson-telecom-data-scientist-early-career-stockholm/cover-letter.tex
+\documentclass{cv}
+\geometry{hmargin=2.4cm,top=1.6cm,bottom=2cm}
+\AtBeginDocument{\hypersetup{pdftitle={Douglas Fernstedt -- Cover letter}}}
+
+\input{applications/2026-11-ericsson-telecom-data-scientist-early-career-stockholm/header}
+
+\begin{document}
+\makecvheader
+\fontsize{10.5}{14.5}\selectfont
+\setlength{\parskip}{9pt}
+\vspace{18pt}
+
+Gothenburg, 12 November 2026
+
+\textbf{Application: Telecom Data Scientist, Applied Generative AI (Early Career Program)}\\
+Req ID: 791456
+
+Dear hiring team,
+
+I finish my master's in mathematical statistics at the University of Gothenburg in January 2027, and I am applying
+for the role of Telecom Data Scientist in the Applied Generative AI team, in the Innovate track of your Early
+Career Program.
+
+Your ad describes making information in different formats useful and trustworthy for AI, and building retrieval on
+top of it. That is what I have built most recently. This month I put a system into operation on Google Cloud that
+answers questions from press releases, report PDFs and a register of trades. A pipeline turns the three formats
+into search indexes and a table. A supervisor then delegates each question to three specialist agents, and a final
+agent combines their findings into one answer with sources. The code is public on my GitHub.
+
+The part I care most about is the one your ad calls evaluation and human review. Every claim in an answer must cite
+a source the system actually retrieved, or the answer is replaced by a refusal. I put together a set of labelled questions
+and used it to compare keyword, embedding and hybrid retrieval, and to compare one agent with the full team. The
+results were not all flattering: hybrid retrieval did worse than embeddings alone on one corpus, and the write-up
+says so and says why. I find that explaining where a model falls short is as much of the job as building it.
+
+My background is statistics and machine learning. At the investment firm Himode last summer I adapted language
+models to a new task with fine-tuning and LoRA adapters, and kept a shared journal of every experiment, including
+the ones that failed. My thesis, written with Himode, is a reinforcement learning system that I evaluated with 40
+seeds over seven time periods and corrected for the number of models tried, before it went into live paper trading.
+
+What I lack is knowledge of radio networks, which your ad asks for. The nearest I have come is the NATO NCIA
+counter-drone data challenge this autumn, where I built a tracker from radar and RF sensor reports and spent much of
+the time learning from the data how each sensor was wrong in its own way. I would like to build RAN knowledge in
+the same manner, next to your specialists.
+
+I live in Gothenburg and would relocate to Stockholm. I am a native Swedish speaker and can start in February 2027.
+I would be glad to tell you more in an interview.
+
+Kind regards,
+
+Douglas Fernstedt
+
+\end{document}

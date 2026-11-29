@@ -1,0 +1,72 @@
+# Corrections to the Swedish CV text
+
+A log of wording that Douglas has rejected in the Swedish CV and cover
+letter, with the replacement that was accepted. Read it before writing or
+editing Swedish application text, and add a row when a new correction comes
+up. The general rules are in `../README.md` under "Rules for Swedish text".
+
+Most of the errors have the same cause: the English CV was translated word
+for word. When a Swedish sentence sounds off, check what the English source
+said and then say what was actually done, in plain Swedish.
+
+## Direct translations that do not work
+
+| Wrong | Right | Why |
+| --- | --- | --- |
+| Flyttade en modell för kursriktning till Qlib och LEAN med exakt samma prediktioner. | Byggde om en modell för kursriktning i backtestverktygen Qlib och LEAN. Den nya versionen ger exakt samma prediktioner som originalet. | "Ported a model" is not "flyttade en modell". Say what was done. Add a word that tells the reader what Qlib and LEAN are. |
+| efter alla kostnader under utvecklingen | under utvecklingsperioden (2019 till augusti 2025) | "In development" is not "under utvecklingen". Name the period and give its dates. Do not write "träningsdata" unless the figure really is measured on training data. |
+| Ekonomi och kontor | Ekonomi | "Finance and office" as a skills heading. "Kontor" does not mean office software. |
+| linjära blandade modeller, blandade modeller | linear mixed models, mixed models | Keep the English term. |
+| finjustering av språkmodeller, LoRA-finjustering | fine-tuning av språkmodeller, fine-tuning med LoRA | Keep the English noun. The verb stays Swedish: "finjusterar modellerna så att de ...". |
+| atomära filskrivningar | Valvfilen tål en krasch medan den sparas | Say what the thing does (from the Nexer review). |
+| händelsedataset | dataset över bolagshändelser | From the Nexer review. |
+| dokumenterad hotmodell | dokumentationen anger vilka angrepp valvet skyddar mot | From the Nexer review. |
+| övervakad finjustering, slumpfrö, faltningsnät | supervised fine-tuning (SFT), random seed, CNN | Keep the term people in the field use (from the Nexer review). |
+| i molnet | molntjänst | From the Nexer review. |
+| falska ekon | störningar | Radar clutter (from the Nexer review). |
+| för kommandoraden | CLI- | From the Nexer review. |
+| hela kedjan | name the steps instead | From the Nexer review. |
+| Tränade felkartor per radar | Korrigerade varje radars systematiska positionsfel med en egen tränad modell | "Error maps" is not "felkartor". Say what the model does. |
+| Tränade en modell per radar som korrigerar radarns systematiska positionsfel | Korrigerade varje radars systematiska positionsfel med en egen tränad modell | "En modell per radar" reads oddly, and "radar ... radarns" repeats the noun (A Hub, 2026-11-29). |
+| närmaste granne-klassificerare | KNN-klassificerare | Keep the abbreviation people in the field use. |
+| passage, passager (RAG chunks) | textavsnitt | "Passage" reads as English. "Textavsnitt" is the plain Swedish word (FMV, 2026-11-24). |
+
+## Grammar and sentence structure
+
+| Wrong | Right | Why |
+| --- | --- | --- |
+| ..., och ... | Two sentences, "samt", or parentheses | No comma before "och". |
+| ... placeringar; byggde Power BI-rapporter ... | ... placeringar. Byggde Power BI-rapporter ... | No semicolons. Write two sentences. |
+| akustikrapporter: en spårare ... (AUC 0,92 per rapport); alla modeller validerade ... | akustikrapporter. En spårare ... (AUC 0,92 per rapport). Alla modeller är validerade ... | One long sentence with a colon and a semicolon becomes three plain ones. The last one also needs its verb ("är"). |
+| Kurser bland annat: ... | Bland kurserna: ... | The first form lacks a comma or a verb. "Kurser: ..." is also fine. |
+| Så arbetade vi i kursen Databases i höstas. Utifrån en beskrivning ... gjorde jag ... | I kursen Databases i höstas gjorde jag en ER-modell utifrån ... | No short bridging sentence that only points back ("Så arbetade vi ...", "Det är just därför ..."). Fold it into the sentence with the content. "Short sentences" means plain ones, not stubs (Friday datamodellering letter, 2026-11-25). |
+| Skötte ... Skötte även ... | Skötte ... Hade även hand om ... | Do not start two sentences in a row with the same verb. |
+| finjusterar modellerna till att ... | finjusterar modellerna så att de ... | From the Nexer review. |
+| i grupp i, med Kalmanfilter med | rewrite so the small word appears once | Do not repeat a small word back to back (from the Nexer review). |
+| 18.1%, Jan 2027 | 18,1 %, jan 2027 | Decimal comma, a space before the per cent sign, months in lower case. |
+| Datan sparas i SQLite. Två sökindex byggs och insynshandeln laddas till BigQuery. | Pipelinen sparar allt i SQLite, bygger två sökindex och laddar insynshandeln till BigQuery. | Do not write "datan". Three short passive steps read better as one sentence with the pipeline as subject (Friday datamodellering, 2026-11-25). |
+| Ovanpå datan svarar AI-agenter på frågor med källhänvisningar. | AI-agenter svarar på frågor om bolagen med källhänvisningar. | Do not write "datan". Say what the questions are about (Friday datamodellering, 2026-11-25). |
+
+## Unclear or weak content
+
+| Wrong | Right | Why |
+| --- | --- | --- |
+| En koordinerande agent skickar varje fråga till rätt specialistagenter. | En koordinerande agent skickar varje fråga till den eller de specialistagenter som behövs. | The reader could not tell whether a question goes to one agent or several. It goes to one or more. |
+| Modellerna utvärderas efter alla kostnader och på data som de inte har sett. | Bygger statistiska modeller ... i Python, R och SQL, senast i ett examensarbete om riskjusterad avkastning efter verkliga kostnader. | A sentence about method with no result is weak. A result dropped into the profile as its own sentence feels thrown in. Fold the example into the sentence before it. |
+| Intresserad av hur AI kan automatisera analysarbete. | (removed) | A stated interest carries little weight. Let the experience and the projects show it. |
+| A bullet about Qlib and LEAN on a CV for an insurance analyst | (removed for that job) | Drop a bullet that needs several sentences of jargon and does not concern the role. |
+
+## Where the corrections came from
+
+- 2026-11-11: Nexer Tech Talent, AI Engineer. Line-by-line review of the
+  first Swedish CV and cover letter.
+- 2026-11-13: Accenture via Academic Work, AI Platform Engineer. The
+  sentence about the specialist agents.
+- 2026-11-13: Academic Work, Analytiker till försäkringsbolag. The rest of
+  the rows that are not marked "from the Nexer review".
+- 2026-11-17: Saab, Software Engineer AI. The rows about "felkartor" and "närmaste granne-klassificerare".
+- 2026-11-24: FMV, AI-utvecklare. The row about "passage".
+- 2026-11-29: A Hub, R&D Engineer. The row about "en modell per radar", applied to `sv/entries/projects/nato-cuas.tex` the same day.
+
+All rows dated 2026-11-13 were applied to the shared files in `sv/` the same
+day. Application folders sent before that keep their wording as sent.

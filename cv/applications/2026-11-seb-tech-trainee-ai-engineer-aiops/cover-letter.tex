@@ -1,0 +1,38 @@
+% Cover letter for SEB, Tech Trainee Programme 2027-28: AI Engineer with passion of AIOps.
+% Build from the cv/ root:
+%   latexmk -pdf -outdir=build/applications/2026-11-seb-tech-trainee-ai-engineer-aiops applications/2026-11-seb-tech-trainee-ai-engineer-aiops/cover-letter.tex
+\documentclass{cv}
+\geometry{hmargin=2.4cm,top=1.6cm,bottom=2cm}
+\AtBeginDocument{\hypersetup{pdftitle={Douglas Fernstedt -- Cover letter}}}
+
+\input{applications/2026-11-seb-tech-trainee-ai-engineer-aiops/header}
+
+\begin{document}
+\makecvheader
+\fontsize{10.5}{14.5}\selectfont
+\setlength{\parskip}{9pt}
+\vspace{18pt}
+
+Gothenburg, 17 November 2026
+
+\textbf{Application: Tech Trainee Programme 2027-28, AI Engineer with passion of AIOps}
+
+Dear SEB recruitment team,
+
+I am applying for the Tech Trainee position as AI Engineer in the AIOps team. Your team takes AI from experimentation to production, with anomaly detection, automation and agent-driven operations, and that is the path I have followed in my own work this year. I finish my master's in mathematical statistics at the University of Gothenburg in January 2027.
+
+This autumn I built and deployed an assistant in which a team of AI agents answers questions about Swedish listed companies. A supervisor plans each question and hands it to specialist agents, which call search and SQL tools in a loop. I did not want to rely on the model behaving, so the limits sit in the code around it. An agent's loop stops after five rounds, an answer that does not point to a retrieved source is replaced by a refusal, and a model or network failure is logged and returned as a clean error. It runs as a FastAPI service on Google Cloud with the infrastructure in Terraform, and every request is logged to a dashboard of volume, latency and cost.
+
+Last summer I worked at the investment firm Himode, where I fine-tuned open-weight language models and served them on GPUs. I added an inference backend that loads the base model once and swaps adapters per request, so that a new model version could be served without a reload. When training runs failed because they ran out of memory, I traced each failure to its cause and fixed it. The datasets came from PostgreSQL.
+
+The closest I have come to anomaly detection is a NATO data challenge, where I trained transformer models that separate real drones from clutter in sensor reports. On the frontend side I have built a React dashboard on a live data stream.
+
+Two things on your list are new to me. I have not written Go, and my services are single services, so I have not operated microservices at scale. I learn languages quickly and want to learn the operations side from people who run it every day.
+
+I live in Gothenburg and will move to Stockholm. I would be glad to show you the assistant in an interview.
+
+Kind regards,
+
+Douglas Fernstedt
+
+\end{document}

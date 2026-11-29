@@ -1,0 +1,52 @@
+% Personligt brev till Friday, Data Engineer/Utvecklare med intresse för datamodellering (kund i Solna Strand).
+% Bygg från cv/-roten:
+%   latexmk -pdf -outdir=build/applications/2026-11-friday-data-engineer-utvecklare-datamodellering applications/2026-11-friday-data-engineer-utvecklare-datamodellering/cover-letter.tex
+% Fakta: databaskursen i dit622/task2 (FD.txt, final-schema.txt), RAG-repot vid commit f020ebb, NATO-posten i sv/.
+\documentclass{cv}
+\usepackage[swedish]{babel}
+\geometry{hmargin=2.4cm,top=1.6cm,bottom=2cm}
+\AtBeginDocument{\hypersetup{pdftitle={Douglas Fernstedt -- Personligt brev}}}
+
+\input{applications/2026-11-friday-data-engineer-utvecklare-datamodellering/header}
+
+\begin{document}
+\makecvheader
+\fontsize{10.5}{14.5}\selectfont
+\setlength{\parskip}{9pt}
+\vspace{18pt}
+
+Göteborg, 25 november 2026
+
+\textbf{Ansökan: Data Engineer/Utvecklare med intresse för datamodellering, Solna}
+
+Hej Mattias,
+
+Jag söker rollen som Data Engineer med inriktning mot datamodellering hos er kund i Solna. I januari 2027 tar jag min
+masterexamen i matematisk statistik vid Göteborgs universitet. Jag har sedan tidigare en kandidatexamen i matematik.
+
+Det som lockar mig är att arbetet handlar om att förstå hur data hänger ihop innan den byggs in i ett system. I
+kursen Databases i höstas gjorde jag en ER-modell utifrån en beskrivning av hur ett universitet registrerar studenter
+på kurser och härledde de funktionella beroendena. Sedan normaliserade jag schemat till BCNF och 4NF.
+Beroendena visade också saker som ER-modellen missade. En students inloggning pekar till exempel ut studenten lika
+säkert som personnumret, så schemat fick en unik nyckel även för den. Till sist implementerade jag schemat i PostgreSQL
+med vyer som räknar fram varje students väg till examen.
+
+Att koppla ihop data från flera källor har jag gjort i två egna projekt. Det första är en datapipeline som två gånger
+varje vardag hämtar pressmeddelanden, rapporter och insynshandel för svenska börsbolag från Nasdaq och
+Finansinspektionen. Pipelinen lagrar allt i SQLite och laddar insynshandeln till BigQuery. Den körs som ett schemalagt
+jobb på Google Cloud och kontrolleras av 53 enhetstester. I det andra projektet, NATO NCIA:s datautmaning om
+drönarbekämpning, slog jag samman rapporter från radar, radiosensorer, kameror och akustiska sensorer till gemensamma
+spår av små drönare. Där var den svåra delen att avgöra vilka rapporter som hör till samma föremål.
+
+Ontologier, semantiska datamodeller och grafdatabaser har jag inte arbetat med men vill gärna lära
+mig. Relationsmodellen och normaliseringen har gett mig en grund i att beskriva data med logik och regler. Nästa steg
+är att beskriva sambanden mellan olika system tillsammans med erfarna kollegor i ett team som byggs upp.
+
+Jag är svensk medborgare och införstådd med att tjänsten kräver säkerhetsprövning. I dag bor jag i Göteborg och jag
+flyttar till Stockholm för rollen. Start i februari 2027 passar mig bra och jag berättar gärna mer i en intervju.
+
+Med vänliga hälsningar,
+
+Douglas Fernstedt
+
+\end{document}

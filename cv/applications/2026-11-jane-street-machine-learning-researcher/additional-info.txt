@@ -1,0 +1,3 @@
+My thesis was a semester of work on the kind of problem your ML team describes: training reinforcement learning agents on noisy, non-stationary market data, where most of the effort went into evaluation I could trust (walk-forward folds, many seeds, a sealed holdout period, and a correction for the number of models tried). I would like to keep working on problems like that, alongside people who are better at it than I am.
+
+I first came across Jane Street through your logo on student backpacks around the Chalmers campus in Gothenburg, which made me look up what you do.

@@ -1,0 +1,11 @@
+\cvproject{Multi-Agent Assistant over Swedish Company Disclosures}{Python, BigQuery, Cloud Run, LangGraph}{Swedish-Disclosure-RAG}{https://github.com/douglasf01/Swedish-Disclosure-RAG}{2026}
+\begin{cvitems}
+  \item Built and deployed an assistant that answers questions about Nasdaq Stockholm companies from press releases,
+        financial reports and insider trades. A supervisor routes each question to the specialist agents it needs.
+        Two use hybrid search and one writes SQL against BigQuery, limited in code to a single \texttt{SELECT} on one view.
+  \item Runs on Google Cloud: a FastAPI service on Cloud Run and a daily ingestion job, started by Cloud Scheduler,
+        that loads BigQuery. Service, job and deployment each have a service account with only the access they need.
+  \item All infrastructure is defined in Terraform. GitHub Actions runs linting and 58 unit tests on every change and
+        deploys the service. Each question is logged and feeds a dashboard of volume, latency and cost.
+  \item Every claim must cite a retrieved source, enforced in code. Answered 24 of 25 answerable test questions.
+\end{cvitems}

@@ -1,0 +1,9 @@
+\cventry{Quantitative Researcher}{Himode}{summer position at an investment firm, on-site}{Jun 2026 -- Aug 2026}
+\begin{cvitems}
+  \item Fine-tuned open-weight language models (Gemma, Qwen) to give buy, hold or sell signals from Swedish company
+        news, on H100 GPUs with vLLM inference and MLflow experiment tracking. Built the datasets with SQL from
+        PostgreSQL sources.
+  \item Added an inference backend (SGLang) that loads the base model once and swaps adapters per request, so that
+        each new model version could be served without reloading the model.
+  \item Traced out-of-memory failures in training and inference to their cause and fixed them.
+\end{cvitems}

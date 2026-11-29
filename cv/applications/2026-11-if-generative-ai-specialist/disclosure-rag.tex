@@ -1,0 +1,20 @@
+% Facts checked 2026-11-29 against the repository (commit f020ebb): README, pyproject.toml, disclosures/agents/
+% (Pydantic structured output in supervisor.py, refusal in base.py), disclosures/cloud/warehouse.py (single SELECT,
+% scan cap), disclosures/telemetry.py, evals/answers.py, tests/conftest.py (scripted fake model), .github/workflows/.
+% The README says the GitHub Actions deploy workflow has not run yet, so the gate is described, not claimed as used.
+\cvproject{Multi-Agent RAG over Swedish Company Disclosures}{Python, LangGraph, FastAPI, Pydantic, pytest}{Swedish-Disclosure-RAG}{https://github.com/douglasf01/Swedish-Disclosure-RAG}{2026}
+\begin{cvitems}
+  \item Built and deployed an assistant that answers questions about Nasdaq Stockholm companies from press releases,
+        report PDFs and insider trades. A supervisor routes each question (structured output in Pydantic) to specialist
+        agents that call search and SQL tools in parallel, and a judge agent merges their findings with a source for every claim.
+  \item Guardrails in code, not in prompts: an answer that cites no retrieved source is replaced by a refusal, no agent
+        sees data published after the question's date, and the SQL tool runs one read-only SELECT on one table.
+  \item Retrieval over 3,045 press releases and 682 report PDFs with hybrid search (BM25 and multilingual E5
+        embeddings). Report answers cite the page.
+  \item Evaluated on 32 labelled questions: the full agent team answered 25 of 25 answerable and refused 6 of 7
+        unanswerable with no date leaks, against 18 of 25 for one specialist alone, at 3.4 s against 2.7 s mean
+        latency. Answers are kept for manual review.
+  \item Runs on Google Cloud Run in Docker, with Terraform, least-privilege service accounts and a rate limit and
+        daily question cap. CI runs lint and 53 tests against a scripted fake model. Structured JSON logs feed a
+        dashboard of volume, latency, tokens and cost.
+\end{cvitems}

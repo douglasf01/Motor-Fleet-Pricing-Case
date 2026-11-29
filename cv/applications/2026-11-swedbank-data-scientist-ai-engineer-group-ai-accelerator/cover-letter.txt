@@ -1,0 +1,20 @@
+Gothenburg, 24 November 2026
+
+Application: Data Scientist/AI Engineer, Group AI Accelerator
+Reference: tt-swedbank-28606-19888
+
+Dear Swedbank recruitment team,
+
+I am applying for the Data Scientist/AI Engineer role in Swedbank's Group AI Accelerator. Your team builds generative AI applications that people across the bank actually use, with evaluation as a core part of the work. That is the work I have done this year. I finish my master's in mathematical statistics, specialising in statistical learning and AI, at the University of Gothenburg in January 2027.
+
+This autumn I built and deployed an assistant that answers questions about Swedish listed companies from press releases, report PDFs and insider trades. It is built with LangGraph. A supervisor sends each question to specialist agents that search the documents or query a table, and a judge agent writes one answer with a source for every claim. I wrote the prompts for each agent, but the rules that must always hold sit in code. An answer without a cited source is replaced by a refusal, and no agent can see data published after the question's date. I measure quality on 32 labelled questions, and a new version is only deployed if retrieval quality stays above a threshold.
+
+Last summer at the investment firm Himode I fine-tuned open-weight language models and served them on GPUs. I documented every experiment, negative results included, and presented progress to the team each week. Before that I worked for four years in Partille Municipality's finance office, where I tested OCR for reading invoices and built Power BI reports that the departments used in their budget planning. That taught me that a tool only creates value once the people it is built for start using it.
+
+My cloud experience is from Google Cloud, not Azure. The concepts carry over, from Terraform and CI/CD to least-privilege service accounts, and I expect to learn Azure AI Foundry quickly. I also use AI coding assistants every day.
+
+I will move to Stockholm and can start in February 2027. I would be glad to show you the assistant in an interview.
+
+Kind regards,
+
+Douglas Fernstedt

@@ -1,0 +1,8 @@
+\cvproject{Multi-Agent RAG over Swedish Company Disclosures}{Python, LangGraph, Gemini, BigQuery}{Swedish-Disclosure-RAG}{https://github.com/douglasf01/Swedish-Disclosure-RAG}{2026}
+\begin{cvitems}
+  \item Built and deployed a multi-agent assistant on Google Cloud that answers questions about listed companies from
+        press releases, reports and insider trades. A supervisor routes each question to the specialist agents it
+        needs and a final agent merges their findings into one answer with sources.
+  \item Enforced in code that every claim cites a retrieved source and that no agent sees data from after the
+        question's date. An evaluation set and unit tests in CI check quality, and logs feed a dashboard of latency and cost.
+\end{cvitems}

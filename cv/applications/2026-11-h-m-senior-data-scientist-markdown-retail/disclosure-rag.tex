@@ -1,0 +1,10 @@
+% Facts as checked 2026-11-24 against the repository (commit f020ebb) for the Swedbank application.
+\cvproject{Multi-Agent RAG over Swedish Company Disclosures}{Python, LangGraph, Vertex AI, BigQuery}{Swedish-Disclosure-RAG}{https://github.com/douglasf01/Swedish-Disclosure-RAG}{2026}
+\begin{cvitems}
+  \item Built and deployed an agentic system for questions about Nasdaq Stockholm companies: a supervisor routes each
+        question to search and SQL agents, and a judge agent merges their findings with a source for every claim.
+  \item Evaluated on 32 labelled questions: answered all 25 answerable and refused 6 of 7 unanswerable. A deploy only
+        goes out if retrieval quality stays above a threshold.
+  \item Runs on Google Cloud Run with a scheduled ingestion job, infrastructure in Terraform, CI/CD in GitHub Actions
+        and a dashboard of volume, latency and cost.
+\end{cvitems}

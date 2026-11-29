@@ -1,0 +1,9 @@
+I have built and deployed an end-to-end RAG application on my own: an assistant that answers questions about Nasdaq Stockholm companies.
+
+- Data: a scheduled job collects press releases, report PDFs and insider trades twice per weekday.
+- Retrieval: documents are split into passages and searched with hybrid search (BM25 and multilingual E5 embeddings). Answers from reports cite the page.
+- Generation: specialist agents search or query the data, and every claim in the answer must cite a retrieved source. An answer without a source is replaced by a refusal.
+- Evaluation: 32 labelled questions. The system answered all 25 answerable questions, cited the labelled source in all 21 cases that have one and refused 6 of 7 unanswerable ones. A deploy is blocked if retrieval quality drops below a threshold.
+- Delivery: FastAPI service on Google Cloud Run, infrastructure in Terraform, tests in CI and a dashboard of volume, latency and cost.
+
+At Himode I also fine-tuned and served open-weight language models (Gemma, Qwen) on GPUs with vLLM and SGLang.

@@ -1,0 +1,11 @@
+\cvproject{Multi-Agent RAG Service on Google Cloud}{Python, FastAPI, Docker, Terraform, BigQuery}{Swedish-Disclosure-RAG}{https://github.com/douglasf01/Swedish-Disclosure-RAG}{2026}
+\begin{cvitems}
+  \item Built and deployed an LLM service that answers questions about Nasdaq Stockholm companies from press
+        releases, financial reports and insider trades. It is served through a FastAPI API in a Docker container on
+        Cloud Run, with a daily ingestion job, started by Cloud Scheduler, that loads BigQuery.
+  \item CI/CD in GitHub Actions: linting and 58 unit tests run on every change, and the pipeline builds the image
+        and deploys the service. All infrastructure is defined in Terraform, and the service, the ingestion job and
+        the deployment each have a service account with only the access they need.
+  \item Monitoring and evaluation: every request is logged and feeds a dashboard of volume, latency and cost.
+        A labelled test set measures answer quality (24 of 25 answerable questions answered).
+\end{cvitems}

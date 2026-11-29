@@ -1,0 +1,9 @@
+\cvproject{Time Series Forecasting with Tested Uncertainty}{Python, statsmodels, arch, scikit-learn}{Financial-Time-Series-Forecasting}{https://github.com/douglasf01/Financial-Time-Series-Forecasting}{2026}
+\begin{cvitems}
+  \item Team course project on seven daily series over 5,456 days. Built 200-day forecasts from a GARCH volatility
+        model whose 95\% intervals cover 93--96\% of outcomes at every horizon in a rolling backtest.
+  \item Found that the original interval method was wrong: it covered 100\% where 95\% was intended and was 14 times
+        too wide at 200 days. Replaced it and measured coverage and width for each method.
+  \item Found and fixed data errors: each 50-day gap had become one false daily return (30\% where the largest real
+        one is 6\%). Filled the gaps from the related series, cutting the error by 22\% with intervals that cover 97\%.
+\end{cvitems}

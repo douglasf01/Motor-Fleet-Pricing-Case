@@ -1,0 +1,42 @@
+% Full CV: everything included. For a job-specific CV, copy this file
+% (e.g. to acme.tex), comment out the lines you do not need, reorder
+% freely, and build with `make acme`.
+\documentclass{cv}
+
+\input{sections/header}
+
+\begin{document}
+\makecvheader
+
+\input{sections/summary}
+
+\section{Experience}
+\input{entries/experience/himode}
+\input{entries/experience/partille}
+\input{entries/experience/tutoring}
+\input{entries/experience/earlier}
+
+\section{Education}
+\input{entries/education/msc}
+\input{entries/education/msc-thesis}
+\input{entries/education/bsc}
+\input{entries/education/freestanding}
+\input{entries/education/upper-secondary}
+
+\section{Projects}
+\input{entries/projects/nato-cuas}
+\input{entries/projects/disclosure-rag}
+\input{entries/projects/tabpfn-knn}
+\input{entries/projects/forecasting}
+\input{entries/projects/pricing-case}
+\input{entries/projects/live-stock-prices}
+\input{entries/projects/mcp-server}
+\input{entries/projects/password-manager}
+\input{entries/projects/statistics-coursework}
+\input{entries/projects/applied-ml-coursework}
+\input{entries/projects/media-server}
+\input{entries/projects/drawing-program}
+
+\input{sections/skills}
+
+\end{document}

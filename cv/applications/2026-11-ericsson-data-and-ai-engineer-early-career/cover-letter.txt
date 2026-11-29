@@ -1,0 +1,21 @@
+Gothenburg, 12 November 2026
+
+Application: Data & AI Engineer, Early Career Program (Innovate track)
+
+Dear hiring team,
+
+I finish my master's in mathematical statistics at the University of Gothenburg in January 2027, and I am applying for the role of Data & AI Engineer in the Innovate track of your Early Career Program.
+
+The work your ad describes, building and evaluating AI tools, agents and RAG for people who do other work, is what I have built most recently. This month I put a multi-agent assistant into operation on Google Cloud. Built with LangGraph, it answers questions from several thousand company documents and a table of trades. A supervisor delegates each question to three specialist agents, two that search text and one that writes SQL, and a final agent combines their findings into one answer with sources. A scheduled pipeline brings in new data, and a dashboard shows latency and cost. The code is public on my GitHub.
+
+Most of the effort went into evaluation. Every claim in an answer must cite a source the system actually retrieved, or the answer is replaced by a refusal, and a set of labelled questions measures the quality of the answers. Your ad also names MCP. For a coding challenge I built an MCP server that gives an AI assistant a tool for looking up shipments, and it taught me that a tool for a language model has to be written for the model: when a lookup fails, the error message must tell it what to do next.
+
+Behind this is a broader base in machine learning and data. At the investment firm Himode last summer I built a pipeline that fine-tunes language models, with datasets prepared from PostgreSQL and experiments tracked in MLflow. For four years I worked part-time in a municipal finance office, where I built Power BI reports and small tools for colleagues who do not program. That is where I learned to start from what the user needs.
+
+I have not worked with radio or telecommunications. The nearest I have come is the NATO NCIA counter-drone data challenge this autumn, where I built a tracker from radar and RF sensor reports. Much of that work was learning from the data how each sensor was wrong in its own way, and I would like to learn the radio domain from your engineers in the same manner.
+
+The programme's rotations and international placement appeal to me, and I am willing to relocate for the role. I can start in February 2027 and would be glad to tell you more in an interview.
+
+Kind regards,
+
+Douglas Fernstedt

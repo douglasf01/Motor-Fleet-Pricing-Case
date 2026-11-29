@@ -1,0 +1,8 @@
+Dear Hiring Team,
+
+I finish my MSc in Mathematical Statistics (statistical learning and AI) at the University of Gothenburg in January 2027. Markdown Retail appeals to me because a model there is judged by the sell-through and revenue its decisions bring, not by its accuracy. That is how I judged my thesis with the investment firm Himode: a reinforcement learning system that sets a portfolio every week, evaluated on return after trading costs. I have also deployed an agentic LLM system on Google Cloud with CI/CD, and would like to help the team use agents to run experiments.
+
+I know this is a senior role. If a more junior level fits better, I would welcome that too. I am moving to Stockholm and can start in February 2027.
+
+Kind regards,
+Douglas Fernstedt

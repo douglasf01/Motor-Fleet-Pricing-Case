@@ -1,0 +1,9 @@
+\cvproject{Multi-Agent RAG over Swedish Company Disclosures}{Python, LangGraph, BigQuery, Terraform}{Swedish-Disclosure-RAG}{https://github.com/douglasf01/Swedish-Disclosure-RAG}{2026}
+\begin{cvitems}
+  \item Built a data pipeline that collects press releases, report PDFs and insider trades twice per weekday into
+        SQLite, builds two search indexes (BM25 and embeddings) and loads the trades into BigQuery.
+  \item Point in time: every question has an ``as of'' date that the server applies inside every search and around
+        every SQL query, so no agent can see data published later. The SQL agent can only read one view.
+  \item Agents answer questions with a source for every claim. Deployed on Google Cloud Run with infrastructure in
+        Terraform and 53 tests in CI.
+\end{cvitems}

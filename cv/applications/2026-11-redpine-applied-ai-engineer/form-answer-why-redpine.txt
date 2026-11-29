@@ -1,0 +1,3 @@
+Question: Why are you interested in working at Redpine?
+
+I have built a small version of what you work on: an assistant that answers only with sources it retrieved, and an MCP server. In that project the data set the limit, not the model. With press releases alone it answered 18 of 25 test questions, and with more sources it answered all 25. Redpine works on that same problem at scale.

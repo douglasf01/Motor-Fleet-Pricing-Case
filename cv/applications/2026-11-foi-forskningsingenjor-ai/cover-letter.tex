@@ -1,0 +1,38 @@
+% Personligt brev till FOI, Praktiskt inriktad forskningsingenjör inom AI (Linköping, ref FOI-PERS-2026-1090).
+% Språkregler: README.md under "Swedish version" och sv/language-corrections.md.
+% Bygg från cv/-roten:
+%   latexmk -pdf -outdir=build/applications/2026-11-foi-forskningsingenjor-ai applications/2026-11-foi-forskningsingenjor-ai/cover-letter.tex
+\documentclass{cv}
+\usepackage[swedish]{babel}
+\geometry{hmargin=2.4cm,top=1.6cm,bottom=2cm}
+\AtBeginDocument{\hypersetup{pdftitle={Douglas Fernstedt -- Personligt brev}}}
+
+\input{applications/2026-11-foi-forskningsingenjor-ai/header}
+
+\begin{document}
+\makecvheader
+\fontsize{10.5}{14.5}\selectfont
+\setlength{\parskip}{9pt}
+\vspace{18pt}
+
+Göteborg, 15 november 2026
+
+\textbf{Ansökan: Praktiskt inriktad forskningsingenjör inom AI (FOI-PERS-2026-1090)}
+
+Hej,
+
+Jag söker tjänsten som praktiskt inriktad forskningsingenjör inom AI hos er. I januari 2027 tar jag min masterexamen i matematisk statistik vid Göteborgs universitet, med inriktning mot statistisk inlärning och AI. Det är ingen civilingenjörsexamen, men utbildningen har samma tyngdpunkt på matematik, maskininlärning och programmering.
+
+Ni beskriver ett arbete där AI-teknik ska bli praktiskt fungerande lösningar och där modellerna körs lokalt i kontrollerade miljöer. Det ligger nära det jag gjorde i somras hos investeringsbolaget Himode. Där körde jag de öppna språkmodellerna Gemma och Qwen på GPU:er med vLLM och finjusterade dem på bolagsnyheter. Jag lade också till en inferensmotor som laddar basmodellen en gång och väljer finjusterad adapter per anrop. En stor del av tiden gick åt till det praktiska, till exempel att få inferens och träning att samsas om minnet på samma GPU.
+
+Närmast er verksamhet kommer jag i NATO:s datautmaning om drönarbekämpning, som jag deltog i under hösten. Uppgiften var att följa små drönare utifrån rapporter från radar, radiosensorer, kameror och akustiska sensorer. Jag byggde en spårare med Kalmanfilter och tränade transformermodeller som skiljer drönare från störningar. Radiokommunikation och signalanalys har jag däremot inte arbetat med. Sensorerna levererade färdiga rapporter och inte rå signal, så det området behöver jag lära mig hos er.
+
+Ni vill också ha någon som utvecklar AI-baserade verktyg och gör dem tillgängliga för medarbetarna. Under hösten har jag byggt en AI-assistent där varje påstående måste hänvisa till en källa som systemet har hämtat. Saknas källan får användaren i stället beskedet att frågan inte går att besvara. Åt en annan student körde jag taligenkänningsmodellen Whisper lokalt för att transkribera intervjuer till en kandidatuppsats. På Partille kommun, där jag arbetade i fyra år vid sidan av studierna, byggde jag rapporter åt kollegor på ekonomikontoret.
+
+Jag är svensk medborgare och införstådd med att anställningen kräver säkerhetsprövning med registerkontroll. I dag bor jag i Göteborg och jag flyttar till Linköping för tjänsten. Start i februari 2027 passar mig bra och jag berättar gärna mer i en intervju.
+
+Med vänliga hälsningar,
+
+Douglas Fernstedt
+
+\end{document}

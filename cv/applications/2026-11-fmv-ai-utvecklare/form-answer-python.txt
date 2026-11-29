@@ -1,0 +1,6 @@
+Jag har arbetat med Python sedan 2023, i studier, anställning och egna projekt. Exempel:
+
+- Himode (jun–aug 2026, anställning): pipeline för träning och körning av modeller på flera GPU:er, med dataset från PostgreSQL och experimentspårning i MLflow.
+- Backend för en webbtjänst (2026): REST API i FastAPI, ett schemalagt dataflöde som laddar data till BigQuery, 53 enhetstester i CI och drift som container på Google Cloud Run.
+- MCP-server (2025–2026): integration som hämtar data från en extern webbplats med Playwright och returnerar den strukturerat, med validering av indata och tester som körs offline.
+- Examensarbete (2026): system i drift som varje vecka automatiskt viktar portföljen, planerar order och tar fram rapporter.

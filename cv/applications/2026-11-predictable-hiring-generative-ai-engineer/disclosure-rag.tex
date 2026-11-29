@@ -1,0 +1,12 @@
+\cvproject{Multi-Agent Company Research Assistant}{Python, LangGraph, Gemini, BigQuery, FastAPI}{Swedish-Disclosure-RAG}{https://github.com/douglasf01/Swedish-Disclosure-RAG}{2026}
+\begin{cvitems}
+  \item Built and deployed an agentic assistant that answers questions about Nasdaq Stockholm companies from 3,045
+        press releases, 682 financial reports and 3,725 insider trades. A supervisor plans each question as a
+        structured output and assigns it to specialist agents, which call search and SQL tools in a loop.
+  \item Retrieval: hybrid keyword and embedding search over passages, with report answers cited by page. Compared
+        keyword, embedding and hybrid search on labelled questions.
+  \item Evaluation: on 32 labelled questions the full agent team answered all 25 answerable ones and refused 6 of the 7
+        that cannot be answered, at 3.4 seconds mean latency and about 0.2 US cents per question.
+  \item Reliability enforced in code: every claim must cite a retrieved source, and no agent sees anything published
+        after the question's date. Runs on Google Cloud with Terraform, CI/CD and a dashboard of latency and cost.
+\end{cvitems}

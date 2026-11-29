@@ -1,0 +1,37 @@
+% CV till FMV, AI-utvecklare (infrastrukturstaben, Stockholm, sista ansökningsdag 9 december 2026).
+% Annonsen är på svenska. FMV tar inte emot personligt brev, så CV:t ska själv visa hur kraven uppfylls.
+% Därför två sidor. Filerna i mappen är kopior för just det här jobbet.
+% Språkregler: README.md under "Swedish version" och sv/language-corrections.md.
+% Bygg: ./apply.py build fmv
+\documentclass{cv}
+\usepackage[swedish]{babel}
+
+\input{applications/2026-11-fmv-ai-utvecklare/header}
+
+\begin{document}
+\makecvheader
+
+\input{applications/2026-11-fmv-ai-utvecklare/summary}
+
+\input{applications/2026-11-fmv-ai-utvecklare/skills}
+
+\section{Erfarenhet}
+\input{applications/2026-11-fmv-ai-utvecklare/himode}
+\input{applications/2026-11-fmv-ai-utvecklare/partille}
+\input{applications/2026-11-fmv-ai-utvecklare/tutoring}
+
+\section{Projekt}
+\input{applications/2026-11-fmv-ai-utvecklare/disclosure-rag}
+\newpage % annars hamnar rubriken sist på sida 1 och punkten på sida 2
+\input{applications/2026-11-fmv-ai-utvecklare/mcp-server}
+\input{applications/2026-11-fmv-ai-utvecklare/live-stock-prices}
+\input{applications/2026-11-fmv-ai-utvecklare/whisper}
+\input{applications/2026-11-fmv-ai-utvecklare/nato}
+\input{applications/2026-11-fmv-ai-utvecklare/password-manager}
+\input{applications/2026-11-fmv-ai-utvecklare/media-server}
+
+\section{Utbildning}
+\input{applications/2026-11-fmv-ai-utvecklare/msc}
+\input{applications/2026-11-fmv-ai-utvecklare/bsc}
+
+\end{document}

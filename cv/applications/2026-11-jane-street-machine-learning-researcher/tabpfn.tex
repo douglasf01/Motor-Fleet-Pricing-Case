@@ -1,0 +1,9 @@
+\cvproject{Do TabPFN and TabICL Attend Like k-Nearest Neighbors?}{Python, PyTorch}{TabPFN-TabICL-vs-KNN}{https://github.com/douglasf01/TabPFN-TabICL-vs-KNN}{2026}
+\begin{cvitems}
+  \item Tested whether tabular foundation models behave like a learned nearest-neighbour classifier, on five imbalanced
+        OpenML datasets with eight seeds each (course project in Deep Machine Learning).
+  \item Extracted test-to-train attention from the model internals: the most attended rows overlap with the nearest
+        neighbours far above chance (35\% vs 1.5\% for TabPFN), yet those neighbours receive under 11\% of total attention.
+  \item Showed that restricting the context to the nearest neighbours lowered accuracy in all 40 tested settings: the
+        models exploit locality but are not merely nearest-neighbour classifiers.
+\end{cvitems}

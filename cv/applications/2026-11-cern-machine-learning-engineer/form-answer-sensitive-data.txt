@@ -1,0 +1,5 @@
+Answer: Yes (financial data in the public sector, not healthcare)
+
+For four years at Partille Municipality I processed the municipality's outgoing payments, executing payment files worth up to SEK 100 million per day, and kept the accounts for its financial investments (about SEK 1 billion). This is financial data handled under public-sector rules, where access is restricted and every payment must be correct and traceable.
+
+I have not worked with clinical data in a regulated setting. In my master's course Data Science for Biomedicine I analysed biomedical data with survival analysis, linear mixed models and clinical trial simulation.

@@ -1,0 +1,21 @@
+Gothenburg, 15 November 2026
+
+Application: AI Engineer
+
+Dear hiring team,
+
+I am applying for your AI Engineer role. What caught my attention is that the AI enablement team does not ship features itself but shows the product teams how to build them. To teach that, you have to know what makes an AI system fail and how to prevent it, which is what I have spent this autumn on. I finish my master's in mathematical statistics at the University of Gothenburg in January 2027.
+
+This autumn I built and deployed an assistant in which a team of LLM agents answers questions about Swedish listed companies. A supervisor plans each question as a structured output and hands it to specialist agents, which call search and SQL tools in a loop. Most of the work went into the ways it can fail. An agent could keep calling tools without ever answering, so its loop stops after five rounds. An answer could sound right without support, so every claim has to point to a document the system retrieved, and otherwise the user is told that the question cannot be answered. The agent that writes SQL cannot change or delete anything, because it is only allowed to read one table.
+
+To find out whether this works I wrote 32 test questions with known answers. The assistant answered all 25 that have an answer in the sources. The other 7 have no answer there, and it correctly refused 6 of them. A simpler version with a single agent refused all 7 but answered only 18 of the 25, so adding agents made the system answer more and also made it guess once, which I would not have seen without the test. The assistant runs as a FastAPI service on Google Cloud with the infrastructure in Terraform, and every question it gets is logged to a dashboard of volume, latency and cost.
+
+Two other things are close to your list. I have built an MCP server that gives an LLM assistant a tool for looking up shipments, and last summer at the investment firm Himode I served and fine-tuned open-weight models on GPUs. Your products are built on optimization, and I am taking Large-Scale Optimization this semester after Nonlinear Optimization, so the mathematics your product teams work with is familiar to me.
+
+Two things you ask for I have not done. The assistant is a public demo, so I have not kept an AI product running for real users and improved it from how they use it. I have also not coached developers in a job. What I have done is explain my work to others: at Himode I presented each week what I had tested, at Partille Municipality I built Power BI reports for colleagues in the finance office, and I tutor a child in mathematics every week as a volunteer.
+
+I live in Gothenburg. February 2027 is when I can start, and I would be glad to show you the assistant in an interview.
+
+Kind regards,
+
+Douglas Fernstedt

@@ -1,0 +1,1 @@
+I have built a multi-agent RAG assistant with LangGraph, where a supervisor routes each question to specialist agents that call search and SQL tools, and a judge agent merges their findings into a cited answer. I have also built an MCP server that gives an LLM agent a tool for looking up shipments, and I use Claude Code daily.

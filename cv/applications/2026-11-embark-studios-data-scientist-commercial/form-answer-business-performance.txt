@@ -1,0 +1,3 @@
+Question: If you have, please shortly describe your experience tracking business performance and providing actionable insights to stakeholders?
+
+On a small scale. At Partille Municipality I built Power BI reports on IT purchasing costs for colleagues in the finance office. In my summer position at Himode I tested trading ideas and reported each week which ones held up, so the firm knew what to continue and what to drop. I have not tracked the performance of a commercial product.

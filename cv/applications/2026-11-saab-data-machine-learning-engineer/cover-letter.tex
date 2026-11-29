@@ -1,0 +1,53 @@
+% Cover letter for Saab, Data & Machine Learning Engineer.
+% Build from the cv/ root:
+%   latexmk -pdf -outdir=build/applications/2026-11-saab-data-machine-learning-engineer applications/2026-11-saab-data-machine-learning-engineer/cover-letter.tex
+\documentclass{cv}
+\geometry{hmargin=2.4cm,top=1.6cm,bottom=2cm}
+\AtBeginDocument{\hypersetup{pdftitle={Douglas Fernstedt -- Cover letter}}}
+
+\input{applications/2026-11-saab-data-machine-learning-engineer/header}
+
+\begin{document}
+\makecvheader
+\fontsize{10.5}{14.5}\selectfont
+\setlength{\parskip}{9pt}
+\vspace{18pt}
+
+Gothenburg, 10 November 2026
+
+\textbf{Application: Data \& Machine Learning Engineer, Airborne Early Warning}
+
+Dear hiring team,
+
+I finish my master's in mathematical statistics at the University of Gothenburg in January 2027, and I am applying
+for the role of Data \& Machine Learning Engineer in your Airborne Early Warning organisation.
+
+What drew me to the ad is the data. This autumn I took part in the NATO NCIA counter-drone data challenge, where
+the task was to turn reports from radars, RF sensors, cameras and acoustic sensors into tracks of small drones.
+Much of that work was not modelling but finding out how each sensor was wrong in its own way: clock lags,
+constant azimuth offsets, duplicated radar streams. Error maps fitted per radar brought the median position error
+down from 30--49 metres to 10--20 metres, and only then was there something worth giving to a tracker and a
+classifier. I would like to keep working with data of that kind, on a system that is actually flown.
+
+I am as interested in keeping a model running as in building it. For my thesis I built a reinforcement learning system for
+equity portfolios, from the raw data to a scheduled weekly run that autonomously fetches
+new data, runs the model, plans the orders and writes a report. Every result can be reproduced from its recorded seed, configuration and code version. At
+Himode last summer I built a training pipeline for language models with MLflow tracking, and kept a shared journal
+of every experiment, including the ones that failed, so that colleagues could see what had already been tried.
+
+Your ad describes an area that is still being set up, where part of the job is helping others use data and machine
+learning. For four years I worked part-time in the finance office of Partille Municipality. There I built Power BI
+reports on purchasing costs and tested automatic reading of invoices in Python, together with colleagues who do not
+program. Explaining what a method can and cannot do, to the people who will rely on it, is work I enjoy.
+
+I have not yet worked with Spark, Kafka or Airflow. The tools I know, I learned because a problem needed them,
+and I expect to learn these in the same way.
+
+I live in Gothenburg and can start in February 2027. My transcript and degree certificate are attached. I would be
+glad to tell you more in an interview.
+
+Kind regards,
+
+Douglas Fernstedt
+
+\end{document}

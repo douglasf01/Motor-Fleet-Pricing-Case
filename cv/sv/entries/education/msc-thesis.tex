@@ -1,0 +1,15 @@
+% Lång version av examensarbetet som egen post. msc.tex har redan en kort
+% version i sina två första punkter: använd den ena eller den andra, inte båda.
+\cventry{Examensarbete på masternivå}{Risk-Adjusted Reinforcement Learning for Dynamic Equity Portfolios Under Realistic Trading Costs}{med Himode}{2026 -- jan 2027}
+\begin{cvitems}
+  \item Utvecklade en agent för förstärkningsinlärning (PPO) som bestämmer hur en portfölj av svenska aktier ska viktas.
+        Modellen är en permutationsekvivariant actor-critic som tränas på point-in-time-data med ett investeringsuniversum
+        som ändras över tid. Varje beslut belastas med courtage, spread och marknadspåverkan. En exekveringsmotor på
+        timnivå stämmer exakt mot QuantConnects LEAN.
+  \item Över 348 veckobeslut (2019 till augusti 2025) ger den valda modellen 18,1~\% per år mot 12,9~\% för index, med en
+        informationskvot på 1,13 efter alla kostnader. På en förseglad testperiod om 57 veckor ger den 24,9~\% mot 22,0~\%.
+  \item Aktieurvalet är statistiskt signifikant under utvecklingsperioden (femfaktoralfa på 5,8~\% per år) och står sig efter en
+        korrigering med deflated Sharpe ratio för antalet prövade modeller. Den aktiva avkastningen ligger över
+        5 procentenheter upp till 100 miljoner kronor i kapital.
+  \item Strategin används nu för paper trading hos IG, med automatiserad veckovis körning, orderplanering och rapportering.
+\end{cvitems}

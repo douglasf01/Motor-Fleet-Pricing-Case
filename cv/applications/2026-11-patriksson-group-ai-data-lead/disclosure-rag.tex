@@ -1,0 +1,11 @@
+\cvproject{AI Assistant with Several Agents}{Python, LangGraph, Gemini, FastAPI, BigQuery}{Swedish-Disclosure-RAG}{https://github.com/douglasf01/Swedish-Disclosure-RAG}{2026}
+\begin{cvitems}
+  \item Built and deployed an assistant that answers questions about Swedish listed companies from 3,045 press
+        releases, 682 financial reports and 3,725 insider trades. A coordinating agent hands each question to
+        specialist agents, which search the documents and query a database.
+  \item Made it safe to rely on: every claim must point to a source the system retrieved, and an answer without one
+        is replaced by a refusal.
+  \item Measured how well it works on 32 test questions with known answers: it answered all 25 that have an answer
+        and refused 6 of the 7 that have none, at 3.4 seconds and about 0.2 US cents per question.
+  \item Runs on Google Cloud with a scheduled job that collects new data and a dashboard of usage, speed and cost.
+\end{cvitems}

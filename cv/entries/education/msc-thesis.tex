@@ -1,0 +1,11 @@
+\cventry{Master's thesis}{Risk-Adjusted Reinforcement Learning for Dynamic Equity Portfolios Under Realistic Trading Costs}{with Himode}{2026 -- Jan 2027}
+\begin{cvitems}
+  \item Developed a reinforcement learning (PPO) portfolio allocator for Swedish equities with a permutation-equivariant
+        actor-critic, point-in-time data and a dynamic investment universe, in which every decision incurs commissions,
+        spreads and market impact. An hourly execution engine reconciles exactly against QuantConnect's LEAN.
+  \item Over 348 weekly decisions (2019 to August 2025), the selected model returns 18.1\% per year against 12.9\% for
+        the index, at an information ratio of 1.13 after all costs; on a 57-week holdout it returns 24.9\% against 22.0\%.
+  \item Stock selection is statistically significant in development (five-factor alpha of 5.8\% per year) and survives a
+        deflated Sharpe ratio correction for model search; active return remains above 5 percentage points up to SEK 100 million.
+  \item The strategy is now in live paper trading at IG, with automated weekly scoring, order planning and reporting.
+\end{cvitems}

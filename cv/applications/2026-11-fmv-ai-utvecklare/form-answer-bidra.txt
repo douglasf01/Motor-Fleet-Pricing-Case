@@ -1,0 +1,5 @@
+Jag kan bidra med erfarenhet av att bygga RAG-tjänster från prototyp till drift. Jag har driftsatt en assistent som läser in pressmeddelanden och rapporter i PDF-format, söker i dem och svarar med hänvisning till källan. Kvaliteten mäter jag med testfall för sökrelevans, källtrogenhet och svarskvalitet.
+
+Säker informationshantering bygger jag in från början. Reglerna ligger i koden, så ett svar utan källa stoppas. Varje del av tjänsten har bara de behörigheter den behöver.
+
+Jag har också kört öppna språkmodeller på GPU med vLLM och SGLang. Varje dag skriver jag kod med AI-agenter och kan bidra till hur FMV arbetar med AI-assisterad utveckling.

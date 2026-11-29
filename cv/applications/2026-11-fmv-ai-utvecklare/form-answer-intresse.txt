@@ -1,0 +1,5 @@
+Tjänsten handlar om att göra språkmodeller till tjänster som fungerar i praktiken. Det är det jag har arbetat mest med det senaste året. Min RAG-assistent gick från prototyp till driftsatt tjänst med testfall för sökrelevans och källtrogenhet, vilket är samma typ av arbete som FMV beskriver.
+
+Min masterutbildning i statistisk inlärning och AI ger mig grunden för att utvärdera om en AI-lösning faktiskt fungerar. Det är en del av tjänsten som jag tycker är särskilt intressant.
+
+Jag vill också arbeta med något som stärker Sveriges försvar. I NATO:s datautmaning om drönarbekämpning arbetade jag med ett problem från försvaret. Hos FMV vill jag fortsätta inom det området.

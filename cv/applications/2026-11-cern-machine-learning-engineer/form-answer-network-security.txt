@@ -1,0 +1,9 @@
+Answer: Yes
+
+My experience comes from my own projects, not from a security role at an employer.
+
+Cloud service (Swedish-Disclosure-RAG on Google Cloud): I designed the access control in Terraform. The web service, the scheduled ingestion job and the deploy pipeline each run as their own service account with least privilege: the service can only read the BigQuery dataset, the ingestion job can write to it, and only the scheduler's account may start the ingestion job. Deploys from GitHub Actions authenticate through workload identity federation (OIDC), so no keys are stored, and only the main branch of the repository can obtain a token.
+
+Home Kubernetes cluster: I set up a two-node cluster on Ubuntu with its services exposed through Nginx with TLS certificates.
+
+Encryption: I built a password vault in C++ with AES-256-GCM and PBKDF2 key derivation, where the authentication tag detects tampering, and documented its threat model.

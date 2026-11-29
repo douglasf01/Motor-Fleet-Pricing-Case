@@ -1,0 +1,3 @@
+build/
+applications/*/cv.*
+!applications/*/cv.tex

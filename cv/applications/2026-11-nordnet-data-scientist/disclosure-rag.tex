@@ -1,0 +1,13 @@
+\cvproject{Multi-Agent RAG over Swedish Company Disclosures}{Python, LangGraph, Gemini, BigQuery}{Swedish-Disclosure-RAG}{https://github.com/douglasf01/Swedish-Disclosure-RAG}{2026}
+\begin{cvitems}
+  \item Built and deployed an agentic assistant that answers questions about Nasdaq Stockholm companies from press
+        releases, financial reports and insider trades. A supervisor routes each question to the specialist agents
+        it needs. Two use hybrid search and one writes SQL against BigQuery.
+  \item Evaluation: on 32 labelled test questions the system answered 24 of the 25 answerable ones, and no answer
+        used information from after the question's date. Keyword, embedding and hybrid search are compared on the
+        same questions.
+  \item Guardrails enforced in code, not in the prompt: every claim must cite a retrieved source, no agent sees
+        anything published after the question's date, and the SQL agent is limited to a single \texttt{SELECT} on one view.
+  \item Production on Google Cloud: a FastAPI service on Cloud Run, a daily ingestion job, infrastructure in
+        Terraform, and tests and deployment through GitHub Actions. A dashboard monitors volume, latency and cost.
+\end{cvitems}

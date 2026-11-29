@@ -1,0 +1,48 @@
+% Svenskt CV, fullständig version: motsvarar main.tex, men all text ligger
+% under sv/ så att den engelska versionen inte påverkas.
+% För ett jobbspecifikt CV: kommentera bort de rader som inte behövs och ordna
+% om fritt. Korta en enskild post genom att kommentera bort \item-rader i en kopia.
+% Bygg: make main-sv   (ger main-sv.pdf)
+% Ny svensk ansökan: ./apply.py new "Företag" "Roll" --lang sv
+% Språkregler för svensk text står i README.md under "Swedish version".
+\documentclass{cv}
+\usepackage[swedish]{babel}
+
+\input{sv/sections/header}
+
+\begin{document}
+\makecvheader
+
+\input{sv/sections/summary}
+
+\section{Utbildning}
+\input{sv/entries/education/msc}
+% Lång version av examensarbetet. Stryk då de två första punkterna i msc.
+% \input{sv/entries/education/msc-thesis}
+\input{sv/entries/education/bsc}
+\input{sv/entries/education/freestanding}
+\input{sv/entries/education/upper-secondary}
+
+\section{Erfarenhet}
+\input{sv/entries/experience/himode}
+\input{sv/entries/experience/partille}
+\input{sv/entries/experience/tutoring}
+\input{sv/entries/experience/earlier}
+
+\section{Projekt}
+\input{sv/entries/projects/nato-cuas}
+\input{sv/entries/projects/disclosure-rag}
+\input{sv/entries/projects/tabpfn-knn}
+\input{sv/entries/projects/forecasting}
+\input{sv/entries/projects/pricing-case}
+\input{sv/entries/projects/live-stock-prices}
+\input{sv/entries/projects/mcp-server}
+\input{sv/entries/projects/password-manager}
+\input{sv/entries/projects/statistics-coursework}
+\input{sv/entries/projects/applied-ml-coursework}
+\input{sv/entries/projects/media-server}
+\input{sv/entries/projects/drawing-program}
+
+\input{sv/sections/skills}
+
+\end{document}

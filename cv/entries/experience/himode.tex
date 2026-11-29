@@ -1,0 +1,19 @@
+% The memory and SGLang bullets come from the journals in the private repository
+% quantbert/alphamodel-news-rl (branches douglasf_rl and douglasf_sglang), read 2026-11-14.
+\cventry{Quantitative Researcher}{Himode}{summer position, on-site}{Jun 2026 -- Aug 2026}
+\begin{cvitems}
+  \item Investigated whether Swedish company news, primarily earnings reports, contains tradeable information, covering
+        data preparation in PostgreSQL, model training, evaluation and performance tuning.
+  \item Built a reinforcement learning pipeline (GRPO with LoRA adapters on top of supervised fine-tuning) that trains
+        Gemma and Qwen language models to produce buy, hold or sell signals from news and company fundamentals.
+  \item Developed gradient-boosted (CatBoost) classifiers on the same events, and ported a long-only direction model to
+        Qlib and LEAN with exact prediction parity and an account-level backtest covering partial fills, costs and funding.
+  \item Ran multi-GPU training on cloud H100 GPUs (Lightning AI) and AMD ROCm machines with vLLM inference, MLflow experiment tracking and
+        Hugging Face Hub for datasets and adapters. Documented all experiments, including negative results, in shared journals.
+  \item Ran vLLM inference and training on the same GPU by capping the engine's memory share and releasing its cache
+        during the backward pass. Traced out-of-memory failures to their cause and fixed them, for example a vision
+        encoder that tried to allocate about 64 GiB at startup.
+  \item Added an SGLang inference backend that loads the base model once and swaps LoRA adapters per request, instead
+        of reloading the model for every checkpoint.
+  \item Presented progress in weekly meetings with the team, where we discussed problems and possible solutions.
+\end{cvitems}

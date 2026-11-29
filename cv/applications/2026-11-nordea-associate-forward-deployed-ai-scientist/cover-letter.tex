@@ -1,0 +1,61 @@
+% Cover letter for Nordea, Associate Forward Deployed AI Scientist.
+% Build from the cv/ root:
+%   latexmk -pdf -outdir=build/applications/2026-11-nordea-associate-forward-deployed-ai-scientist applications/2026-11-nordea-associate-forward-deployed-ai-scientist/cover-letter.tex
+\documentclass{cv}
+\geometry{hmargin=2.4cm,top=1.6cm,bottom=2cm}
+\AtBeginDocument{\hypersetup{pdftitle={Douglas Fernstedt -- Cover letter}}}
+
+\input{applications/2026-11-nordea-associate-forward-deployed-ai-scientist/header}
+
+\begin{document}
+\makecvheader
+\fontsize{10.5}{14.5}\selectfont
+\setlength{\parskip}{9pt}
+\vspace{18pt}
+
+Gothenburg, 12 November 2026
+
+\textbf{Application: Associate Forward Deployed AI Scientist (Job ID 6226)}
+
+Dear hiring team,
+
+I finish my master's in mathematical statistics at the University of Gothenburg in January 2027, and I am applying
+for the role of Associate Forward Deployed AI Scientist in your Forward Deployed AI team.
+
+What drew me to the ad is that the team works inside the business areas, next to the people who will use what
+it builds. I have worked that way before, on a small scale. For four years I worked part-time in the finance office of Partille
+Municipality, where I ran the daily payments and the accounting for the municipal investments. I built Power BI
+reports on IT purchasing costs there and tested automatic reading of invoices in Python, for colleagues who do not
+program. That work taught me that the method was usually the easy part. The hard part was finding out
+what the person actually needed, and being clear about what the tool could and could not do.
+
+Alongside my studies, most of my work has been in machine learning on financial data. At the investment firm Himode last
+summer I built a pipeline that fine-tunes the Gemma and Qwen language models to read Swedish company news and
+give a buy, hold or sell signal, training on rented cloud GPUs through Lightning AI. I kept a shared journal of every experiment, including the ones that failed,
+so that colleagues could see what had already been tried.
+
+The agent work your ad mentions is what I have built most recently. This month I put a multi-agent assistant
+into operation on Google Cloud, built with LangGraph. A supervisor delegates each question about Swedish listed
+companies to three specialist agents, and a final agent combines their findings into one answer with sources. It
+taught me that what makes such a system reliable has to be enforced in code and measured, not asked for in a
+prompt. Earlier, for a coding challenge set by the logistics company Sendify, I built a server that gives an AI
+assistant a tool for looking up shipments.
+
+Your ad speaks of taking applications from concept to production. My thesis, written with Himode,
+went part of that way: a reinforcement learning system for equity portfolios, built from the raw data to a scheduled weekly
+run that fetches new data, runs the model, plans the orders and writes a report. It runs in live paper trading
+today, and every result can be reproduced from its recorded seed, configuration and code version. I know this is a
+long way from production in a bank, with its demands on security and reliability, and that is what I want to
+learn from experienced colleagues.
+
+Nordea's strategy for 2026 to 2030 makes technology, data and AI one of its priorities, and I would like to start my career
+where that work reaches millions of customers. I live in Gothenburg today, and I am able and willing to work
+regularly from any of the offices in your ad under your hybrid model: Stockholm, Copenhagen, Helsinki or one of
+your Polish offices. I can start in February 2027, and I would be glad to tell you
+more in an interview.
+
+Kind regards,
+
+Douglas Fernstedt
+
+\end{document}

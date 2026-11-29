@@ -1,0 +1,9 @@
+Molnbaserad miljö (Google Cloud): jag har ensam implementerat och driftsatt min RAG-assistent och ansvarade för
+- Infrastruktur: definierad i Terraform (Cloud Run, BigQuery, Cloud Scheduler och lagring).
+- CI/CD i GitHub Actions: vid varje ändring körs testerna och en utvärdering av sökkvaliteten. Tjänsten driftsätts bara om sökkvaliteten håller en tröskel.
+- Behörigheter: varje del har ett eget tjänstekonto med bara nödvändiga rättigheter. Driftsättningen sker utan lagrade nycklar.
+- Övervakning: en dashboard med antal frågor, svarstid och kostnad samt en budgetvarning.
+
+GPU-miljöer i Linux (Himode, jun–aug 2026): jag körde träning och inferens av språkmodeller på H100 via en molntjänst och på AMD-maskiner med ROCm. Jag ansvarade för att få körningarna att fungera, bland annat genom att felsöka minnesproblem.
+
+Lokal miljö: jag har satt upp ett eget Kubernetes-kluster med två noder på Ubuntu. Tjänsterna nås via Nginx över TLS.

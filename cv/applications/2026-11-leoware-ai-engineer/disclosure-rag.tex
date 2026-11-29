@@ -1,0 +1,15 @@
+\cvproject{Multi-Agent RAG Assistant on Google Cloud}{Python, LangGraph, Gemini, FastAPI, Docker, Terraform}{Swedish-Disclosure-RAG}{https://github.com/douglasf01/Swedish-Disclosure-RAG}{2026}
+\begin{cvitems}
+  \item Built and deployed an agentic assistant that answers questions about Nasdaq Stockholm companies from 3,045
+        press releases, 682 financial reports and 3,725 insider trades. A supervisor plans each question as a
+        structured output and assigns it to specialist agents, which call search and SQL tools in a loop.
+  \item Retrieval: hybrid keyword and embedding (semantic) search over passages, with report answers cited by page.
+        Compared keyword, embedding and hybrid search on labelled questions.
+  \item Responsible use enforced in code, not in prompts: an answer whose claims do not cite a retrieved source is
+        replaced by a refusal, and the SQL agent gets one read-only query on a single view.
+  \item Evaluation and monitoring: on 32 labelled questions it answered all 25 answerable ones and refused 6 of
+        the 7 that cannot be answered, at 3.4 seconds mean latency and about 0.2 US cents per question. Every
+        question to the live service is logged and feeds a dashboard of volume, latency and cost.
+  \item Deployment: a FastAPI REST service in a Docker container on Cloud Run, calling Gemini through Vertex AI,
+        with the infrastructure in Terraform. GitHub Actions runs linting and the 53 offline tests on every push.
+\end{cvitems}

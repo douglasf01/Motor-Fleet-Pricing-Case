@@ -1,0 +1,9 @@
+Answer: Yes
+
+NATO NCIA Counter-Drone Data Challenge (2026, Python, PyTorch, scikit-learn). I built a system that fuses reports from radar, RF, EO/IR, acoustic and cyber sensors into tracks of small drones, each with position, uncertainty, classification and identity.
+
+Models: transformer models in PyTorch that separate drones from clutter (AUC 0.92 per report), a gradient-boosted model that associates reports with tracks, and per-radar error maps that cut median position error from 30-49 m to 10-20 m. These feed a physical tracker (IMM Kalman filter with Hungarian assignment). The declutter stage removes 89-97% of clutter reports.
+
+Optimisation and evaluation: every model was validated with leave-one-scenario-out, so each score comes from a whole scenario the model never saw in training.
+
+At Himode I also trained Gemma and Qwen language models in PyTorch (supervised fine-tuning, then GRPO with LoRA) on multi-GPU machines, tracked in MLflow and benchmarked against CatBoost classifiers.

@@ -1,0 +1,53 @@
+% Cover letter for Grasp, AI Engineer.
+% Build from the cv/ root:
+%   latexmk -pdf -outdir=build/applications/2026-11-grasp-ai-engineer applications/2026-11-grasp-ai-engineer/cover-letter.tex
+\documentclass{cv}
+\geometry{hmargin=2.4cm,top=1.6cm,bottom=2cm}
+\AtBeginDocument{\hypersetup{pdftitle={Douglas Fernstedt -- Cover letter}}}
+
+\input{applications/2026-11-grasp-ai-engineer/header}
+
+\begin{document}
+\makecvheader
+\fontsize{10.5}{14.5}\selectfont
+\setlength{\parskip}{9pt}
+\vspace{18pt}
+
+Gothenburg, 13 November 2026
+
+\textbf{Application: AI Engineer}
+
+Dear Grasp team,
+
+I am applying for the role of AI Engineer. I finish my master's in mathematical statistics at the University of
+Gothenburg in January 2027.
+
+You automate company and market research for finance. This autumn I built a small system of that kind on my own: an
+assistant that answers questions about companies on Nasdaq Stockholm from their press releases, financial reports
+and insider trades. A supervisor agent plans each question as a structured output and hands it to specialist
+agents, which call search and SQL tools in a loop. It is deployed, and every answer cites the passages it used.
+
+Three things in your ad are things I spent real time on in that project. For retrieval, I compared keyword,
+embedding and hybrid search on labelled questions, and found that the combination was not always the best one. For
+evaluation, I wrote test questions with known answers, some of which cannot be answered at all. I then measured how
+often the system was right, how often it refused when it should, and how long each answer took. For stability, the rules that matter are enforced in code and tested: a
+claim without a retrieved source is not allowed, and no agent may see anything published after the date a question
+is asked about.
+
+Your ad also asks for training custom models. At the investment firm Himode last summer I fine-tuned the Gemma and
+Qwen language models, first with supervised fine-tuning and then with reinforcement learning, so that they read
+Swedish company news and give a buy, hold or sell signal. I kept a journal of every experiment, including the ones
+that failed.
+
+Finance is where I have chosen to apply this. My thesis is a reinforcement learning system for equity portfolios
+that runs in live paper trading, and for four years I worked part-time in a municipal finance office, where I saw
+how much of the work is manual and repetitive. I use Claude Code every day and would make full use of what you offer.
+
+I live in Gothenburg today and would move to Stockholm to work in person. I can start in February 2027, and I would
+be glad to show you the system and tell you more in an interview.
+
+Kind regards,
+
+Douglas Fernstedt
+
+\end{document}

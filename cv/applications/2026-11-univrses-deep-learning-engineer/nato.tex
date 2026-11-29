@@ -1,0 +1,9 @@
+\cvproject{NATO NCIA Counter-Drone Data Challenge: Multi-Sensor Perception}{Python, PyTorch, scikit-learn}{}{}{2026, results pending}
+\begin{cvitems}
+  \item Built a perception system that fuses radar, RF, EO/IR and acoustic sensor reports into one 3D picture of
+        small drones: tracks with position, uncertainty, classification and identity.
+  \item Combined an online tracker on 0.2 s frames (IMM Kalman filter, Hungarian assignment) with transformer
+        models over 3D voxel crops of the scene that separate drones from clutter (AUC 0.92 per report).
+  \item Trained per-radar error maps that reduce median position error from 30--49 m to 10--20 m. All models
+        validated by leaving one scenario out, with unit tests for the package.
+\end{cvitems}

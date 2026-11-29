@@ -1,0 +1,30 @@
+Question: What made you interested in this role?
+
+It combines the two things I want to do: statistics on real behaviour, and building the pipelines, dashboards and tools that others use. After four years in a finance office, the commercial side is what I find most interesting to analyse. I also play a lot of games, mostly Dark Souls and Elden Ring, and would like to do this work on a product I care about.
+
+----------------------------------------
+
+Question: If you have, please shortly describe your experience tracking business performance and providing actionable insights to stakeholders?
+
+On a small scale. At Partille Municipality I built Power BI reports on IT purchasing costs for colleagues in the finance office. In my summer position at Himode I tested trading ideas and reported each week which ones held up, so the firm knew what to continue and what to drop. I have not tracked the performance of a commercial product.
+
+----------------------------------------
+
+Question: Describe your experience with Python:
+
+Python is my main language. At work I have used it to build datasets, train classifiers and run backtests. In my own projects I have built a scheduled data pipeline, a FastAPI web service and an AI assistant, with tests in pytest. For analysis I use pandas, scikit-learn and statsmodels.
+
+----------------------------------------
+
+Question: Describe your experience with SQL:
+
+I built my datasets with SQL from a PostgreSQL database in my summer position. In my own data pipeline I store insider trades in BigQuery and wrote the view that the assistant queries. I am also taking a university course in databases this semester. I have not yet worked with a large analytics warehouse.
+
+----------------------------------------
+
+Question: Something else you want to highlight about your background?
+
+Two things. My degree has trained me in experiment design, including how to size a test with a control and a treatment group, which is the statistics behind A/B tests on pricing. I also use Claude Code every day and have built all my recent projects with it. I live in Gothenburg, will move to Stockholm for the role and can start in February 2027.
+
+----------------------------------------
+

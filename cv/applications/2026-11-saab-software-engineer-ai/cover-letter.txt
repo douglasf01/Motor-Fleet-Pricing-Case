@@ -1,0 +1,21 @@
+Göteborg, 17 november 2026
+
+Ansökan: Software Engineer AI, Solna
+
+Hej,
+
+Jag söker rollen som Software Engineer AI i sektionen Data & AI i Solna. I januari 2027 tar jag min masterexamen i matematisk statistik vid Göteborgs universitet, med inriktning mot statistisk inlärning och AI.
+
+Ni beskriver arbete med bildanalys, tidsserier och AI-agenter, byggt på Torch och Transformers. Alla tre områdena har jag arbetat med i PyTorch eller i egna system. Närmast er verksamhet ligger mitt bidrag till NATO:s tävling om drönarbekämpning. Där byggde jag ett system som följer små drönare utifrån rapporter från radar, radio, kamera och akustiska sensorer. En spårare med Kalmanfilter tar emot rapporterna i steg om 0,2 sekunder. Transformermodeller skiljer drönare från störningar. I en kurs i djupinlärning undersökte min grupp också vad attention-lagren i två färdigtränade modeller faktiskt tittar på.
+
+Bildanalys har jag arbetat med i kursen Applied Machine Learning, där vi byggde bildklassificerare med CNN-modeller både från grunden och med transfer learning. Tidsserier är en del av min utbildning. I kursen Financial Time Series byggde vi prognoser med intervall som täckte 93 till 96 procent av utfallen när 95 procent var målet. AI-agenter byggde jag i höstas, i en assistent där flera agenter svarar på frågor om svenska börsbolag med hjälp av verktyg för sökning och SQL.
+
+I somras arbetade jag hos investeringsbolaget Himode. Där byggde jag en pipeline för fine-tuning av öppna språkmodeller med Hugging Face Transformers och tränade dem på flera GPU:er i Linux. Jag tog också fram dataset med SQL och felsökte körningar som fick slut på minne. Linux och Git använder jag varje dag. Kod skriver jag dagligen tillsammans med AI-agenten Claude Code, vilket ni nämner som meriterande.
+
+Två saker vill jag vara tydlig med. Min erfarenhet av C++ är ett eget projekt, ett krypterat lösenordsvalv. I en anställning har jag inte arbetat med C++. Realtidssystem med hårda tidskrav har jag inte heller byggt. Det närmaste är spåraren ovan och en tjänst som visar aktiekurser i realtid. Båda delarna vill jag lära mig tillsammans med erfarna kollegor.
+
+Jag är svensk medborgare och införstådd med att befattningen kräver säkerhetsprövning. I dag bor jag i Göteborg och jag flyttar till Stockholm för rollen. Jag har även sökt rollerna som AI developer i Solna och Data & Machine Learning Engineer i Göteborg hos er. Start i februari 2027 passar mig bra och jag berättar gärna mer i en intervju.
+
+Med vänliga hälsningar,
+
+Douglas Fernstedt

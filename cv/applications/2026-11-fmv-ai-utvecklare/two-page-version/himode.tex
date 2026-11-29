@@ -1,0 +1,12 @@
+\cventry{Quantitative Researcher}{Himode}{sommaranställning hos ett investeringsbolag, på plats}{jun 2026 -- aug 2026}
+\begin{cvitems}
+  \item Byggde en pipeline i Python för fine-tuning av de öppna språkmodellerna Gemma och Qwen, så att de ger köp-,
+        behåll- eller säljsignaler utifrån bolagsnyheter. Använde Hugging Face (Transformers, PEFT) och vLLM för inferens.
+  \item Körde modellerna på flera GPU:er i Linux (H100 via molntjänst och AMD-maskiner med ROCm). Lade till SGLang som
+        inferensmotor. Basmodellen laddas en gång och LoRA-adaptern väljs per anrop, i stället för att modellen laddas
+        om för varje checkpoint.
+  \item Begränsade inferensmotorns andel av GPU-minnet så att inferens och träning ryms på samma GPU. Felsökte
+        körningar som fick slut på minne och åtgärdade orsaken.
+  \item Tog fram dataset över bolagshändelser med SQL från PostgreSQL-källor. Spårade experimenten i MLflow,
+        dokumenterade även negativa resultat och redovisade på veckomöten vilka idéer som höll.
+\end{cvitems}

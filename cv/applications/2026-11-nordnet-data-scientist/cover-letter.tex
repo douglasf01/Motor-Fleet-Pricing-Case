@@ -1,0 +1,55 @@
+% Cover letter for Nordnet, Data Scientist (AI & Research).
+% Build from the cv/ root:
+%   latexmk -pdf -outdir=build/applications/2026-11-nordnet-data-scientist applications/2026-11-nordnet-data-scientist/cover-letter.tex
+\documentclass{cv}
+\geometry{hmargin=2.4cm,top=1.6cm,bottom=2cm}
+\AtBeginDocument{\hypersetup{pdftitle={Douglas Fernstedt -- Cover letter}}}
+
+\input{applications/2026-11-nordnet-data-scientist/header}
+
+\begin{document}
+\makecvheader
+\fontsize{10.5}{14.5}\selectfont
+\setlength{\parskip}{9pt}
+\vspace{18pt}
+
+Gothenburg, 13 November 2026
+
+\textbf{Application: Data Scientist, AI \& Research}
+
+Dear hiring team,
+
+I am applying for the role of Data Scientist in Nordnet's AI \& Research function. I finish my master's in
+mathematical statistics at the University of Gothenburg in January 2027.
+
+Your ad describes a builder who takes AI from experiment to a production feature on Google Cloud. That is what I
+did this autumn. I built and deployed an assistant that answers questions about companies on Nasdaq Stockholm from
+their press releases, financial reports and insider trades, the same material your customers read before they
+invest. A supervisor agent sends each question to the specialist agents it needs. Two of them search text and one
+writes SQL against BigQuery. The service runs on Cloud Run with a daily ingestion job, infrastructure in Terraform,
+and tests and deployment through GitHub Actions.
+
+I spent the most time on the two things your ad stresses, evaluation and governance. I measured the system
+against test questions with known answers and compared keyword, embedding and hybrid search on them. Every claim
+must cite a retrieved source, no agent sees anything published after the question's date, and the SQL agent can
+only run one read-only query. These rules are enforced in code and tested, which I expect to matter even more in
+a bank.
+
+Before that I worked with language models at the investment firm Himode, where I built a pipeline that fine-tunes
+Gemma and Qwen to read Swedish company news and give a buy, hold or sell signal. My thesis, also with Himode, is a
+reinforcement learning system for equity portfolios that now runs every week in live paper trading. Finance and
+investing are where I have chosen to apply what I study, which is a large part of why Nordnet appeals to me.
+
+I am earlier in my career than your ad describes. What I offer is recent, hands-on work on the kind of system your
+team builds, on your platform, and the habit of measuring before I claim that something works. I have also worked
+close to non-technical colleagues. For four years I worked part-time in the finance office of Partille Municipality,
+where I built reports for colleagues who do not program and learned to explain a result without the method.
+
+I live in Gothenburg today and would move to work from your Stockholm office under the hybrid model. I can start
+in February 2027, and I would be glad to tell you more in an interview.
+
+Kind regards,
+
+Douglas Fernstedt
+
+\end{document}

@@ -1,0 +1,10 @@
+\cvproject{Retrieval Assistant with Cited Sources}{Python, LangGraph, Gemini, FastAPI, BigQuery}{Swedish-Disclosure-RAG}{https://github.com/douglasf01/Swedish-Disclosure-RAG}{2026}
+\begin{cvitems}
+  \item Built and deployed an assistant in which LLM agents answer questions about listed companies from 3,045 press
+        releases, 682 reports and 3,725 insider trades, using hybrid search with report answers cited by page.
+  \item Enforced in code that every claim cites a retrieved source, and an answer without one is replaced by a
+        refusal. No agent sees anything published after the question's date.
+  \item Wrote a test set of 32 labelled questions: the system answered all 25 answerable ones and refused 6 of the 7
+        that have no answer. Compared keyword, embedding and hybrid search on the same questions.
+  \item Runs as a containerised API on Google Cloud Run with a daily ingestion job and infrastructure in Terraform.
+\end{cvitems}

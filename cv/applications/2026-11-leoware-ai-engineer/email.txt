@@ -1,0 +1,12 @@
+To: support@leowareit.com
+Subject: Application: Artificial Intelligence (AI) Engineer
+
+Hello,
+
+I am applying for the Artificial Intelligence (AI) Engineer role in Gothenburg. My CV and cover letter are attached.
+
+In short: I finish my master's in mathematical statistics at the University of Gothenburg in January 2027, and this autumn I built and deployed a multi-agent RAG assistant on Google Cloud (Gemini through Vertex AI). I can start in February 2027.
+
+Kind regards,
+Douglas Fernstedt
++46 76 027 99 59

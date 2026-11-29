@@ -1,0 +1,19 @@
+Gothenburg, 15 November 2026
+
+Application: Deep Learning Engineer
+
+Dear hiring team,
+
+I am applying for your Deep Learning Engineer role. I finish my master's in mathematical statistics at the University of Gothenburg in January 2027, with a specialisation in statistical learning and AI. My experience of perception comes from the tracking and sensor fusion side more than from cameras.
+
+The project closest to your work is my entry in NATO's counter-drone data challenge this year. The task was to turn reports from radar, radio, camera and acoustic sensors into one picture of where the drones are. I built a tracker that assigns reports to tracks every 0.2 seconds and estimates position with a Kalman filter, and I trained transformer models in PyTorch on 3D voxel crops of the scene to separate drones from clutter. A large part of the work was analysing where the models were wrong. Each radar turned out to have its own systematic error, and correcting for it brought the median position error down from between 30 and 49 metres to between 10 and 20.
+
+I have also trained and deployed deep learning models at work. Last summer at the investment firm Himode I built a pipeline that fine-tunes open language models on GPUs, and I added an inference backend that loads the base model once and swaps fine-tuned adapters per request. In my coursework I have built CNN image classifiers from scratch and with transfer learning from VGG16 and ResNet50. My code is written to be run by others: my projects have unit tests, and my latest one has a CI workflow that runs them on every push.
+
+Three things you ask for I have not done. My computer vision is at coursework level, so I have not built detection or 3D vision for a product. I have not optimised a model for deployment with pruning or quantization. And my C++ is one project of my own, an encrypted password manager, not embedded integration. What I bring to those gaps is the mathematics that 3D vision rests on, linear algebra and optimization, which is what my degree and my bachelor's thesis on matrix completion are in.
+
+I live in Gothenburg and will move to Stockholm. February 2027 is when I can start, and I would be glad to tell you more in an interview.
+
+Kind regards,
+
+Douglas Fernstedt

@@ -1,0 +1,4 @@
+Answer: No
+
+No project or course of mine has used differential privacy, homomorphic encryption or secure aggregation
+(checked against all CV entries and repos on 2026-11-24).

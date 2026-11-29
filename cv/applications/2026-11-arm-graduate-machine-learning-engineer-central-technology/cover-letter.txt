@@ -1,0 +1,20 @@
+Gothenburg, 24 November 2026
+
+Application: Graduate Machine Learning Engineer - Central Technology, Lund
+Job ID: 2026-18529
+
+Dear Arm Graduate Recruitment team,
+
+I am applying for the Graduate Machine Learning Engineer position in Central Technology. Your team works where models meet hardware: finding out how AI workloads behave on Arm platforms and designing algorithms that make them run better. I finish my master's in mathematical statistics, specialising in statistical learning and AI, at the University of Gothenburg in January 2027.
+
+The closest I have come to this work was last summer at the investment firm Himode, where I fine-tuned and served open-weight language models on NVIDIA H100 and AMD ROCm GPUs. To run inference and training on the same GPU, I capped the inference engine's share of GPU memory and released its cache during the backward pass. When runs failed because they ran out of memory, I traced each failure to its cause, in one case a vision encoder that tried to allocate about 64 GiB at startup. I also added an inference backend that loads the base model once and swaps adapters per request instead of reloading the model.
+
+Applying mathematics to real problems is the work I enjoy most, and understanding what a model actually computes is part of that. In a deep learning course project we extracted attention from two transformer models for tabular data to test whether they behave like nearest-neighbour classifiers. They use locality, but they are not simply KNN. My courses in nonlinear and large-scale optimisation are a good base for hardware-aware optimisation algorithms.
+
+I have not yet written compute kernels in CUDA or Triton, and my knowledge of hardware design is limited. Those are the areas I most want to learn, and I would like to learn them in a team that works on them every day. I program in Python and C++, and my transcript is attached.
+
+I would be glad to relocate to Lund, and I look forward to telling you more in an interview.
+
+Kind regards,
+
+Douglas Fernstedt

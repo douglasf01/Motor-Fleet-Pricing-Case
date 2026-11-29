@@ -1,0 +1,10 @@
+\cventry{Quantitative Researcher}{Himode}{summer position at an investment firm, on-site}{Jun 2026 -- Aug 2026}
+\begin{cvitems}
+  \item Built a training pipeline that fine-tunes Gemma and Qwen language models with reinforcement learning (GRPO with
+        LoRA adapters) to produce trading signals from Swedish company news: datasets and adapters on
+        Hugging Face Hub, GPU training on CUDA and ROCm machines, vLLM inference and MLflow experiment tracking. Documented every experiment in shared journals.
+  \item Added an inference backend (SGLang) that loads the base model once and swaps LoRA adapters per request,
+        instead of reloading the model for every checkpoint.
+  \item Built event datasets from PostgreSQL sources and gradient-boosted (CatBoost) classifiers on them, tested in a
+        backtest with trading costs.
+\end{cvitems}

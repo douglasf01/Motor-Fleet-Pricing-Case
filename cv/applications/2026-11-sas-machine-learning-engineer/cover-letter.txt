@@ -1,0 +1,21 @@
+Gothenburg, 13 November 2026
+
+Application: Machine Learning Engineer
+
+Dear hiring team,
+
+I finish my master's in mathematical statistics at the University of Gothenburg in January 2027, and I am applying for the role of Machine Learning Engineer in your AI & Automation team.
+
+Your ad ends with the point that successful machine learning is about solutions that work in the real world and keep providing value, not only about models. That is how I have come to see it too. In my thesis, written with the investment firm Himode, the model itself was a small part of the work. Most of it was the data pipeline, the back-testing and the automation around the model. Every week a scheduled run fetches new data, runs the model, plans the orders and writes a report. The system runs in live paper trading today, and every result can be reproduced from its recorded seed, configuration and code version.
+
+This autumn I built a service that answers questions with a language model, and deployed it myself on Google Cloud. I worked the way your ad describes. The service runs behind an API in a Docker container, the infrastructure is defined in Terraform, and GitHub Actions runs the tests on every change and deploys it. Access is limited per part: the service can only read the data, and only the ingestion job can write it. Every request is logged and feeds a dashboard of volume, latency and cost. The practices are the same on Azure, and I expect to learn Azure ML and Databricks quickly.
+
+At Himode last summer I worked on the training side: a pipeline that fine-tunes language models on several cloud GPUs, with experiment tracking in MLflow and versioned datasets and model adapters. I kept a shared journal of every experiment, including the ones that failed, so that colleagues could see what had already been tried.
+
+I have less experience than the two to five years your ad describes, and I have not yet worked with drift detection or automated retraining in a business system. What I offer is that I have built each step from experiment to a monitored service myself, and that I am used to documenting what I do. I have also applied for your Data Scientist role in Revenue Management. The two build on the same foundation, and I would be glad to be considered for either.
+
+I live in Gothenburg today and am willing to relocate to Stockholm. I am a Swedish citizen and can start in February 2027. I would be glad to tell you more in an interview.
+
+Kind regards,
+
+Douglas Fernstedt

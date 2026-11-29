@@ -1,0 +1,12 @@
+Hej,
+
+Jag söker rollen som R&D Engineer hos er kund i Västerås. I januari 2027 tar jag min masterexamen i matematisk statistik vid Göteborgs universitet.
+
+Närmast rollen ligger mitt bidrag till NATO:s tävling om drönarbekämpning. Där byggde jag ett system med Kalmanfilter som följer små drönare utifrån radar, radio, kamera och akustiska sensorer. I mitt examensarbete använde jag residual reinforcement learning, en metod från forskningen om robotstyrning. Att få använda sådana metoder på riktiga robotar är en stor anledning till att jag söker rollen.
+
+Python och Linux använder jag varje dag och C++ i egna projekt. Med ROS 2 och OpenCV har jag inte arbetat, men det vill jag lära mig tillsammans med erfarna kollegor.
+
+Jag kan flytta till Västerås och berättar gärna mer i en intervju.
+
+Med vänliga hälsningar,
+Douglas Fernstedt

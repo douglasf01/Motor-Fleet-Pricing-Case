@@ -1,0 +1,19 @@
+% Punkterna om minne och SGLang bygger på journalerna i det privata repot
+% quantbert/alphamodel-news-rl (grenarna douglasf_rl och douglasf_sglang), lästa 2026-11-14.
+\cventry{Quantitative Researcher}{Himode}{sommaranställning, på plats}{jun 2026 -- aug 2026}
+\begin{cvitems}
+  \item Byggde en pipeline för generativ AI som finjusterar språkmodellerna Gemma och Qwen så att de ger köp-, behåll- eller säljsignaler utifrån svenska bolagsnyheter. Supervised fine-tuning (SFT) följs av förstärkningsinlärning med
+        GRPO och LoRA-adaptrar. Tränade på flera H100-GPU:er via molntjänsten Lightning AI, med inferens i vLLM,
+        experimentspårning i MLflow samt dataset och adaptrar på Hugging Face Hub.
+  \item Byggde dataset över bolagshändelser (främst kvartalsrapporter) från PostgreSQL-källor och tränade gradientboostade
+        klassificerare (CatBoost) på dem. Dokumenterade alla experiment (även negativa resultat) och rapporterade vilka idéer som höll.
+  \item Byggde om en modell för kursriktning i backtestverktygen Qlib och LEAN. Den nya versionen ger exakt samma
+        prediktioner som originalet. Backtestet på kontonivå
+        räknar med delavslut, kostnader och finansiering.
+  \item Körde inferens (vLLM) och träning på samma GPU. Begränsade hur stor del av GPU-minnet vLLM fick använda och
+        frigjorde dess cache medan gradienterna beräknades. Felsökte körningar som fick slut på minne (out of memory)
+        och åtgärdade orsaken. I ett fall försökte en bildkodare allokera cirka 64 GiB vid start.
+  \item Lade till SGLang som inferensmotor. Basmodellen laddas en gång och LoRA-adaptern väljs per anrop, i stället för
+        att modellen laddas om för varje checkpoint.
+  \item Redovisade arbetet på veckomöten med teamet, där vi diskuterade problem och tänkbara lösningar.
+\end{cvitems}

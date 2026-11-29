@@ -1,0 +1,10 @@
+\cvproject{Agentic AI Assistant for Company Research}{Python, SQL, LangGraph, Gemini, Google Cloud}{Swedish-Disclosure-RAG}{https://github.com/douglasf01/Swedish-Disclosure-RAG}{2026}
+\begin{cvitems}
+  \item Built and deployed an agentic AI application on Google Cloud that answers questions about companies on Nasdaq
+        Stockholm with retrieval-augmented generation over their press releases, financial reports and insider
+        trades. A coordinating agent sends each question to the specialist agents it needs.
+  \item Guardrails: every claim must cite a source the system retrieved, an answer without one is replaced by a
+        refusal, and the agent that writes SQL can only read a single table.
+  \item Evaluation: on 32 questions with known answers it answered all 25 that the sources cover and refused to
+        guess on 6 of the 7 they do not. A dashboard shows usage, response time and cost per question.
+\end{cvitems}

@@ -1,0 +1,13 @@
+% Källa: new_repos/Motor-Fleet-Pricing-Case (rapporten Case_Douglas_Fernstedt.pdf och analysis.py, körd 2026-11-29).
+% Länken förutsätter att repot heter Motor-Fleet-Pricing-Case på GitHub. Casets data (xlsx) är inte publik.
+\cvproject{Prissättning av en fordonsflotta}{Python, NumPy}{Motor-Fleet-Pricing-Case}{https://github.com/douglasf01/Motor-Fleet-Pricing-Case}{2026}
+\begin{cvitems}
+  \item Case i en rekryteringsprocess för en analytikerroll på ett försäkringsbolag. Prissatte en fordonsflotta för 2026
+        utifrån fyra års skador. Antalet skador modellerades som Poisson med exponeringen i fordonsår och skadebeloppen
+        räknades om till 2026 års prisnivå.
+  \item Skilde skattningsfelet (26~\% av den förväntade skadekostnaden) från den slumpmässiga variationen under ett år.
+        Simulerade 100\,000 år med bootstrap i två steg. Rekommenderade en premie på 400\,000 kronor med en förväntad
+        skadekvot på 65~\%, vilket är 11~\% under närmaste konkurrent.
+  \item Visade varför en GLM ger samma väntevärden när data saknar tariffaktorer. Redovisade varje antagande med skäl
+        och testade hur resultatet påverkas av inflationen och av vilka år som används.
+\end{cvitems}

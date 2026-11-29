@@ -1,0 +1,23 @@
+Gothenburg, 15 November 2026
+
+Application: AI & Data Lead
+
+Dear hiring team,
+
+I am applying for your AI & Data Lead role. You ask applicants to show something they have built, so most of this letter is about one project. I finish my master's in mathematical statistics at the University of Gothenburg in January 2027.
+
+What I want to show you is an AI assistant that answers questions about Swedish listed companies. The code is on my GitHub. I built it this autumn as my own project, with Claude Code as my daily coding tool. A person asks a question in plain language, and a team of AI agents searches press releases, financial reports and insider trades to answer it.
+
+The challenge I cared most about was trust, because an assistant that sounds right and is wrong is worse than no assistant. Every claim in an answer therefore has to point to a document the system actually found, and if it cannot, the user is told that the question cannot be answered. To check that this works I wrote 32 test questions with known answers. The assistant answered all 25 that have an answer in the documents and declined 6 of the 7 that do not. It runs on Google Cloud and costs about two dollars per thousand questions.
+
+The companies are not the point. The same design would work on your own material, for example past campaign reports, briefs and results, so that someone preparing a pitch can ask what you have done before and see where each answer comes from.
+
+Building for people outside tech is something I have done at work too. During four years in the finance office at Partille Municipality I found out what colleagues needed and built it for them: Power BI reports on IT purchasing costs, and a test of automatic invoice reading to cut manual sorting. I have also built a tool that connects an AI assistant to an outside system, and a web app in TypeScript and React.
+
+Two things I have not done are worth saying plainly. My background is in statistics and finance, not in marketing or fashion, so I would start by learning how your teams work before building anything for them. And I have not introduced AI across a whole organisation or trained colleagues at that scale.
+
+I live in Gothenburg and will move to Stockholm. February 2027 is when I can start, and I would be glad to show you the assistant in an interview.
+
+Kind regards,
+
+Douglas Fernstedt

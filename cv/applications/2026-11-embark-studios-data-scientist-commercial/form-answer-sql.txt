@@ -1,0 +1,3 @@
+Question: Describe your experience with SQL:
+
+I built my datasets with SQL from a PostgreSQL database in my summer position. In my own data pipeline I store insider trades in BigQuery and wrote the view that the assistant queries. I am also taking a university course in databases this semester. I have not yet worked with a large analytics warehouse.

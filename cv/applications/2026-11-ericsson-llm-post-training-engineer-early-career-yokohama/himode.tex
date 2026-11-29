@@ -1,0 +1,12 @@
+\cventry{Quantitative Researcher}{Himode}{summer position, on-site}{Jun 2026 -- Aug 2026}
+\begin{cvitems}
+  \item Built a post-training pipeline for language models: reinforcement learning with GRPO and LoRA adapters on top
+        of supervised fine-tuning (SFT), training Gemma and Qwen models to give buy, hold or sell signals from Swedish
+        company news and company fundamentals. Wrote the reward functions that score the model's answers.
+  \item Ran multi-GPU training on cloud H100 GPUs (Lightning AI) and AMD ROCm machines, and QLoRA runs on a 4-bit base model, with vLLM
+        inference, MLflow experiment tracking and Hugging Face Hub for datasets and adapter checkpoints.
+  \item Documented every experiment in shared journals, including negative results, so that runs could be compared and
+        repeated. Built the event datasets from PostgreSQL sources.
+  \item Developed gradient-boosted (CatBoost) classifiers on the same events as a non-LLM comparison, evaluated in a
+        backtest with costs.
+\end{cvitems}

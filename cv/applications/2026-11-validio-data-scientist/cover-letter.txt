@@ -1,0 +1,21 @@
+Gothenburg, 14 November 2026
+
+Application: Data Scientist, Algorithm team
+
+Dear Validio team,
+
+I am applying for the role of Data Scientist in your Algorithm team. I finish my master's in mathematical statistics at the University of Gothenburg in January 2027.
+
+Your ad describes a validator that over-alerts and has to change how it forms its expected range. I have worked on that problem in a smaller setting. In a project on seven daily time series, our 95% forecast intervals covered every single outcome, which meant they were far too wide to be useful. The method had added up one-day ranges over the horizon. I replaced it with a GARCH-based one and checked it in a rolling backtest, where it covered 93 to 96% at every horizon. What I took from it is that an expected range can be tested without labels: a 95% range should hold 95% of what arrives, and when it does not, the model is wrong in a way you can measure.
+
+Validio began from the observation that AI projects fail on bad data, and my own projects have taught me the same thing at small scale. The same project had bad data that looked like real data. Each 50-day gap had been turned into one daily return of 30%, five times the largest real one, and it sat in all seven series until I traced it. Finding values like that, and telling them apart from a real change, is the part of your product I would most like to work on.
+
+You run models online, with state carried between runs. In the NATO NCIA counter-drone data challenge I built a tracker of that kind: a Kalman filter that updates on every new frame of sensor reports, with a stage that removes 89 to 97% of the false reports before they reach it. My thesis took a method from the research literature to a system that runs every week without manual steps.
+
+Your platform is built around agents, and SQL generation is on your team's list. This autumn I built and deployed an agent that writes SQL against BigQuery, restricted in code to a single read-only query. I write Python and SQL daily, and I have built in C++, so learning Rust is something I look forward to. I have not yet had a model in production serving paying customers. My deployed work so far is my own, and I would bring to yours the habit of testing a model before trusting it.
+
+I live in Gothenburg today and would move to Stockholm. I can start in February 2027, and I would be glad to tell you more in an interview.
+
+Kind regards,
+
+Douglas Fernstedt

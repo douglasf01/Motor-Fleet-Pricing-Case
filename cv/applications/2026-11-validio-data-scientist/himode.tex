@@ -1,0 +1,13 @@
+\cventry{Quantitative Researcher}{Himode}{summer position, on-site}{Jun 2026 -- Aug 2026}
+\begin{cvitems}
+  \item Fine-tuned Gemma and Qwen language models with reinforcement learning on H100 GPUs and AMD ROCm machines. Ran
+        inference (vLLM) and training on the same GPU by capping the engine's memory share and releasing its cache
+        during the backward pass.
+  \item Traced out-of-memory failures to their cause and fixed them, for example a vision encoder that tried to
+        allocate about 64 GiB at startup. Measured where the run time went and found that it depended only on the number of samples, the
+        generations per sample and the prompt length. Cutting the first two reduced the work about fourfold.
+  \item Added an inference backend (SGLang) that loads the base model once and swaps adapters per request, instead of
+        reloading the model for every checkpoint.
+  \item Built event datasets with SQL from PostgreSQL sources and tested whether company news predicts price moves,
+        with CatBoost classifiers and a backtest with costs. Documented all experiments, including negative results.
+\end{cvitems}

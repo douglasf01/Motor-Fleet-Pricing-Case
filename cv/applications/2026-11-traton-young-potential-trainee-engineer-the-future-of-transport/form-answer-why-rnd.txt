@@ -1,0 +1,9 @@
+Question: You can only apply for one business area. In a concrete way, what drives your interest in the R&D area? Why do you believe that this is the right area for you to grow and contribute in?
+
+Draft (2026-11-17), to be checked by Douglas before pasting:
+
+What drives me is working on problems where the answer is checked against the physical world. This year I built a system for a NATO data challenge that tracks small drones by combining radar, radio, camera and acoustic sensors. The work I enjoyed most was finding out why each sensor was wrong and correcting it, which cut the position error by more than half. A truck that has to understand its surroundings faces the same kind of problem, and that is the work I want to do.
+
+I believe R&D is the right area for me because I like taking a question all the way to something that runs. In my master's thesis I started from an open research question, built the system to test it, and it now runs every week. I contribute mathematics, statistics and machine learning, and the habit of testing whether an idea really works before trusting it.
+
+Where I need to grow is the vehicle itself. My degree is in mathematical statistics, not vehicle engineering, and the rotations across departments and brands are how I would learn it. I have also worked hands-on in industry, including calibrating sensors on cars after windshield replacement, so the workshop side of engineering is familiar to me.

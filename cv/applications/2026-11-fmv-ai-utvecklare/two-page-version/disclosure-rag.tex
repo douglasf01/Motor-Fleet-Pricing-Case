@@ -1,0 +1,18 @@
+\cvproject{RAG-assistent med flera agenter för svenska börsbolag}{Python, LangGraph, FastAPI, Docker}{Swedish-Disclosure-RAG}{https://github.com/douglasf01/Swedish-Disclosure-RAG}{2026}
+\begin{cvitems}
+  \item Byggde och driftsatte en assistent som svarar på frågor om bolag på Nasdaq Stockholm utifrån pressmeddelanden,
+        finansiella rapporter och insynshandel. En koordinerande agent skickar varje fråga till den eller de
+        specialistagenter som behövs. Agenterna anropar verktyg för sökning och SQL.
+  \item Dokumentbearbetning och sökning: ett dataflöde läser in drygt 3~000 pressmeddelanden och 682 rapporter i
+        PDF-format och delar upp texten i passager. Embeddings beräknas med den öppna modellen multilingual E5, som
+        körs på CPU i tjänsten. Sökningen kombinerar BM25 med embeddings och svaren hänvisar till sidan i rapporten.
+  \item Tre regler ligger i koden och inte i prompterna. Ett svar utan hänvisning till en hämtad källa ersätts med
+        beskedet att frågan inte går att besvara. Ingen agent ser något som har publicerats efter frågans datum.
+        Agenten som skriver SQL kan bara läsa ur en enda tabell, så den kan varken ändra eller ta bort data.
+  \item Kvaliteten mäts med testfrågor som har facit. Med embeddings fanns rätt passage bland de åtta första träffarna
+        för alla 21 sökfrågor. Systemet besvarade alla 25 frågor som går att besvara, hänvisade till rätt källa i
+        21 fall av 21 och avstod från 6 av de 7 frågor som saknar svar.
+  \item Tjänsten har ett REST API (FastAPI) och körs som container på Google Cloud Run. Ett schemalagt dataflöde
+        hämtar nya dokument två gånger varje vardag och laddar insynshandeln till BigQuery. Infrastrukturen är
+        definierad i Terraform. Vid varje kodändring körs 53 enhetstester automatiskt.
+\end{cvitems}

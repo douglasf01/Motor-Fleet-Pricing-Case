@@ -1,0 +1,1 @@
+I have not used Azure yet, but I have deployed my RAG assistant on Google Cloud, with Gemini through Vertex AI, Cloud Run, BigQuery and infrastructure in Terraform. Each part runs with its own least-privilege service account, and the same concepts carry over to Azure AI Foundry and Azure OpenAI.

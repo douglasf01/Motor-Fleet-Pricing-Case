@@ -1,0 +1,70 @@
+% Mall för personligt brev på svenska. Kopieras till ansökningsmappen av
+%   ./apply.py new "Företag" "Roll" --lang sv
+% Allt inom \fyll{...} skrivs i rött och ska bytas ut innan brevet skickas.
+% Styckena utan \fyll är färdiga byggstenar: behåll de som passar annonsen,
+% stryk resten och ordna dem efter vad annonsen lägger störst vikt vid.
+% Bygg från cv/-roten:
+%   latexmk -pdf -outdir=build/applications/<id> applications/<id>/cover-letter.tex
+\documentclass{cv}
+\usepackage[swedish]{babel}
+\geometry{hmargin=2.4cm,top=1.6cm,bottom=2cm}
+\AtBeginDocument{\hypersetup{pdftitle={Douglas Fernstedt -- Personligt brev}}}
+\newcommand{\fyll}[1]{\textcolor{red}{[#1]}}
+
+\input{sv/sections/header}
+
+\begin{document}
+\makecvheader
+\fontsize{10.5}{14.5}\selectfont
+\setlength{\parskip}{9pt}
+\vspace{18pt}
+
+Göteborg, \fyll{datum, till exempel 11 november 2026}
+
+\textbf{Ansökan: \fyll{roll, ort}}
+
+Hej \fyll{förnamn på kontaktpersonen i annonsen, annars bara Hej},
+
+Jag söker rollen som \fyll{roll} hos \fyll{företag}. I januari 2027 tar jag min masterexamen i matematisk statistik vid
+Göteborgs universitet, med inriktning mot statistisk inlärning och AI.
+
+% --- Examensarbetet: från idé till ett system i drift ---
+\fyll{En mening om vad i annonsen som lockar, med annonsens egna ord.} Så har jag arbetat i mitt examensarbete, som
+jag skriver tillsammans med investeringsbolaget Himode. Jag har byggt ett system som med förstärkningsinlärning
+bestämmer hur en portfölj av svenska aktier ska viktas. Systemet går automatiskt en gång i veckan: ny data hämtas,
+modellen körs, ordrar planeras och en rapport skapas. I dag används systemet för paper trading, det vill säga handel
+till verkliga kurser men utan riktiga pengar. Varje resultat kan återskapas från sparad random seed, konfiguration och
+kodversion. Jag vet att steget därifrån till produktion i en stor organisation är långt. Det steget vill jag lära mig
+att ta tillsammans med erfarna kollegor.
+
+% --- Himode: modellträning och språkmodeller ---
+Modellutveckling, träning och utvärdering arbetade jag mest med hos Himode i somras. Där byggde jag en pipeline som
+finjusterar språkmodellerna Gemma och Qwen så att de kan läsa svenska bolagsnyheter och ge en köp-, behåll- eller
+säljsignal. Träningen kördes på hyrda GPU:er via en molntjänst, med experimentspårning i MLflow. Jag förde en gemensam
+journal över alla experiment, också de som misslyckades, så att kollegorna kunde se vad som redan var prövat.
+
+% --- Djupinlärning, bildanalys och C++ ---
+% "I höst har jag deltagit" gäller hösten 2026. Skriv "Hösten 2026 deltog jag" när den är över.
+Jag har också arbetat med djupinlärning på annat än finansdata. I höst har jag deltagit i NATO NCIA:s datautmaning om
+drönarbekämpning, där uppgiften var att följa små drönare utifrån rapporter från radar, radiosensorer, kameror
+och akustiska sensorer. Jag kombinerade ett Kalmanfilter, som följer drönarna, med transformermodeller i PyTorch som
+skiljer drönare från störningar. Bildanalys har jag arbetat med i kursen Applied Machine Learning, där vi byggde
+bildklassificerare med CNN, både från grunden och med transfer learning. C++ har jag använt i ett eget
+projekt, en krypterad lösenordshanterare.
+
+% --- Integration: verktyg åt en språkmodell ---
+Att integrera AI i andra system har jag prövat i liten skala. I en kodutmaning från logistikföretaget Sendify byggde
+jag en server som ger en AI-assistent ett verktyg för att slå upp försändelser. Arbetet lärde mig att ett verktyg för
+en språkmodell måste skrivas för modellen. När en sökning misslyckas ska felmeddelandet tala om vad modellen ska göra
+härnäst.
+
+% --- Avslutning ---
+\fyll{Två meningar om varför just det här företaget, med något konkret från deras egen sida.} \fyll{Vid krav på
+säkerhetsprövning: Jag är svensk medborgare och införstådd med att tjänsten kräver säkerhetsprövning.} Jag bor i
+Göteborg och \fyll{kan arbeta på plats i ort}. Jag kan börja i \fyll{månad år} och berättar gärna mer i en intervju.
+
+Med vänliga hälsningar,
+
+Douglas Fernstedt
+
+\end{document}

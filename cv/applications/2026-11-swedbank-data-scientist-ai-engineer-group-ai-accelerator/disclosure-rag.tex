@@ -1,0 +1,16 @@
+% Facts checked 2026-11-24 against the repository (commit f020ebb): README, disclosures/agents/, evals/,
+% .github/workflows/deploy.yml (retrieval gate) and infra/*.tf (service accounts, keyless deploys).
+\cvproject{Multi-Agent RAG over Swedish Company Disclosures}{Python, LangGraph, Gemini, FastAPI, Terraform}{Swedish-Disclosure-RAG}{https://github.com/douglasf01/Swedish-Disclosure-RAG}{2026}
+\begin{cvitems}
+  \item Built and deployed an assistant that answers questions about Nasdaq Stockholm companies from press releases,
+        report PDFs and insider trades. A supervisor routes each question to specialist agents that call search and
+        SQL tools, and a judge agent merges their findings into one answer with a source for every claim.
+  \item Document intelligence and retrieval: about 3,000 press releases and 682 report PDFs split into passages,
+        with hybrid search (BM25 and multilingual E5 embeddings). Report answers cite the page.
+  \item Rules enforced in code, not in prompts: an answer without a cited source is replaced by a refusal, no agent
+        sees data published after the question's date, and the SQL agent can only read one table.
+  \item Evaluation on 32 labelled questions: answered all 25 answerable, cited the labelled source in all 21 cases that
+        have one and refused 6 of 7 unanswerable. A deploy only goes out if retrieval quality stays above a threshold.
+  \item Runs on Google Cloud Run with a scheduled ingestion job, Terraform, and a dashboard of volume, latency and
+        cost. Each part has its own least-privilege service account, and GitHub Actions deploys without stored keys.
+\end{cvitems}

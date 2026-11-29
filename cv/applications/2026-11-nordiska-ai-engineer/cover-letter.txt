@@ -1,0 +1,21 @@
+Gothenburg, 12 November 2026
+
+Application: AI Engineer, Data & AI
+
+Dear Lydia Cezar,
+
+I finish my master's in mathematical statistics at the University of Gothenburg in January 2027, and I am applying for the role of AI Engineer in your Data & AI team.
+
+Your ad describes the work I have enjoyed most this year: building applications on large language models, with retrieval and agents, and taking them all the way to something that runs. This month I put such a system into operation on Google Cloud. Built with LangGraph, it answers questions about companies listed on Nasdaq Stockholm from their press releases, financial reports and insider trades. A supervisor delegates each question to three specialist agents, two that search text and one that writes SQL, and a final agent combines their findings into one answer with sources. The service is live and the code is public on my GitHub.
+
+The part I spent the most time on is the one your ad calls evaluation and monitoring. Every claim in an answer must cite a source the system actually retrieved, or the answer is replaced by a refusal. A question can be asked as of an earlier date, and then no agent can see anything published after it, which is what keeps a test on historical questions honest. Both rules are enforced in code and checked against a set of labelled questions, and every question is logged with its latency and cost. That taught me that what makes such a system reliable has to be built in and measured, not asked for in a prompt.
+
+Behind this is a background in machine learning on financial data. At the investment firm Himode last summer I built a pipeline that fine-tunes the Gemma and Qwen language models to read Swedish company news and give a buy, hold or sell signal. My thesis, written with Himode, is a reinforcement learning system for equity portfolios that I took from the raw data to a scheduled weekly run in live paper trading.
+
+I also know a little of what a bank's caution looks like from the inside. For four years I worked part-time in the finance office of Partille Municipality, where I ran daily payments of up to SEK 100 million and built reports and tools for colleagues who do not program. I have not yet built software in a regulated bank, and my degrees are in mathematics and statistics, not computer science. What I can show is code that is tested, deployed and open to read, and I would like to learn the rest from your engineers.
+
+I live in Gothenburg today and am willing to relocate to Stockholm. I am a native Swedish speaker and can start in February 2027. I would be glad to tell you more in an interview.
+
+Kind regards,
+
+Douglas Fernstedt

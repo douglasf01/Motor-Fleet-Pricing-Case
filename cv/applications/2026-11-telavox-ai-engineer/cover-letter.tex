@@ -1,0 +1,36 @@
+% Cover letter for Telavox, AI Engineer.
+% Build from the cv/ root:
+%   latexmk -pdf -outdir=build/applications/2026-11-telavox-ai-engineer applications/2026-11-telavox-ai-engineer/cover-letter.tex
+\documentclass{cv}
+\geometry{hmargin=2.4cm,top=1.6cm,bottom=2cm}
+\AtBeginDocument{\hypersetup{pdftitle={Douglas Fernstedt -- Cover letter}}}
+
+\input{applications/2026-11-telavox-ai-engineer/header}
+
+\begin{document}
+\makecvheader
+\fontsize{10.5}{14.5}\selectfont
+\setlength{\parskip}{9pt}
+\vspace{18pt}
+
+Gothenburg, 14 November 2026
+
+\textbf{Application: AI Engineer}
+
+Dear hiring team,
+
+I am applying for the AI Engineer role at Telavox. What drew me to the ad is that the job is about finding out whether the AI is actually good enough, with evidence rather than opinion. That is what most of my own projects have ended up being about. I finish my master's in mathematical statistics at the University of Gothenburg in January 2027.
+
+This autumn I built an assistant on Gemini and Vertex AI that answers questions about Swedish listed companies. To find out how good it was, I wrote a test set of 32 questions with known answers. Seven of them cannot be answered from the sources, so the right response there is to say so. Of the 25 that can be answered, a simple version with one agent searching press releases answered 18, and the full system with several specialist agents answered all 25. The full system also tried to answer one of the seven it should have declined, which the simple version did not, and I would not have seen that without the test. Part of the evaluation now runs before every deploy and blocks the release if the score is too low.
+
+A course project on forecasting showed me how a number can look good and still be wrong. Our forecast ranges were supposed to contain 95\% of outcomes, but when I checked them against historical data they contained every single one. That meant the method was wrong, so I corrected it, and the ranges then contained between 93 and 96\%. Last summer I worked at the investment firm Himode, where I ran open language models on GPUs and fine-tuned them on company news. Each week I presented what I had tested, and quite often the result was that an idea did not hold up.
+
+I should be clear about what I have not done. My evaluation work comes from projects and a summer position rather than a product with real customers, and speech is new to me. My one experience there is running OpenAI's Whisper locally to transcribe Swedish interviews for another student's bachelor's thesis, then going through the transcripts and correcting by hand what it got wrong. Swedish is my native language, so I can read transcripts and agent conversations from your Swedish customers and judge them directly.
+
+I live in Gothenburg and am happy to move to Stockholm or Malmö. I can start in February 2027 and would be glad to tell you more in an interview.
+
+Kind regards,
+
+Douglas Fernstedt
+
+\end{document}

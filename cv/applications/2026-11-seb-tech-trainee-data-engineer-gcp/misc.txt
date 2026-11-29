@@ -1,0 +1,3 @@
+7. Please type your GPA from university (and scale of grades):
+
+MSc about 4.0, BSc about 3.6, on a 3 to 5 scale (5 highest). Converted from pass / pass with distinction.

@@ -1,0 +1,14 @@
+\cvproject{Multi-Agent Company Research Assistant}{Python, LangGraph, Gemini, FastAPI, BigQuery, Terraform}{Swedish-Disclosure-RAG}{https://github.com/douglasf01/Swedish-Disclosure-RAG}{2026}
+\begin{cvitems}
+  \item Built and deployed an agentic assistant that answers questions about Nasdaq Stockholm companies from 3,045
+        press releases, 682 financial reports and 3,725 insider trades. A supervisor plans each question as a
+        structured output and assigns it to specialist agents, which call search and SQL tools in a loop.
+  \item Failure modes handled in code, not in prompts: each agent's tool loop stops after five rounds, an answer
+        whose claims do not cite a retrieved source is replaced by a refusal, the SQL agent gets one read-only
+        query on a single view, and a model or network failure is logged and returned as a clean error.
+  \item Evaluation and observability: on 32 labelled questions it answered all 25 answerable ones and refused 6 of
+        the 7 that cannot be answered, at 3.4 seconds mean latency and about 0.2 US cents per question. Every
+        question to the live service is logged and feeds a dashboard of volume, latency and cost.
+  \item Engineering: a FastAPI service on Google Cloud Run with BigQuery, a scheduled ingestion job and the
+        infrastructure in Terraform. The 53 tests run offline, without network or model.
+\end{cvitems}

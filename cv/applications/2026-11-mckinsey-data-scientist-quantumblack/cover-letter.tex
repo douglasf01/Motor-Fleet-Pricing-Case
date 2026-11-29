@@ -1,0 +1,56 @@
+% Cover letter for McKinsey, Data Scientist at QuantumBlack.
+% Build from the cv/ root:
+%   latexmk -pdf -outdir=build/applications/2026-11-mckinsey-data-scientist-quantumblack applications/2026-11-mckinsey-data-scientist-quantumblack/cover-letter.tex
+\documentclass{cv}
+\geometry{hmargin=2.4cm,top=1.6cm,bottom=2cm}
+\AtBeginDocument{\hypersetup{pdftitle={Douglas Fernstedt -- Cover letter}}}
+
+\input{applications/2026-11-mckinsey-data-scientist-quantumblack/header}
+
+\begin{document}
+\makecvheader
+\fontsize{10.5}{14.5}\selectfont
+\setlength{\parskip}{9pt}
+\vspace{18pt}
+
+Gothenburg, 11 November 2026
+
+\textbf{Application: Data Scientist, QuantumBlack, AI by McKinsey (Stockholm or Copenhagen)}
+
+Dear recruiting team,
+
+I finish my master's in mathematical statistics at the University of Gothenburg in January 2027, and I am applying
+for the role of Data Scientist at QuantumBlack.
+
+The part of your ad I recognise most is turning a business problem into an analytical one and judging the model
+with a metric that matters. My thesis, written with the investment firm Himode, started from a plain question: can
+a reinforcement learning agent beat the Swedish equity index once commissions, spreads and market impact are
+paid? The answer was only worth something if the test was honest, so most of the work went into the evaluation:
+seven walk-forward folds, 40 seeds, a correction for the number of models tried, and a holdout period that stayed
+sealed until the end. The strategy returned 18.1\% per year against 12.9\% for the index in development and 24.9\%
+against 22.0\% in the holdout, and it now runs in live paper trading.
+
+I care as much about the results that do not hold. At Himode last summer I investigated whether Swedish company
+news contains information one can trade on, and reported to the team which ideas survived realistic costs and
+which did not. In a course project on forecasting I found that our method for 95\% intervals in fact covered 100\%
+of outcomes, which meant the intervals were far too wide to be useful, and replaced it with one that covered
+93--96\% in a backtest. A client is better served by a number that has been checked than by one that looks good.
+
+I also know what it is like to be on the receiving end of analytics. For four years I worked part-time in the
+finance office of Partille Municipality, where I ran the daily payments and the accounting for the municipal
+investments. There I built Power BI reports on IT purchasing costs and tested automatic reading of invoices in
+Python, for colleagues who do not program. Explaining what a method can and cannot do, to the people who will
+rely on it, is work I enjoy, and it is a large part of why a client-facing role appeals to me.
+
+What draws me to QuantumBlack in particular is the work across industries. So far I have applied the same statistics to equity
+markets, sensor data, election results and clinical data. I have not yet worked with PySpark, Databricks or Kedro. The tools I know, I learned
+because a problem needed them, and I expect to learn these in the same way.
+
+I live in Gothenburg, am glad to travel and to work from Stockholm or Copenhagen, and can start in February
+2027. I would be glad to tell you more in an interview.
+
+Kind regards,
+
+Douglas Fernstedt
+
+\end{document}

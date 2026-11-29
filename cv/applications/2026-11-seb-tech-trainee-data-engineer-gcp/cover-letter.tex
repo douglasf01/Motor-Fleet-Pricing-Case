@@ -1,0 +1,38 @@
+% Cover letter for SEB, Tech Trainee Programme 2027-28: Data Engineer with GCP developer skills.
+% Build from the cv/ root:
+%   latexmk -pdf -outdir=build/applications/2026-11-seb-tech-trainee-data-engineer-gcp applications/2026-11-seb-tech-trainee-data-engineer-gcp/cover-letter.tex
+\documentclass{cv}
+\geometry{hmargin=2.4cm,top=1.6cm,bottom=2cm}
+\AtBeginDocument{\hypersetup{pdftitle={Douglas Fernstedt -- Cover letter}}}
+
+\input{applications/2026-11-seb-tech-trainee-data-engineer-gcp/header}
+
+\begin{document}
+\makecvheader
+\fontsize{10.5}{14.5}\selectfont
+\setlength{\parskip}{9pt}
+\vspace{18pt}
+
+Gothenburg, 17 November 2026
+
+\textbf{Application: Tech Trainee Programme 2027-28, Data Engineer with GCP developer skills}
+
+Dear SEB recruitment team,
+
+I am applying for the Tech Trainee position as Data Engineer in the Equities Business Intelligence team. The role combines the two things I have worked with most this year, which are data on Google Cloud and equities. I finish my master's in mathematical statistics at the University of Gothenburg in January 2027.
+
+This autumn I built a data pipeline on Google Cloud as my own project. A scheduled job collects press releases, financial reports and insider trades for companies on Nasdaq Stockholm twice every weekday, cleans them and loads the insider trades into BigQuery. The infrastructure is defined in Terraform, and access is limited per part: the service can only read the data, and only the ingestion job can write it. GitHub Actions runs the tests on every push. On top of the data, an assistant of AI agents answers questions, where one agent writes SQL against a single read-only view.
+
+Equities are familiar ground. My master's thesis is a trading system for Swedish equities, built on point-in-time data so that no decision uses information that was not available at the time. It now runs every week in live paper trading, with automated scoring, order planning and reporting. Last summer I worked at the investment firm Himode, where I built datasets of company events with SQL from PostgreSQL sources.
+
+Your ad describes work from requirements to deployment, close to business stakeholders. For four years alongside my studies I worked in the finance office of Partille Municipality. There I found out what colleagues needed and built Power BI reports on IT purchasing costs, which gave the municipality's departments an overview for their budget planning. You also describe AI as a key tool in the work. I write code with an AI coding agent every day.
+
+I should be clear about what I have not done. My pipeline is one person's project, and I have not worked on a data warehouse that a trading business depends on, or in a team that maintains one. That is what I want to learn, and a trainee role in a team of eight is a good place to learn it.
+
+I live in Gothenburg and will move to Stockholm. I would be glad to tell you more in an interview.
+
+Kind regards,
+
+Douglas Fernstedt
+
+\end{document}

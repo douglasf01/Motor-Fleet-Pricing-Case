@@ -1,0 +1,10 @@
+Dear Hiring Team,
+
+I finish my MSc in Mathematical Statistics (statistical learning and AI) at the University of Gothenburg in January 2027. What draws me to this role is the challenge at the core of CAFEIN: training models that perform well on data they never get to see. It is the kind of work I enjoy most: applying mathematics, here optimisation and statistics, to a real problem where a good solution lets hospitals collaborate on patient data they could not otherwise share.
+
+At Himode I designed and ran machine-learning experiments in PyTorch on multi-GPU machines, tracked in MLflow and documented in full. I have also built AES-256-GCM encrypted storage in C++ and analysed biomedical data with survival and mixed models. I have not yet worked with federated learning, but my background in optimisation and statistics gives me a solid base for aggregation and privacy methods.
+
+I am a Swedish citizen, available from May 2027, and committed to learning French.
+
+Kind regards,
+Douglas Fernstedt

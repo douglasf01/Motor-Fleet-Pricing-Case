@@ -1,0 +1,8 @@
+\cvproject{Multi-Agent RAG over Swedish Company Disclosures}{Python, LangGraph, Gemini, FastAPI}{Swedish-Disclosure-RAG}{https://github.com/douglasf01/Swedish-Disclosure-RAG}{2026}
+\begin{cvitems}
+  \item Built and deployed an agentic retrieval-augmented generation (RAG) service on Google Cloud that answers
+        questions from press releases, financial reports and a trade register: a supervisor delegates each question to
+        three specialist agents (two use hybrid search, one writes SQL) and a final agent merges their findings.
+  \item Enforced in code that every claim cites a retrieved source. A labelled evaluation set measures answer quality,
+        58 unit tests run in CI without network or model access, and logs feed a dashboard of latency and cost.
+\end{cvitems}

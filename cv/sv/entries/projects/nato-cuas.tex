@@ -1,0 +1,9 @@
+\cvproject{NATO NCIA Counter-Drone Data Challenge}{Python, PyTorch, scikit-learn}{}{}{2026, resultat ej klara}
+\begin{cvitems}
+  \item Byggde ett system för multisensorfusion som följer små drönare utifrån radar-, radio-, kamera- och
+        akustikrapporter. En spårare med Kalmanfilter kombineras med transformermodeller som skiljer drönare från
+        störningar (AUC 0,92 per rapport). Alla modeller är validerade med leave-one-scenario-out.
+  \item Korrigerade varje radars systematiska positionsfel med en egen tränad modell. Medianfelet minskar från
+        30--49 m till 10--20 m. Ett filtersteg
+        tar bort 89--97~\% av störningsrapporterna.
+\end{cvitems}

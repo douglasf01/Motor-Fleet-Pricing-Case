@@ -1,0 +1,58 @@
+% Cover letter for SAS, Data Scientist (Revenue Management & Network Optimization).
+% Build from the cv/ root:
+%   latexmk -pdf -outdir=build/applications/2026-11-sas-data-scientist-revenue-management applications/2026-11-sas-data-scientist-revenue-management/cover-letter.tex
+\documentclass{cv}
+\geometry{hmargin=2.4cm,top=1.6cm,bottom=2cm}
+\AtBeginDocument{\hypersetup{pdftitle={Douglas Fernstedt -- Cover letter}}}
+
+\input{applications/2026-11-sas-data-scientist-revenue-management/header}
+
+\begin{document}
+\makecvheader
+\fontsize{10.5}{14.5}\selectfont
+\setlength{\parskip}{9pt}
+\vspace{18pt}
+
+Gothenburg, 12 November 2026
+
+\textbf{Application: Data Scientist, Revenue Management \& Network Optimization}\\
+Reference: 4167-44557220
+
+Dear hiring team,
+
+I finish my master's in mathematical statistics at the University of Gothenburg in January 2027, and I am applying
+for the role of Data Scientist in your AI Team.
+
+What drew me to the ad is the problem itself: a decision that is made again and again under uncertainty, where
+every choice has a price. My thesis is about a problem of the same shape in another market. Together with the
+investment firm Himode I built a reinforcement learning system that decides each week how to weight a portfolio of
+Swedish equities, and that pays commissions, spreads and market impact for every change it makes. After all costs
+it returned 18.1 per cent per year against 12.9 for the index, and it held up on a holdout period it had never
+seen. It now runs every week in live paper trading, and every result can be reproduced from its recorded seed,
+configuration and code version.
+
+A forecast is only useful for pricing if its uncertainty can be trusted, and testing that is something I have worked on.
+In a course project on seven related price series I built 200-day forecasts with a GARCH model, and in a rolling
+backtest their 95 per cent intervals held 93 to 96 per cent of the outcomes at every horizon.
+Using the related series also cut the error by 22 per cent when filling gaps. Other problems have called for other methods: gradient boosting and
+fine-tuned language models at Himode, and reinforcement learning in my thesis. My master's includes nonlinear and large-scale
+optimisation, which is why working next to your Operations Research team attracts me.
+
+On taking models from research to production I have made a start. This month I put a language model service into
+operation on Google Cloud, with a scheduled data pipeline, automated tests on every change, a labelled evaluation
+set and a dashboard of latency and cost. I have not yet built drift detection or automated retraining, and my
+cloud experience is with Google Cloud, not Azure.
+
+You ask for at least three years of industry experience, and I do not have that. I have one summer as a
+quantitative researcher, a thesis written with a company, and four years of part-time work in a municipal finance
+office. I am applying because the methods in your ad are the ones I have worked with most. If this role needs
+someone more senior, I would be glad to be considered for a junior position in the team.
+
+I live in Gothenburg today and am willing to relocate to Stockholm. I am a Swedish citizen and can start in
+February 2027. I would be glad to tell you more in an interview.
+
+Kind regards,
+
+Douglas Fernstedt
+
+\end{document}

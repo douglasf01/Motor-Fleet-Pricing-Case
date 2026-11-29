@@ -1,0 +1,10 @@
+\cvproject{Data Pipeline and AI Service on Google Cloud}{Python, SQL, BigQuery, Terraform, GitHub Actions}{Swedish-Disclosure-RAG}{https://github.com/douglasf01/Swedish-Disclosure-RAG}{2026}
+\begin{cvitems}
+  \item Built a scheduled job that collects press releases, financial reports and insider trades for Nasdaq
+        Stockholm companies twice every weekday, cleans them and loads the insider trades into BigQuery. It holds
+        3,045 press releases, 682 reports and 3,725 trades.
+  \item Defined the infrastructure in Terraform, with access limited per part: the service can only read the
+        data, and only the ingestion job can write it. GitHub Actions runs linting and 53 tests on every push.
+  \item On top of the data, an assistant of AI agents answers questions. One agent writes SQL against a single
+        read-only view. Every question is logged and feeds a dashboard of volume, latency and cost.
+\end{cvitems}

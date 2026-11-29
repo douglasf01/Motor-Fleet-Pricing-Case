@@ -1,0 +1,11 @@
+\cvproject{LLM Agent System with an Evaluation Pipeline}{Python, LangGraph, Gemini, Vertex AI}{Swedish-Disclosure-RAG}{https://github.com/douglasf01/Swedish-Disclosure-RAG}{2026}
+\begin{cvitems}
+  \item Built and deployed an assistant on Google Cloud in which LLM agents answer questions about Swedish listed
+        companies. A supervisor plans each question as a structured output and assigns it to specialist agents.
+  \item Wrote the test set: questions with known answers, questions that cannot be answered, and trap questions whose
+        answer was published after the question's date. Measures answers, cited sources, refusals, latency and cost.
+  \item Compared the full agent team with one agent that only searches press releases, on the same 32 questions.
+        The team answered all 25 questions that have an answer against 18, but refused 6 of the 7 that have none
+        against 7. Also compared keyword, embedding and hybrid search.
+  \item The retrieval evaluation runs before every deploy and stops the release on a low score.
+\end{cvitems}

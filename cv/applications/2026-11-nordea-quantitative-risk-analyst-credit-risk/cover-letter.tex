@@ -1,0 +1,60 @@
+% Cover letter for Nordea, Quantitative Risk Analyst (Credit Risk).
+% Build from the cv/ root:
+%   latexmk -pdf -outdir=build/applications/2026-11-nordea-quantitative-risk-analyst-credit-risk applications/2026-11-nordea-quantitative-risk-analyst-credit-risk/cover-letter.tex
+\documentclass{cv}
+\geometry{hmargin=2.4cm,top=1.6cm,bottom=2cm}
+\AtBeginDocument{\hypersetup{pdftitle={Douglas Fernstedt -- Cover letter}}}
+
+\input{applications/2026-11-nordea-quantitative-risk-analyst-credit-risk/header}
+
+\begin{document}
+\makecvheader
+\fontsize{10.5}{14.5}\selectfont
+\setlength{\parskip}{9pt}
+\vspace{18pt}
+
+Gothenburg, 13 November 2026
+
+\textbf{Application: Quantitative Risk Analyst (Credit Risk), Job ID 6765}
+
+Dear hiring team,
+
+I finish my master's in mathematical statistics at the University of Gothenburg in January 2027, and I am applying
+for the role of Quantitative Risk Analyst in the Risk Models Methodology \& IRB models team.
+
+Your ad describes the work as a model lifecycle: data pipeline, data quality, development, documentation,
+implementation and monitoring. My thesis, written with the investment firm Himode, took one model through those
+steps. It is a reinforcement learning model that allocates a Swedish equity portfolio. I built the data pipeline so
+that the model only sees what was known at each date, and I validated it with 40 random seeds over seven walk-forward
+periods, a correction for the number of models I had tried, and a final test period that was kept sealed until the
+end. The model now runs every week in live paper trading and writes a report, and every result can be reproduced from
+its recorded seed, configuration and code version.
+
+The ad also says that the devil is in the details, and that is where I have found the most important problems. In a
+course project on financial time series, I found that each 50-day gap in the data had been turned into one false
+daily return of 30\%, five times the largest real one. In the same project our 95\% forecast intervals covered
+every single outcome, which meant the method was wrong. I replaced it with a GARCH-based one that covered 93 to
+96\% in a rolling backtest. At Himode last summer I built event datasets with SQL from
+PostgreSQL sources and tested whether company news could predict price moves. I kept a shared journal of every
+experiment, including the ones that failed, and reported which ideas held up and which did not.
+
+What I bring to credit risk modelling is the statistics underneath it. Logistic regression, survival analysis and time series are methods I have used in coursework and
+projects, and I want to learn how they are applied to default and loss under the IRB and IFRS 9 rules and in stress
+testing. That models in a bank must be documented, justified and reviewed by others is part of what attracts me to
+the role.
+
+I also know the everyday side of finance. For four years I worked part-time in the finance office of Partille
+Municipality, where I ran daily payments of up to SEK 100 million and the accounting for the municipal investments.
+I built Power BI reports there for colleagues who do not program, which taught me to explain results to people who
+need the conclusion and not the method.
+
+I have also applied for the role of Associate Forward Deployed AI Scientist at Nordea. The two roles build on the
+same foundation in statistics and Python, and I would be glad to be considered for either. I live in Gothenburg today, and I am able and willing to work from any of the offices in your ad under the rule of
+at least 60\% in the office: Stockholm, Helsinki, Oslo or Warsaw. I can start in February 2027, and I would
+be glad to tell you more in an interview.
+
+Kind regards,
+
+Douglas Fernstedt
+
+\end{document}

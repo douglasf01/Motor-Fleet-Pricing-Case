@@ -1,0 +1,37 @@
+% Cover letter for Volumental, Software Engineer - Machine Learning or Computer Vision (reference teamtailor-8724853-2303279).
+% Build from the cv/ root:
+%   latexmk -pdf -outdir=build/applications/2026-11-volumental-software-engineer-ml-or-computer-vision applications/2026-11-volumental-software-engineer-ml-or-computer-vision/cover-letter.tex
+\documentclass{cv}
+\geometry{hmargin=2.4cm,top=1.6cm,bottom=2cm}
+\AtBeginDocument{\hypersetup{pdftitle={Douglas Fernstedt -- Cover letter}}}
+
+\input{applications/2026-11-volumental-software-engineer-ml-or-computer-vision/header}
+
+\begin{document}
+\makecvheader
+\fontsize{10.5}{14.5}\selectfont
+\setlength{\parskip}{9pt}
+\vspace{18pt}
+
+Gothenburg, 24 November 2026
+
+\textbf{Application: Software Engineer -- Machine Learning or Computer Vision}\\
+Reference: teamtailor-8724853-2303279
+
+Dear Volumental team,
+
+I am applying for the Software Engineer position in machine learning or computer vision. Applying mathematics to real problems is the work I enjoy most, and your two systems are built on exactly that: models fitted to noisy measurements, numerical optimisation and evaluation on data from real users. I finish my master's in mathematical statistics, specialising in statistical learning and AI, at the University of Gothenburg in January 2027.
+
+The project closest to your scanning work is a NATO data challenge on counter-drone sensing. I combined a physical model, a Kalman filter with assignment between reports and tracks, with learned components. Per-radar models correct each radar's systematic position error and cut the median error from 30--49 m to 10--20 m. A declutter stage removes most false reports, which is outlier detection under another name. Every model was validated on whole scenarios it had not seen in training.
+
+Your recommendation system also connects to my bachelor's thesis, where I recovered missing ratings in the Netflix dataset with low-rank matrix completion. My master's courses include nonlinear and large-scale optimisation, deep learning and Bayesian computation. Last summer at the investment firm Himode I compared fine-tuned language models with gradient-boosted classifiers on the same data and documented every experiment, negative results included.
+
+I have not yet worked with 3D reconstruction, camera calibration or OpenCV, and I have used PyTorch more than TensorFlow or JAX. Much of the mathematics behind them, such as optimisation and linear algebra, is familiar, and I learn new tools quickly. I already write code with Claude Code every day, so I would be glad to share ways of working with AI agents too.
+
+I will move to Stockholm and can start in February 2027. I look forward to telling you more in an interview.
+
+Kind regards,
+
+Douglas Fernstedt
+
+\end{document}

@@ -1,0 +1,8 @@
+\cvproject{Multi-Agent RAG over Swedish Company Disclosures}{Python, LangGraph, BigQuery, Terraform}{Swedish-Disclosure-RAG}{https://github.com/douglasf01/Swedish-Disclosure-RAG}{2026}
+\begin{cvitems}
+  \item Built and deployed a data pipeline and question-answering service on Google Cloud: a scheduled job ingests press
+        releases, report PDFs and insider trades, updates the search indexes and loads BigQuery, with all
+        infrastructure defined in Terraform.
+  \item Three LLM agents answer with cited sources and never see data from after the question's date. An evaluation
+        set and unit tests in CI check quality, and structured logs feed a dashboard of latency and cost.
+\end{cvitems}

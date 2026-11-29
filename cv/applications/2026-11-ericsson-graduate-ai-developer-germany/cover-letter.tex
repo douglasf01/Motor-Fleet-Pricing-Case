@@ -1,0 +1,53 @@
+% Cover letter for Ericsson, graduate role in the AI development team (Germany, Req ID 793799).
+% Build from the cv/ root:
+%   latexmk -pdf -outdir=build/applications/2026-11-ericsson-graduate-ai-developer-germany applications/2026-11-ericsson-graduate-ai-developer-germany/cover-letter.tex
+\documentclass{cv}
+\geometry{hmargin=2.4cm,top=1.6cm,bottom=2cm}
+\AtBeginDocument{\hypersetup{pdftitle={Douglas Fernstedt -- Cover letter}}}
+
+\input{applications/2026-11-ericsson-graduate-ai-developer-germany/header}
+
+\begin{document}
+\makecvheader
+\fontsize{10.5}{14.5}\selectfont
+\setlength{\parskip}{9pt}
+\vspace{18pt}
+
+Gothenburg, 12 November 2026
+
+\textbf{Application: Graduate, AI development team (Req ID 793799)}
+
+Dear hiring team,
+
+I finish my master's in mathematical statistics at the University of Gothenburg in January 2027, and I am applying
+for the graduate role in your AI development team.
+
+What appeals to me in the ad is that the role covers both halves of the work: the data pipeline and the model.
+This month I built and deployed a system with both on Google Cloud. A scheduled job extracts press releases,
+report PDFs and insider trades from two public sources, stores them in a database, builds search indexes from
+text embeddings and loads a table into BigQuery. A REST API then serves answers from language model agents. It
+runs as a container, with 58 unit tests on every change and a dashboard of latency and cost. Much of the work was
+data quality: sources that throttle, PDFs that cannot be read, and rows that the publisher revises afterwards.
+
+On the model side most of my experience is in PyTorch. At the investment firm Himode last summer I built a pipeline
+that fine-tunes language models, with datasets prepared from PostgreSQL and experiments tracked in MLflow, and I
+built features and gradient-boosted classifiers on the same data. My thesis, written with Himode, is a
+reinforcement learning system that I took from the raw data to a scheduled weekly run, where every result can be
+reproduced from its recorded seed, configuration and code version.
+
+Python is the language I work in every day. In C++ I have built an encrypted password manager and in Java a
+desktop drawing application, both as my own projects with tests. I have not yet used Kafka, gRPC, PySpark or
+TensorFlow. The nearest I have come to streaming is a small service that decodes a live price feed and pushes it
+on to browsers. Learning those tools on real pipelines, with code reviews from senior engineers, is the reason this
+role attracts me.
+
+I have not worked with telecom, but this autumn I built a tracker from radar and RF sensor reports in the NATO
+NCIA counter-drone data challenge, and I would like to keep working close to radio. I am a Swedish citizen, so I can
+work in Germany without a permit, and I would relocate for the role. I can start in February 2027 and would be
+glad to tell you more in an interview.
+
+Kind regards,
+
+Douglas Fernstedt
+
+\end{document}

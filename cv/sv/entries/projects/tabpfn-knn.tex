@@ -1,0 +1,9 @@
+\cvproject{Do TabPFN and TabICL Attend Like k-Nearest Neighbors?}{Python, PyTorch}{TabPFN-TabICL-vs-KNN}{https://github.com/douglasf01/TabPFN-TabICL-vs-KNN}{2026}
+\begin{cvitems}
+  \item Grupparbete i kursen Deep Machine Learning (Chalmers / Göteborgs universitet). Vi testade om tabulära grundmodeller
+        beter sig som en inlärd KNN-klassificerare, på fem obalanserade OpenML-dataset med åtta random seeds vardera.
+  \item Tog fram modellernas attention från testrader till träningsrader. De rader som får mest attention överlappar med
+        de närmaste grannarna långt över slumpen (35~\% mot 1,5~\% för TabPFN), men grannarna får under 11~\% av all attention.
+  \item Att begränsa kontexten till de närmaste grannarna sänkte träffsäkerheten i alla 40 testade fall. Modellerna
+        utnyttjar närhet men är inte bara KNN. Paketerat med tester, låsta beroenden och reproducerbara skript.
+\end{cvitems}

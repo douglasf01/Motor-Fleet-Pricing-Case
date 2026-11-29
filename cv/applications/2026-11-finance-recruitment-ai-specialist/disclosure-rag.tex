@@ -1,0 +1,11 @@
+\cvproject{AI Research Assistant for Listed Companies}{Python, LangGraph, Gemini, FastAPI, SQL}{Swedish-Disclosure-RAG}{https://github.com/douglasf01/Swedish-Disclosure-RAG}{2026}
+\begin{cvitems}
+  \item Built and deployed an assistant that answers questions about Swedish listed companies from 3,045 press
+        releases, 682 financial reports and 3,725 insider trades, work that otherwise means reading the documents.
+  \item A coordinating AI agent hands each question to specialist agents. Two search the documents, and one
+        writes SQL against the structured table of insider trades.
+  \item Made it safe to rely on: every claim must point to a source the system retrieved, down to the page of the
+        report, and an answer without a source is replaced by a refusal.
+  \item Tested it on 32 questions with known answers. It answered all 25 that have an answer and refused 6 of the 7
+        that have none, at about 0.2 US cents per question. Available to other systems through a REST API.
+\end{cvitems}

@@ -1,0 +1,53 @@
+% Cover letter for NestAI, AI Engineer (Forward Deployment Engineering).
+% Build from the cv/ root:
+%   latexmk -pdf -outdir=build/applications/2026-11-nestai-ai-engineer applications/2026-11-nestai-ai-engineer/cover-letter.tex
+\documentclass{cv}
+\geometry{hmargin=2.4cm,top=1.6cm,bottom=2cm}
+\AtBeginDocument{\hypersetup{pdftitle={Douglas Fernstedt -- Cover letter}}}
+
+\input{applications/2026-11-nestai-ai-engineer/header}
+
+\begin{document}
+\makecvheader
+\fontsize{10.5}{14.5}\selectfont
+\setlength{\parskip}{9pt}
+\vspace{18pt}
+
+Gothenburg, 13 November 2026
+
+\textbf{Application: AI Engineer, Forward Deployment Engineering}
+
+Dear hiring team,
+
+I am applying for the role of AI Engineer at NestAI in Stockholm. I finish my master's in mathematical statistics
+at the University of Gothenburg in January 2027.
+
+Your ad says that operational data is noisier than anything seen in the lab. I met a small version of that in the
+NATO NCIA counter-drone data challenge, where reports from radars, RF sensors, cameras and acoustic sensors had to
+become tracks of small drones. Most of the work was finding how each sensor was wrong in its own way. Correcting
+that cut the median position error from 30--49 metres to 10--20 metres. I then tracked the drones with a Kalman
+filter combined with transformer models that separate drones from clutter. That project is where my signal
+processing stands today, and I want to go deeper with colleagues who know it better.
+
+My main discipline is machine learning for sequential decisions. My thesis, written with the investment firm
+Himode, is a reinforcement learning agent that decides each week how to weight a portfolio, and it now runs in live
+paper trading without manual steps. At Himode I also fine-tuned language models for a new task. This autumn I put
+a multi-agent LLM system into operation where the rules that make it reliable are enforced in code, which I read
+as the same idea as your observable and governable autonomy.
+
+The role is embedded with customers, and I have not held a forward-deployed position before. What I have done is
+work for four years in a municipal finance office next to colleagues who do not program, where the hard part was
+finding out what they actually needed. My deployments so far are in the cloud, not on edge hardware, and I expect
+that to be the steepest part of my learning. I am a Swedish citizen, Swedish is my native language, and I am
+prepared for the security screening.
+
+I want to work where reliability is a requirement and not a goal, and where what is built is used. I am also
+applying for your Forward Deployed AI Engineer role in Finland. It is the same work, and Stockholm is my first choice. I live in
+Gothenburg today, would move to Stockholm, and am glad to travel to customers within Sweden. I can start in
+February 2027, and I would be glad to tell you more in an interview.
+
+Kind regards,
+
+Douglas Fernstedt
+
+\end{document}

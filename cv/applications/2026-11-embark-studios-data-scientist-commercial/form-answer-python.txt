@@ -1,0 +1,3 @@
+Question: Describe your experience with Python:
+
+Python is my main language. At work I have used it to build datasets, train classifiers and run backtests. In my own projects I have built a scheduled data pipeline, a FastAPI web service and an AI assistant, with tests in pytest. For analysis I use pandas, scikit-learn and statsmodels.

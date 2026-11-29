@@ -1,0 +1,10 @@
+\cvproject{Multi-Agent RAG over Swedish Company Disclosures}{Python, LangGraph, Gemini, FastAPI, Terraform}{Swedish-Disclosure-RAG}{https://github.com/douglasf01/Swedish-Disclosure-RAG}{2026}
+\begin{cvitems}
+  \item Built and deployed an assistant that answers questions about Nasdaq Stockholm companies. A supervisor routes
+        each question to specialist agents that call search and SQL tools, and a judge agent merges their findings.
+  \item Retrieval over about 3,000 press releases and 682 report PDFs with hybrid search (BM25 and embeddings).
+        Rules enforced in code: an answer without a cited source is replaced by a refusal.
+  \item Evaluated on 32 labelled questions (all 25 answerable answered). Deploys are blocked if retrieval quality drops.
+  \item Integration and operations: REST API (FastAPI) on Google Cloud Run, scheduled ingestion, BigQuery, Terraform,
+        least-privilege service accounts, 53 tests in CI and a dashboard of volume, latency and cost.
+\end{cvitems}

@@ -1,0 +1,19 @@
+Gothenburg, 14 November 2026
+
+Application: Management consultant, graduate, Malmö (ID 576477)
+
+Dear recruitment team,
+
+I am applying for the graduate position as management consultant at Capgemini Invent in Malmö. In January 2027 I finish my master's in mathematical statistics at the University of Gothenburg. What draws me to the role is helping organisations get real value from data and AI.
+
+Your ad describes work where business and technology meet. My degree is technical, but much of my experience is from the business side. For four years I worked alongside my studies in the finance office of Partille Municipality, where I ran daily payments of up to SEK 100 million. There I found out what my colleagues needed and built it, for example reports on IT purchasing costs. My university courses in organisation and leadership and in financial accounting gave me grades A and B.
+
+My thesis shows how I approach an open question. The investment firm Himode wanted to know whether a reinforcement learning agent can beat the Swedish stock index once all trading costs are paid. I built the system to test it, and the answer was yes: 18.1% per year against 12.9% for the index. During my summer at the firm I presented my progress in weekly meetings, and reported which ideas held up and which did not.
+
+You list experience of AI as an asset. This autumn I built an assistant where several AI agents answer questions about Swedish listed companies, and then tested whether its answers can be trusted. It answered all 25 test questions that its sources cover and refused to guess on 6 of the 7 they do not. Whether an answer can be trusted is the first thing a client needs to know before using AI in a decision.
+
+The training and mentoring you describe matter to me, because I want to learn consulting from people who do it well. I live in Gothenburg today and would move to Malmö, and travelling to client sites suits me. Your ad gives autumn 2027 as the start, but I graduate in January and hope to start in February if that is possible. Swedish is my native language and I am fluent in English. I would be glad to tell you more in an interview.
+
+Kind regards,
+
+Douglas Fernstedt

@@ -1,0 +1,19 @@
+% IAM details checked 2026-11-24 in the repository's infra/*.tf (commit f020ebb): separate service accounts
+% for the service (BigQuery dataViewer), the ingestion job (dataEditor) and the deployer, and keyless
+% deploys from GitHub Actions through workload identity federation limited to the main branch.
+\cvproject{RAG-assistent med flera agenter för svenska börsbolag}{Python, LangGraph, FastAPI, Docker}{Swedish-Disclosure-RAG}{https://github.com/douglasf01/Swedish-Disclosure-RAG}{2026}
+\begin{cvitems}
+  \item Byggde och driftsatte en assistent som svarar på frågor om svenska börsbolag utifrån deras offentliga dokument.
+        En koordinerande agent skickar varje fråga till den eller de specialistagenter som behövs.
+  \item Dokumentbearbetning och sökning: drygt 3~000 pressmeddelanden och 682 rapporter i PDF-format delas upp i
+        textavsnitt. Sökningen kombinerar BM25 med embeddings från den öppna modellen multilingual E5. Svaren hänvisar
+        till sidan i rapporten.
+  \item Säker informationshantering: ett svar utan hämtad källa ersätts med beskedet att frågan inte
+        går att besvara. Agenten som skriver SQL kan bara läsa ur en tabell. Tjänsten, dataflödet och driftsättningen
+        har var sitt tjänstekonto med minsta behörighet.
+  \item Kvaliteten mäts med testfrågor som har facit. Med embeddings fanns rätt textavsnitt bland de åtta första träffarna för alla 21
+        sökfrågor. Systemet besvarade alla 25 frågor som går att besvara och avstod från 6 av de 7 som saknar svar. För de 21 frågor där
+        facit anger ett pressmeddelande hänvisade svaret till just det.
+  \item Körs som container på Google Cloud Run med ett REST API och ett schemalagt dataflöde. Infrastrukturen är
+        definierad i Terraform. GitHub Actions kör 53 enhetstester och driftsätter utan lagrade nycklar.
+\end{cvitems}

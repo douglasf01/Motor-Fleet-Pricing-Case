@@ -1,0 +1,9 @@
+\cvproject{Data Pipeline and AI Assistant for Company Research}{Python, SQL, BigQuery, LangGraph}{Swedish-Disclosure-RAG}{https://github.com/douglasf01/Swedish-Disclosure-RAG}{2026}
+\begin{cvitems}
+  \item Built a scheduled pipeline on Google Cloud that collects new press releases, financial reports and insider
+        trades for Swedish listed companies twice every weekday, with the trades loaded into BigQuery.
+  \item Built a tool on top of it where AI agents answer questions in plain language. One agent writes the SQL,
+        restricted in code to a single read-only query. Every question is logged to a dashboard of volume and cost.
+  \item Tested it on 32 questions with known answers. It answered all 25 that the sources cover and refused to guess
+        on 6 of the 7 they do not.
+\end{cvitems}
