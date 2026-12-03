@@ -1,0 +1,59 @@
+% Cover letter for Ericsson, AI Lead Engineer, Early Career Program (Req ID 791465), Linköping.
+% Format as in the AI/ML Developer letter: no date, subject or Req ID lines (Douglas's preference).
+% Build from the cv/ root:
+%   latexmk -pdf -outdir=build/applications/2026-12-ericsson-ai-lead-engineer-early-career applications/2026-12-ericsson-ai-lead-engineer-early-career/cover-letter.tex
+%   cp build/applications/2026-12-ericsson-ai-lead-engineer-early-career/cover-letter.pdf applications/2026-12-ericsson-ai-lead-engineer-early-career/Cover_Letter_Douglas_Fernstedt.pdf
+\documentclass{cv}
+\geometry{hmargin=2.4cm,top=1.6cm,bottom=2cm}
+\AtBeginDocument{\hypersetup{pdftitle={Douglas Fernstedt -- Cover letter}}}
+
+\input{applications/2026-12-ericsson-ai-lead-engineer-early-career/header}
+
+\begin{document}
+\makecvheader
+\fontsize{10.5}{14.5}\selectfont
+\setlength{\parskip}{9pt}
+\vspace{18pt}
+
+Dear hiring team,
+
+I finish my master's in mathematical statistics at the University of Gothenburg in January 2027, and I am applying
+for the AI Lead Engineer role in the Innovate track of your Early Career Program.
+
+Your ad asks for the instinct to ask what part of a problem AI should solve before doing it by hand. I use Claude
+Code every day, and I have asked the same question outside software. In the municipal finance office where I worked
+for four years alongside my studies, I tested whether OCR in Python could take over the manual sorting of invoices,
+and I built Power BI reports on IT purchasing costs that the departments used in their budget planning.
+
+My latest project is a prototype taken all the way to a measured result. I built and deployed a multi-agent assistant
+that answers questions about Swedish listed companies. A supervisor sends each question to specialist agents with
+search and SQL tools, and a judge agent merges their findings into one answer with sources. An answer that cites no
+retrieved source is replaced by a refusal. Before calling the design a success I measured it on 32 labelled questions.
+The agent team answered all 25 answerable questions against 18 for a single agent, at 3.4 seconds per answer on
+average instead of 2.7. The same evaluation showed what did not work: hybrid search did worse than embeddings alone
+on Swedish press releases, because the keyword ranking has no Swedish stemming. That result is listed with the
+system's other limits in the project's README.
+
+Telling experienced people that an idea did not work only convinces them if the evidence is there to check. At the
+startup Himode last summer I fine-tuned language models and trained gradient-boosted classifiers to test whether
+company news can predict stock moves. I documented every experiment, including the negative ones, and presented to
+the founder, a C-suite executive at Plejd, which ideas held up and which did not. I also improved the team's tooling
+with an inference backend that swaps fine-tuned adapters per request instead of reloading the model for every
+checkpoint.
+
+I follow work through to an outcome. My thesis started as a research question about reinforcement learning for
+equity portfolios and now runs every week in live paper trading, with scoring, order planning and reporting automated.
+
+I have not worked with radio networks. The closest I have come is the NATO NCIA counter-drone data challenge, where I
+built a system that fuses radar, RF and other sensor reports into drone tracks, and I currently rank 23rd of 57
+entrants. At Ericsson I would start by learning how your engineers work today, from requirements to release, before
+proposing where AI should change it.
+
+I live in Gothenburg and will move to Linköping, and a six-month rotation abroad suits me well. I can start in
+February 2027 and would be glad to tell you more in an interview.
+
+Kind regards,
+
+Douglas Fernstedt
+
+\end{document}

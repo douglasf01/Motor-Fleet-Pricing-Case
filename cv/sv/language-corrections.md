@@ -28,8 +28,10 @@ said and then say what was actually done, in plain Swedish.
 | hela kedjan | name the steps instead | From the Nexer review. |
 | Tränade felkartor per radar | Korrigerade varje radars systematiska positionsfel med en egen tränad modell | "Error maps" is not "felkartor". Say what the model does. |
 | Tränade en modell per radar som korrigerar radarns systematiska positionsfel | Korrigerade varje radars systematiska positionsfel med en egen tränad modell | "En modell per radar" reads oddly, and "radar ... radarns" repeats the noun (A Hub, 2026-11-29). |
+| Ideell matematikhandledare | Ideellt mattestöd | Douglas's choice of word for the volunteer tutoring (Deloitte, 2026-11-30). Applied to `sv/entries/experience/tutoring.tex` the same day. |
 | närmaste granne-klassificerare | KNN-klassificerare | Keep the abbreviation people in the field use. |
 | passage, passager (RAG chunks) | textavsnitt | "Passage" reads as English. "Textavsnitt" is the plain Swedish word (FMV, 2026-11-24). |
+| datalagret BigQuery | ett datalager i BigQuery | "Datalagret BigQuery" reads badly. Keep "datalager" when the ad uses it: the ad's own term goes first (Soros Consulting, 2026-12-03). |
 
 ## Grammar and sentence structure
 
@@ -43,6 +45,7 @@ said and then say what was actually done, in plain Swedish.
 | Skötte ... Skötte även ... | Skötte ... Hade även hand om ... | Do not start two sentences in a row with the same verb. |
 | finjusterar modellerna till att ... | finjusterar modellerna så att de ... | From the Nexer review. |
 | i grupp i, med Kalmanfilter med | rewrite so the small word appears once | Do not repeat a small word back to back (from the Nexer review). |
+| Fyra år på en kommuns ekonomiavdelning vid sidan av studierna, med egna Power BI-rapporter och en utvärdering av automatisk fakturaskanning. | Fyra års arbete med utbetalningar, redovisning och Power BI-rapporter på en kommuns ekonomiavdelning vid sidan av studierna. | "Med egna Power BI-rapporter och en utvärdering av ..." hangs things on the workplace and reads oddly. Say what the work was (Deloitte, 2026-11-30). |
 | 18.1%, Jan 2027 | 18,1 %, jan 2027 | Decimal comma, a space before the per cent sign, months in lower case. |
 | Datan sparas i SQLite. Två sökindex byggs och insynshandeln laddas till BigQuery. | Pipelinen sparar allt i SQLite, bygger två sökindex och laddar insynshandeln till BigQuery. | Do not write "datan". Three short passive steps read better as one sentence with the pipeline as subject (Friday datamodellering, 2026-11-25). |
 | Ovanpå datan svarar AI-agenter på frågor med källhänvisningar. | AI-agenter svarar på frågor om bolagen med källhänvisningar. | Do not write "datan". Say what the questions are about (Friday datamodellering, 2026-11-25). |
@@ -53,6 +56,7 @@ said and then say what was actually done, in plain Swedish.
 | --- | --- | --- |
 | En koordinerande agent skickar varje fråga till rätt specialistagenter. | En koordinerande agent skickar varje fråga till den eller de specialistagenter som behövs. | The reader could not tell whether a question goes to one agent or several. It goes to one or more. |
 | Modellerna utvärderas efter alla kostnader och på data som de inte har sett. | Bygger statistiska modeller ... i Python, R och SQL, senast i ett examensarbete om riskjusterad avkastning efter verkliga kostnader. | A sentence about method with no result is weak. A result dropped into the profile as its own sentence feels thrown in. Fold the example into the sentence before it. |
+| Har simulerat effekten av olika premienivåer i ett prissättningscase. | Bygger statistiska modeller i Python, R och SQL, från rådata till ett beslutsunderlag, senast för prissättningen av en fordonsflotta. | Weak (Douglas, Rexel 2026-12-03): a method with no result, and "prissättningscase" makes it sound small. Same fix as the row above: fold the example into the sentence before it and leave the details to the project. |
 | Intresserad av hur AI kan automatisera analysarbete. | (removed) | A stated interest carries little weight. Let the experience and the projects show it. |
 | A bullet about Qlib and LEAN on a CV for an insurance analyst | (removed for that job) | Drop a bullet that needs several sentences of jargon and does not concern the role. |
 
@@ -66,6 +70,10 @@ said and then say what was actually done, in plain Swedish.
   the rows that are not marked "from the Nexer review".
 - 2026-11-17: Saab, Software Engineer AI. The rows about "felkartor" and "närmaste granne-klassificerare".
 - 2026-11-24: FMV, AI-utvecklare. The row about "passage".
+- 2026-11-30: Deloitte, Juniora Analysts. The rows about "egna Power BI-rapporter" and "mattestöd". The Satellite Group CV
+  (sent 2026-11-29) has the old wording and keeps it as sent.
+- 2026-12-03: Rexel via Bravura, Pricing Analyst. The row about "premienivåer i ett prissättningscase".
+- 2026-12-03: Soros Consulting, Data Scientist. The row about "datalager".
 - 2026-11-29: A Hub, R&D Engineer. The row about "en modell per radar", applied to `sv/entries/projects/nato-cuas.tex` the same day.
 
 All rows dated 2026-11-13 were applied to the shared files in `sv/` the same

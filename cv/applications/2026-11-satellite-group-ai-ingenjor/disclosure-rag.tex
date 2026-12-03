@@ -1,0 +1,18 @@
+% Fakta kontrollerade 2026-11-29 mot repot (commit f020ebb): README, disclosures/agents/ (Pydantic i supervisor.py,
+% avböjande i base.py), disclosures/cloud/warehouse.py (en SELECT, läsbehörighet), disclosures/app.py (gräns per
+% minut och per dag), infra/*.tf (tjänstekonton, nyckellös deploy). Deploy via GitHub Actions har inte körts (README),
+% så bara testerna i CI nämns.
+\cvproject{RAG-assistent med flera agenter för svenska börsbolag}{Python, LangGraph, FastAPI, Pydantic}{Swedish-Disclosure-RAG}{https://github.com/douglasf01/Swedish-Disclosure-RAG}{2026}
+\begin{cvitems}
+  \item Byggde och driftsatte en assistent som svarar på frågor om bolag på Nasdaq Stockholm utifrån pressmeddelanden,
+        finansiella rapporter och insynshandel. En koordinerande agent väljer specialistagenter med structured output.
+        Agenterna anropar verktyg för sökning och SQL. En sista agent sammanställer svaret med en källa per påstående.
+  \item Reglerna ligger i koden och inte i prompterna. Ett svar utan hämtad källa byts mot beskedet att stöd saknas.
+        Servern lägger datumfiltret i varje sökning. SQL-verktyget kan bara köra en SELECT-fråga mot en vy, med enbart
+        läsbehörighet.
+  \item Utvärdering på 32 testfrågor med facit: systemet besvarade alla 25 som går att besvara och avstod från 6 av de
+        7 som saknar svar. Ett svar tar i genomsnitt 3,4 sekunder och kostar cirka 0,2 amerikanska cent.
+  \item Körs på Google Cloud Run med ett REST API, schemalagd datainsamling och infrastruktur i Terraform. Varje del har
+        ett eget tjänstekonto med bara nödvändiga rättigheter. Antalet frågor begränsas per minut och per dag. Varje fråga
+        loggas till en dashboard över volym, svarstid och kostnad. Vid varje kodändring körs 53 enhetstester automatiskt.
+\end{cvitems}

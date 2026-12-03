@@ -1,0 +1,11 @@
+% Facts checked 2026-11-30 against the repository (commit f020ebb): README (answers table, "no network or model
+% needed" for pytest), disclosures/index.py (passages per page with metadata), pytest --collect-only (58 tests).
+\cvproject{Multi-Agent Assistant over Swedish Company Disclosures}{Python, LangGraph, FastAPI}{Swedish-Disclosure-RAG}{https://github.com/douglasf01/Swedish-Disclosure-RAG}{2026}
+\begin{cvitems}
+  \item Built and deployed an assistant that answers questions about Nasdaq Stockholm companies. Ingestion turns press
+        releases, report PDFs and insider trades into page-cited passages with metadata, two search indexes and a SQL table.
+  \item A supervisor routes each question to specialist agents that call search and SQL tools in parallel, and a judge
+        agent merges their findings. An answer that cites no retrieved source is replaced by a refusal.
+  \item Evaluated on 32 labelled questions: the agent team answered 25 of 25 answerable and refused 6 of 7 unanswerable,
+        against 18 of 25 for one agent alone. CI runs 58 tests against a scripted fake model, with no network needed.
+\end{cvitems}

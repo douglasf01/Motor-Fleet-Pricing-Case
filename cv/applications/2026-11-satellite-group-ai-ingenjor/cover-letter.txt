@@ -1,0 +1,12 @@
+Hej,
+
+Jag söker rollen som AI-ingenjör i Satellite Groups koncernlag. I januari 2027 tar jag min masterexamen i matematisk statistik vid Göteborgs universitet.
+
+I höstas byggde jag en assistent där flera AI-agenter svarar på frågor om svenska börsbolag med verktyg för sökning och SQL. Reglerna som alltid ska gälla ligger i koden och inte i prompterna. Kvalitet, svarstid och kostnad mäts med testfrågor och loggning.
+
+På Partille kommuns ekonomiavdelning byggde jag Power BI-rapporter som förvaltningarna använde i budgetarbetet. Där lärde jag mig att en lösning bara skapar värde när den används.
+
+Azure och agenter mot affärssystem har jag inte arbetat med ännu, men det vill jag lära mig i ert team. Jag flyttar till Stockholm och berättar gärna mer i en intervju.
+
+Med vänliga hälsningar,
+Douglas Fernstedt

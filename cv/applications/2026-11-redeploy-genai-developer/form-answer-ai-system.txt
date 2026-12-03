@@ -1,0 +1,5 @@
+An assistant that answers questions about companies on Nasdaq Stockholm from press releases, report PDFs and Finansinspektionen's insider-trade register. A LangGraph supervisor sends each question to the specialists it needs: two search the documents with hybrid retrieval (BM25 and multilingual E5 embeddings), one writes read-only SQL, and a judge merges their findings with a source for every claim. Rules are enforced in code: an answer without a source becomes a refusal, and no agent sees anything published after the question's date. On 32 labelled questions the agent team answered all 25 answerable ones, against 18 for one agent alone.
+
+My role: I built it on my own, from data ingestion and evaluation to the web client and the Terraform setup.
+
+Production: yes, as a public demo. It runs on Google Cloud Run with scheduled data ingestion and logs of latency, tokens and cost (https://disclosures-api-bgfm7xmzdq-lz.a.run.app, capped at 50 questions a day). It is my own project, not a client system.

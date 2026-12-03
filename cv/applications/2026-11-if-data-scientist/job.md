@@ -86,3 +86,5 @@ credit risk CVs (statistics-heavy roles):
 - 2026-11-29: header back to "Gothenburg, Sweden", profile ends "Open to relocating to Stockholm" (as in the GenAI CV), CV rebuilt
 - 2026-11-29: answers to the four Workday questions written
 - 2026-11-29: pricing case added (profile, first project, fit answer), question-answering service cut, CV rebuilt (one page)
+- 2026-11-29: motivation answer reworded around the pricing case (my wording, for Douglas to check)
+- 2026-11-29: applied (sent via If careers site (Workday) with CV and the four form answers in the folder (motivation, fit, expectations, languages))

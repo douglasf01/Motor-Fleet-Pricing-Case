@@ -75,6 +75,10 @@ What earns a place on a tailored CV:
 - Spare room on the page is not a reason either. A shorter CV where everything is relevant beats a full page.
 - Write the reason down in the `job.md` table ("Requirement" and "Where the CV answers it"). An entry that fits
   no row and complements nothing is the first to cut.
+- One exception: the NATO NCIA Counter-Drone Data Challenge (`entries/projects/nato-cuas.tex`, and the same file
+  in `sv/`) goes on every tailored CV, in both languages, unless there is a specific reason to skip it. Write that
+  reason in `job.md`. When space is short, shorten it to one plain bullet (as in the Accenture graduate and Visa
+  CVs) before cutting it.
 
 ## Swedish version
 
@@ -115,6 +119,8 @@ Settled while reviewing the Nexer application line by line:
 - Do not repeat a small word back to back ("i grupp i", "med Kalmanfilter
   med"). Repeat the noun ("systemet") when "det" or "den" could point at
   something else.
+- When the ad uses a Swedish term for something (for example "datalager"), use the ad's term on the CV, even
+  where the English term would otherwise be kept.
 - Keep the English term when it is the one people in the field use:
   supervised fine-tuning (SFT), random seed, CNN, transfer learning, paper
   trading, pipeline, dataset. Do not write övervakad finjustering, slumpfrö

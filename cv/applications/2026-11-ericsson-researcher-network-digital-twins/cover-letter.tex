@@ -1,0 +1,34 @@
+% Cover letter for Ericsson, Researcher, Network Digital Twins (Stockholm, Req ID 790128).
+% The ad asks the application to describe how the applicant's experience and skills can advance Network Digital Twins.
+% Same text as cover-letter.txt. No date, subject or reference lines (Douglas's preference, 2026-11-29).
+% Build from the cv/ root:
+%   latexmk -pdf -outdir=build/applications/2026-11-ericsson-researcher-network-digital-twins applications/2026-11-ericsson-researcher-network-digital-twins/cover-letter.tex
+\documentclass{cv}
+\geometry{hmargin=2.4cm,top=1.6cm,bottom=2cm}
+\AtBeginDocument{\hypersetup{pdftitle={Douglas Fernstedt -- Cover letter}}}
+
+\input{applications/2026-11-ericsson-researcher-network-digital-twins/letter-header}
+
+\begin{document}
+\makecvheader
+\fontsize{10.5}{14.5}\selectfont
+\setlength{\parskip}{9pt}
+\vspace{18pt}
+
+Dear hiring team,
+
+I finish my master's in mathematical statistics at the University of Gothenburg in January 2027, and I am applying for the Researcher position in Network Digital Twins.
+
+A digital twin is only useful if it agrees with the real network, and that is where I believe I can contribute. In the NATO NCIA counter-drone data challenge this autumn I built a system that fuses radar, RF direction-finding, camera and acoustic reports into tracks of small drones. Much of the work was learning from the data how each sensor was wrong. I corrected each radar's systematic position error with its own learned model, which cut the median error from 30--49~m to 10--20~m, and validated every model on scenarios it had not seen. Calibrating a model against measurements and knowing how far to trust it is the same problem a network digital twin has.
+
+You ask for large-scale evaluations. My thesis with the investment firm Himode evaluated a reinforcement learning system over 40 seeds and seven walk-forward folds, corrected for the number of models tried and confirmed on a sealed holdout. I write such code in Python and PyTorch, and also work in C++, Java and JavaScript.
+
+I have not worked with ray tracing, radio-propagation models, neural rendering or 3D reconstruction, and my computer vision is limited to CNN image classification. These are what I would learn first, and my background in statistics, optimisation and numerical analysis is a good base for them.
+
+I live in Gothenburg, will move to Stockholm and can start in February 2027. I would be glad to tell you more in an interview.
+
+Kind regards,
+
+Douglas Fernstedt
+
+\end{document}

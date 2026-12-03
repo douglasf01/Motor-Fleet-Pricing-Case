@@ -1,0 +1,17 @@
+% Facts checked 2026-11-29 against the repository (commit f020ebb): README (sources, 3,045 releases and 682 report
+% PDFs, single-agent baseline table), disclosures/ingest/, disclosures/app.py (/, /ask, /search, rate limit and daily
+% cap), disclosures/static/index.html, disclosures/agents/, warehouse.py, telemetry.py, tests and workflows.
+% The deploy workflow has not run (README), so only the tests in CI are claimed.
+\cvproject{Multi-Agent Assistant over Swedish Company Disclosures}{Python, LangGraph, FastAPI, BigQuery}{Swedish-Disclosure-RAG}{https://github.com/douglasf01/Swedish-Disclosure-RAG}{2026}
+\begin{cvitems}
+  \item Turned unstructured material into agent-ready sources: a scheduled pipeline collects press releases, report
+        PDFs and insider trades from Nasdaq's news service and Finansinspektionen, splits 682 PDFs into passages
+        with page numbers, builds hybrid search indexes and loads the trades into BigQuery.
+  \item A LangGraph supervisor routes each question to specialist agents with search and SQL tools, and a judge agent
+        writes one answer with a source for every claim. Rules sit in code: an answer without a cited source becomes
+        a refusal, and the SQL tool runs one read-only SELECT.
+  \item Evaluated on 32 labelled questions: the full agent team answered 25 of 25 answerable against 18 of 25 for one
+        agent alone, at 3.4~s against 2.7~s mean latency.
+  \item Served as a web page and REST API on Google Cloud Run with Terraform, a rate limit and a daily cap. 53 tests run
+        in CI, and structured logs feed a dashboard of volume, latency, tokens and cost.
+\end{cvitems}

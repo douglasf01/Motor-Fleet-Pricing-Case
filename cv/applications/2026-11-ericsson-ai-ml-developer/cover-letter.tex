@@ -1,0 +1,53 @@
+% Cover letter for Ericsson, AI/ML Developer (Req ID 790679), Stockholm.
+% Format as in the Network Digital Twins letter: no date, subject or Req ID lines (Douglas's preference).
+% Build from the cv/ root:
+%   latexmk -pdf -outdir=build/applications/2026-11-ericsson-ai-ml-developer applications/2026-11-ericsson-ai-ml-developer/cover-letter.tex
+%   cp build/applications/2026-11-ericsson-ai-ml-developer/cover-letter.pdf applications/2026-11-ericsson-ai-ml-developer/Cover_Letter_Douglas_Fernstedt.pdf
+\documentclass{cv}
+\geometry{hmargin=2.4cm,top=1.6cm,bottom=2cm}
+\AtBeginDocument{\hypersetup{pdftitle={Douglas Fernstedt -- Cover letter}}}
+
+\input{applications/2026-11-ericsson-ai-ml-developer/header}
+
+\begin{document}
+\makecvheader
+\fontsize{10.5}{14.5}\selectfont
+\setlength{\parskip}{9pt}
+\vspace{18pt}
+
+Dear hiring team,
+
+I finish my master's in mathematical statistics at the University of Gothenburg in January 2027, and I am applying
+for the AI/ML Developer role in your test management team for Network RAN.
+
+Your ad describes turning test-management knowledge into structured, AI-ready data. That is the part of my latest
+project I spent the most care on. I built and deployed a multi-agent assistant that answers questions about Swedish
+listed companies. Before any model sees a document, the pipeline splits press releases and report PDFs into passages
+that keep their company, publication date and page, and it loads insider trades into a SQL table. That structure is
+what lets every answer cite its source, and lets the system refuse when nothing supports an answer.
+
+Since your team works with verification, the way I tested it matters as much. I measured the system on 32 labelled
+questions, including traps where the answer was published after the question's date. The full agent team answered
+all 25 answerable questions, against 18 for a single agent. A suite of 58 tests runs on every change against a scripted fake
+model, so they need no network. The evaluation also showed where the design fails: keyword search did worse than
+embeddings on Swedish text, because it has no stemming.
+
+Most of my work has started as a proof of concept. At the investment firm Himode last summer I tested whether company
+news can predict stock moves. I tried gradient-boosted classifiers and fine-tuned language models on the same events,
+and presented to the founder which ideas held up and which did not. In the NATO NCIA counter-drone data challenge I
+validated every model on scenarios it had not seen, and my thesis evaluated a reinforcement learning model over 40
+seeds and a sealed holdout before it went into weekly use.
+
+Working alongside senior test managers resembles what I did for four years in a municipal finance office, where
+I found out what my colleagues needed and built Power BI reports that the departments used in their budget planning.
+I have not worked with test management or RAN, and I would learn the domain from your test managers before
+suggesting what to automate.
+
+I live in Gothenburg, will move to Stockholm and can start in February 2027. I would be glad to tell you more in an
+interview.
+
+Kind regards,
+
+Douglas Fernstedt
+
+\end{document}

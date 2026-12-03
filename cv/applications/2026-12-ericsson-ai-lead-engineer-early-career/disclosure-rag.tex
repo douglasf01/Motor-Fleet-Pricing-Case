@@ -1,0 +1,14 @@
+% Facts checked 2026-12-03 against new_repos/Swedish-Disclosure-RAG (commit f020ebb): README answers table (25 of 25
+% and 6 of 7 for the team, 18 of 25 for the press specialist alone, 3.4 s against 2.7 s), retrieval table and limits
+% (hybrid worse than embeddings on press, no Swedish stemming), the JSON log and dashboard, 58 tests collected.
+\cvproject{Multi-Agent RAG over Swedish Company Disclosures}{Python, LangGraph, FastAPI}{Swedish-Disclosure-RAG}{https://github.com/douglasf01/Swedish-Disclosure-RAG}{2026}
+\begin{cvitems}
+  \item Built and deployed an assistant for questions about Nasdaq Stockholm companies. A supervisor routes each
+        question to specialist agents with search and SQL tools, and a judge agent merges their findings into a cited
+        answer or a refusal.
+  \item Measured the design on 32 labelled questions: the agent team answered 25 of 25 answerable and refused 6 of 7
+        unanswerable, against 18 of 25 for one agent alone (3.4~s against 2.7~s). Hybrid search lost to embeddings
+        alone, for lack of Swedish stemming.
+  \item Runs on Google Cloud Run with scheduled ingestion, BigQuery and Terraform. Every question is logged for
+        volume, latency and cost, and CI runs 58 tests against a scripted fake model.
+\end{cvitems}

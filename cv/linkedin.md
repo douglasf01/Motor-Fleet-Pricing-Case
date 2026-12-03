@@ -32,10 +32,14 @@ Experience in quantitative research (gradient boosting, LLM fine-tuning, reinfor
 
 Replace the current description.
 
+Plejd is not named here, since the profile is public (Douglas, 2026-12-01). The CVs name it.
+
 ```
+Summer position at Himode, an investment startup.
 • Researched whether Swedish company news carries tradeable information, from data preparation in PostgreSQL to model training and evaluation.
 • Built a reinforcement learning pipeline (GRPO, LoRA) that fine-tunes language models to produce trading signals from news.
 • Developed gradient-boosted classifiers and backtests in Qlib and LEAN.
+• Presented the findings to the founder, a C-suite executive at another company: which ideas held up and which did not.
 ```
 
 Skills to attach: Python, PyTorch, Reinforcement Learning, Large Language Models (LLM), PostgreSQL.
@@ -115,6 +119,7 @@ Profile → Add section → Recommended → Add projects. One entry per project.
 - Dates: 2026 (results pending)
 
 ```
+• Currently ranked 23rd of 57 entrants, ahead of several defence contractors.
 • Built a multi-sensor fusion system that combines radar, RF, EO/IR, acoustic and cyber sensor reports into a single air picture of small drones: tracks with position, uncertainty, classification and identity.
 • Combined classical tracking and state estimation with gradient-boosted and transformer models, validated with leave-one-scenario-out.
 ```

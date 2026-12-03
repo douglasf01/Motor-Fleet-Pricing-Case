@@ -1,0 +1,14 @@
+Dear hiring team,
+
+I finish my master's in mathematical statistics at the University of Gothenburg in January 2027, and I am applying for the Researcher position in Network Digital Twins.
+
+A digital twin is only useful if it agrees with the real network, and that is where I believe I can contribute. In the NATO NCIA counter-drone data challenge this autumn I built a system that fuses radar, RF direction-finding, camera and acoustic reports into tracks of small drones. Much of the work was learning from the data how each sensor was wrong. I corrected each radar's systematic position error with its own learned model, which cut the median error from 30–49 m to 10–20 m, and validated every model on scenarios it had not seen. Calibrating a model against measurements and knowing how far to trust it is the same problem a network digital twin has.
+
+You ask for large-scale evaluations. My thesis with the investment firm Himode evaluated a reinforcement learning system over 40 seeds and seven walk-forward folds, corrected for the number of models tried and confirmed on a sealed holdout. I write such code in Python and PyTorch, and also work in C++, Java and JavaScript.
+
+I have not worked with ray tracing, radio-propagation models, neural rendering or 3D reconstruction, and my computer vision is limited to CNN image classification. These are what I would learn first, and my background in statistics, optimisation and numerical analysis is a good base for them.
+
+I live in Gothenburg, will move to Stockholm and can start in February 2027. I would be glad to tell you more in an interview.
+
+Kind regards,
+Douglas Fernstedt

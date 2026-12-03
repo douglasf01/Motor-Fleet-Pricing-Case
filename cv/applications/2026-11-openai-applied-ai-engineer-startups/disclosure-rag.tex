@@ -1,0 +1,14 @@
+% Facts checked 2026-11-29 against the repository (commit f020ebb): README (answers table, retrieval table, status
+% and limits), disclosures/agents/, warehouse.py, app.py, telemetry.py, tests/conftest.py (scripted fake model).
+\cvproject{Multi-Agent Assistant over Swedish Company Disclosures}{Python, LangGraph, FastAPI, Pydantic}{Swedish-Disclosure-RAG}{https://github.com/douglasf01/Swedish-Disclosure-RAG}{2026}
+\begin{cvitems}
+  \item Built and deployed an assistant for questions about Nasdaq Stockholm companies: a supervisor routes each question
+        (structured output) to search and SQL agents, and a judge agent merges their findings with a source per claim.
+  \item Rules in code, not in prompts: an answer that cites no retrieved source becomes a refusal, no agent sees data
+        published after the question's date, and the SQL tool runs one read-only SELECT.
+  \item Evaluated on 32 labelled questions: the agent team answered 25 of 25 answerable against 18 of 25 for one agent
+        alone, at 3.4~s against 2.7~s. Traced why hybrid search did worse than embeddings alone (no Swedish stemming)
+        and documented where the design fails: specialists cannot see each other's findings.
+  \item Runs on Google Cloud Run with Terraform. CI runs 53 tests against a scripted fake model, and structured logs
+        feed a dashboard of volume, latency, tokens and cost.
+\end{cvitems}

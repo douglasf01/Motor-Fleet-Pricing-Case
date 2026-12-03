@@ -1,0 +1,19 @@
+% Facts checked 2026-11-30 against the repository (commit f020ebb): README (answers and retrieval tables, status and
+% limits), disclosures/index.py (CHUNK_CHARS = 700, split per page), disclosures/retrieve.py (BM25 and E5 fused by
+% reciprocal rank fusion, RRF_K = 60; no reranking model), disclosures/static/index.html (web client served at GET /),
+% disclosures/cloud/ (the only module that imports a cloud SDK), pytest --collect-only (58 tests).
+\cvproject{Multi-Agent RAG over Swedish Company Disclosures}{Python, LangGraph, FastAPI, Pydantic}{Swedish-Disclosure-RAG}{https://github.com/douglasf01/Swedish-Disclosure-RAG}{2026}
+\begin{cvitems}
+  \item Built and deployed an assistant with a web client that answers questions about Nasdaq Stockholm companies from
+        press releases, report PDFs and the financial regulator's insider-trade register. A supervisor routes each
+        question to specialist agents that call search and SQL tools in parallel, and a judge agent merges the findings.
+  \item Retrieval over 3,045 press releases and 682 report PDFs: passages of up to 700 characters split by page,
+        multilingual E5 embeddings and BM25 combined by reciprocal rank fusion, with date filters inside every search.
+  \item Guardrails in code, not in prompts: an answer that cites no retrieved source is replaced by a refusal, no agent
+        sees data published after the question's date, and the SQL tool runs one read-only SELECT on one table.
+  \item Evaluated on labelled questions: the agent team answered 25 of 25 answerable and refused 6 of 7 unanswerable
+        with no date leaks, against 18 of 25 for one agent alone. Found why hybrid search lost to embeddings alone
+        (no Swedish stemming).
+  \item Runs on Google Cloud Run in Docker with Terraform, a rate limit and a daily cap. CI runs lint and 58 tests
+        against a scripted fake model. Structured logs feed a dashboard of volume, latency, tokens and cost.
+\end{cvitems}

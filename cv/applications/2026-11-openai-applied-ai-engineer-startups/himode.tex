@@ -1,0 +1,10 @@
+% Facts from the CV pool (entries/experience/himode.tex), based on the Himode journals read 2026-11-14.
+\cventry{Quantitative Researcher}{Himode}{summer position at an investment firm, on-site}{Jun 2026 -- Aug 2026}
+\begin{cvitems}
+  \item Built a reinforcement learning pipeline (GRPO with LoRA adapters on top of supervised fine-tuning) that trains
+        Gemma and Qwen to give buy, hold or sell signals from company news, with CatBoost classifiers as the baseline.
+  \item Ran vLLM inference and training on one GPU by capping the engine's memory share, and traced out-of-memory
+        failures to their cause, such as a vision encoder that tried to allocate about 64 GiB at startup.
+  \item Added an SGLang backend that swaps LoRA adapters per request instead of reloading the model for every
+        checkpoint. Documented every experiment, negative results included, and presented progress each week.
+\end{cvitems}
