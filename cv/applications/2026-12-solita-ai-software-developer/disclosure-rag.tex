@@ -1,0 +1,20 @@
+% Kontrollerat 2026-12-07 mot new_repos/Swedish-Disclosure-RAG (commit f020ebb): README (agenter, högst fem omgångar
+% verktygsanrop, "Grounded or refuse", "Bounded SQL", svarstabellen 25 mot 18 av 25, 3,4 mot 2,7 s), 58 tester enligt
+% pytest --collect-only, ci.yml (ruff och pytest vid push och pull request), disclosures/cloud/llm.py (agenterna
+% använder bara LangChains gränssnitt bind_tools, with_structured_output och invoke; en ny leverantör är en gren i
+% chat_model), infra/ (Terraform; eget tjänstekonto för tjänsten, insamlingen, schemaläggningen och driftsättningen;
+% tjänsten har bara läsrätt till bucket och BigQuery), JSON-logg per fråga med svarstid och kostnad till en dashboard.
+\cvproject{AI-assistent med flera agenter för svenska börsbolag}{Python, LangGraph, FastAPI, Google Cloud}{Swedish-Disclosure-RAG}{https://github.com/douglasf01/Swedish-Disclosure-RAG}{2026}
+\begin{cvitems}
+  \item Designade, byggde och driftsatte en assistent som via ett API och en webbsida svarar på frågor om
+        bolag på Nasdaq Stockholm. En koordinerande agent skickar varje fråga till specialistagenter som gör verktygsanrop
+        för sökning (RAG) eller SQL. En sista agent sammanställer svaret med källor.
+  \item Säkerhetsreglerna ligger i koden och inte i promptarna. Ett svar utan hämtad källa ersätts med beskedet att
+        frågan inte går att besvara, agenten som skriver SQL får bara läsa från en enda vy och varje del av tjänsten
+        kör med ett eget tjänstekonto.
+  \item Utvärderade systemet på 32 testfrågor med facit. Teamet av agenter besvarade alla 25 som går att besvara mot 18
+        för en ensam agent, till något högre kostnad och svarstid (3,4 mot 2,7 sekunder).
+  \item Tjänsten körs som container på Google Cloud Run med infrastruktur som kod i Terraform och loggar varje fråga med
+        svarstid och kostnad. GitHub Actions kör lintkontroll och 58 tester vid varje kodändring.
+  \item Agenterna använder bara LangChains gemensamma gränssnitt för språkmodeller, så att leverantören byts på ett ställe.
+\end{cvitems}

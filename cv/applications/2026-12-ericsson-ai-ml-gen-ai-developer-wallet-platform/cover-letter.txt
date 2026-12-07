@@ -1,0 +1,14 @@
+Dear hiring team,
+
+I finish my master's in mathematical statistics, with a specialisation in statistical learning and AI, at the University of Gothenburg in January 2027. I am applying for the AI/ML/Gen AI Developer role in the BFIN AI core team of the Ericsson Wallet Platform.
+
+My latest project is a multi-agent RAG assistant that answers questions about Swedish listed companies, which I built and deployed on Google Cloud Run with a live demo. A supervisor sends each question to specialist agents with search and SQL tools, and a judge agent merges their findings into one answer with sources. The safety rules are enforced in code: an answer that cites no retrieved source is replaced by a refusal, the agent that writes SQL can run only a read-only query on a single view, and each part of the service runs under its own service account.
+
+Before calling the design a success I measured it on 32 labelled questions. The agent team answered all 25 answerable questions and refused 6 of the 7 that have no answer, against 18 of 25 for a single agent, at 3.4 seconds per answer instead of 2.7 and a slightly higher cost. Every question is logged with its response time and cost, so the trade-off between quality, speed and cost can be followed after release as well.
+
+I also know the finance side. For four years alongside my studies I worked in Partille Municipality's finance office, where I executed payment files of up to SEK 100 million a day. Last summer, at the investment startup Himode, I fine-tuned language models and trained classifiers on company news, documented every experiment, including the negative ones, and presented to the founder which ideas held up and which did not.
+
+I live in Gothenburg and will move to Karlskrona, and working from the office most of the week suits me. I can start in February 2027 and would be glad to tell you more in an interview.
+
+Kind regards,
+Douglas Fernstedt

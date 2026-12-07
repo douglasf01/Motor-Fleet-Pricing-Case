@@ -1,0 +1,12 @@
+Dear hiring team,
+
+You ask what I have built and what I would build here, so I will keep to that.
+
+My latest project is a multi-agent assistant that answers questions about Swedish listed companies from press releases, report PDFs and insider trades, shipped with a live demo. A supervisor routes each question to specialist agents with search and SQL tools, and a judge agent writes a cited answer or a refusal. On 32 labelled questions the team answered all 25 answerable ones, against 18 for a single agent. At Himode this summer I fine-tuned Gemma and Qwen language models and added SGLang as a second inference engine, so each fine-tuned adapter is swapped in per request instead of reloading the model.
+
+Here I would start with an assistant for the teams that handle rights and content. A question like "which series can we show in Norway in March?" would be answered from the contracts and rights data with the clause cited, or refused when the data does not cover it. It is the same design as my assistant, with contracts in place of press releases.
+
+I finish my master's in mathematical statistics in January 2027 and can start in Stockholm in February.
+
+Kind regards,
+Douglas Fernstedt

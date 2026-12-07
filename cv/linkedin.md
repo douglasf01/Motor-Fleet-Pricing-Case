@@ -119,7 +119,7 @@ Profile → Add section → Recommended → Add projects. One entry per project.
 - Dates: 2026 (results pending)
 
 ```
-• Currently ranked 23rd of 57 entrants, ahead of several defence contractors.
+• Currently ranked 15th of 79 entrants, ahead of several defence contractors.
 • Built a multi-sensor fusion system that combines radar, RF, EO/IR, acoustic and cyber sensor reports into a single air picture of small drones: tracks with position, uncertainty, classification and identity.
 • Combined classical tracking and state estimation with gradient-boosted and transformer models, validated with leave-one-scenario-out.
 ```

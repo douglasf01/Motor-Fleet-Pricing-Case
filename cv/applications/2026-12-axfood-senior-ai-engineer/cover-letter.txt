@@ -1,0 +1,12 @@
+Hej Benjamin,
+
+Jag söker tjänsten som AI Engineer i Axfoods nya Data & AI-center och tar min masterexamen i matematisk statistik vid Göteborgs universitet i januari 2027.
+
+Mitt senaste projekt är en assistent med flera AI-agenter som jag har designat, byggt och driftsatt som molntjänst. Innan jag kallade upplägget lyckat mätte jag det mot en ensam agent på 32 testfrågor med facit, där teamet besvarade alla 25 som går att besvara mot 18 för den ensamma agenten, till något högre kostnad och svarstid. I somras tränade jag klassificerare och finjusterade språkmodeller på investeringsfirman Himode och presenterade för grundaren vilka idéer som höll och vilka som inte gjorde det.
+
+Under fyra år på Partille kommuns ekonomiavdelning vid sidan av studierna tog jag reda på vad kollegorna behövde och byggde Power BI-rapporter som förvaltningarna använde i budgetarbetet. Att utgå från verksamhetens behov är det jag vill ta med mig till ett team som ska få AI att fungera i Axfoods processer.
+
+Flera års erfarenhet har jag inte ännu, men eftersom ni anställer på olika senioritetsnivåer hoppas jag att det finns en plats för mig i teamet. Jag bor i Göteborg och flyttar till Stockholm, där jag kan börja i februari 2027.
+
+Med vänliga hälsningar,
+Douglas Fernstedt

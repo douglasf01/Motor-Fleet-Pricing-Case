@@ -1,0 +1,14 @@
+Dear hiring team,
+
+I finish my master's in mathematical statistics (statistical learning and AI) at the University of Gothenburg in January 2027, and I am applying for the AI Research Engineer role in the Life Sciences workstream of AMD Silo AI.
+
+Your ad mentions adapting published models to run reliably and efficiently on AMD hardware. Last summer at the investment firm Himode I fine-tuned and served language models on both cloud H100 GPUs and AMD ROCm machines. I ran inference and training on the same GPU by capping the inference engine's memory, and traced out-of-memory failures to their cause.
+
+I take validation seriously. In my thesis I validated a reinforcement learning model over 40 seeds and a sealed holdout, with a correction for the number of models tried. In a course project we extracted attention from two tabular foundation models to test whether they behave like nearest-neighbour classifiers, and packaged the work so that it can be reproduced. I have also built and deployed an agentic system that orchestrates search and SQL tools, the same pattern as the agentic workflows in your ad, applied to financial documents rather than science.
+
+I have not worked in drug discovery. The nearest I have come is the course Data Science for Biomedicine, where I got the top grade for labs in survival analysis, mixed models and clinical trial simulation. Protein and molecular models would be new to me, and I would start by learning them from your computational scientists.
+
+I live in Gothenburg, will move to Stockholm and can start in February 2027. I would be glad to tell you more in an interview.
+
+Kind regards,
+Douglas Fernstedt

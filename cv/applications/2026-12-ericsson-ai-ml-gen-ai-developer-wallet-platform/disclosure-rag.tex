@@ -1,0 +1,15 @@
+% Facts checked 2026-12-03 and 2026-12-05 against new_repos/Swedish-Disclosure-RAG (commit f020ebb): live demo limited
+% to 50 questions per day, "Grounded or refuse", "Bounded SQL" (one view, at most 50 rows, read-only), service
+% accounts runtime, ingest and deployer (infra/*.tf), answers table (25 of 25 and 6 of 7 for the team, 18 of 25 for
+% one agent, 3.4 s against 2.7 s, USD 0.064 against 0.058 for 32 questions), JSON log per question, 58 tests.
+\cvproject{Multi-Agent RAG over Swedish Company Disclosures}{Python, LangGraph, FastAPI, Google Cloud}{Swedish-Disclosure-RAG}{https://github.com/douglasf01/Swedish-Disclosure-RAG}{2026}
+\begin{cvitems}
+  \item Built and deployed an assistant for questions about Nasdaq Stockholm companies, with a live demo on Cloud Run. A supervisor routes each question to specialist agents with search and SQL tools, and a judge agent merges their findings into a cited answer.
+  \item Safety rules enforced in code: an answer that cites no retrieved source is replaced by a refusal, the SQL agent
+        may run only a read-only query on one view (at most 50 rows), each part of the service has its own service
+        account, and a daily cap limits use.
+  \item Measured quality, latency and cost on 32 labelled questions: the agent team answered 25 of 25 answerable and
+        refused 6 of 7 unanswerable, against 18 of 25 for one agent, at 3.4~s against 2.7~s and USD 0.064 against 0.058.
+  \item Every question is logged with latency and cost for a dashboard, and CI runs 58 tests against a scripted model
+        with no network.
+\end{cvitems}

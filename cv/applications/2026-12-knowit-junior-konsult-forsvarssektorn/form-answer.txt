@@ -1,0 +1,1 @@
+I NATO NCIA:s datautmaning om drönarbekämpning (Counter-Drone Data Challenge) ligger jag för närvarande på plats 23 av 57 deltagare, före flera försvarsföretag. Jag har byggt ett system som följer små drönare utifrån radar-, radio-, kamera- och akustikrapporter, där en spårare med Kalmanfilter kombineras med transformermodeller som skiljer drönare från störningar.

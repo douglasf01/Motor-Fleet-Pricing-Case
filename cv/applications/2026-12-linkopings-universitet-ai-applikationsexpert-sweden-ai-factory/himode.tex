@@ -1,0 +1,11 @@
+% Fakta från sv/entries/experience/himode.tex och entries/experience/himode.tex (AMD ROCm), journalerna lästa
+% 2026-11-14. Grundaren (ledande befattningshavare på Plejd) enligt Douglas 2026-11-30.
+\cventry{Quantitative Researcher}{Himode}{sommaranställning på en nystartad investeringsfirma, på plats}{jun 2026 -- aug 2026}
+\begin{cvitems}
+  \item Byggde en pipeline som finjusterar språkmodellerna Gemma och Qwen (SFT följt av GRPO med LoRA-adaptrar) så att
+        de ger köp-, behåll- eller säljsignaler utifrån svenska bolagsnyheter.
+  \item Tränade på flera H100-GPU:er via molntjänsten Lightning AI och på AMD-maskiner med ROCm, med inferensmotorerna
+        vLLM och SGLang och experimentspårning i MLflow.
+  \item Körde vLLM och träningen på samma GPU genom att begränsa motorns andel av minnet. Spårade körningar som fick slut på minne till orsaken, bland annat en bildkodare som
+        försökte allokera cirka 64 GiB.  \item Dokumenterade alla experiment, även de negativa, och presenterade resultaten för firmans grundare.
+\end{cvitems}

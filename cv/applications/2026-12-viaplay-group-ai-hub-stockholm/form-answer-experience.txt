@@ -1,0 +1,1 @@
+I have built and shipped a multi-agent assistant over Swedish company disclosures, with a live demo, and measured it before trusting it: the agent team answered all 25 answerable test questions against 18 for a single agent. At the investment startup Himode I fine-tuned Gemma and Qwen language models and improved the team's GPU tooling.

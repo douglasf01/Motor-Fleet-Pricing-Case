@@ -19,6 +19,10 @@
 - Douglas lives in Gothenburg, so no relocation line. Header "Göteborg".
 - The process is competence-based, with a first phone interview. No cover letter asked for; `cover-letter.tex` from
   the Swedish template was removed.
+- Short cover letter as plain text at Douglas's request (2026-12-03): `cover-letter.txt`, to paste into the Bravura
+  form. No date or subject line. It gives the reference, a start in February 2027 (as in the other letters; the ad
+  says start by agreement) and says plainly that price sensitivity is new. My wording, for Douglas to check: "för
+  bättre prisbeslut", "Priskänslighet är därför det jag vill lära mig av kollegorna som kan affären".
 - Started from the Deloitte CV (Swedish, analyst role, pricing case, business courses), with every entry checked
   again against this ad.
 
@@ -108,3 +112,5 @@ tutoring, earlier jobs. The thesis results (cut for space, not asked for), the E
 
 - 2026-12-03: created, CV built (one page), no cover letter (not asked for)
 - 2026-12-03: weak profile sentence on the pricing case folded into the sentence before it, CV rebuilt
+- 2026-12-03: short cover letter written as plain text (`cover-letter.txt`)
+- 2026-12-03: applied (sent via Bravura (Teamtailor, ref teamtailor-8779300-2322199) with CV and cover letter)

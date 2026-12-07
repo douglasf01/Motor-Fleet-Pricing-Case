@@ -1,0 +1,16 @@
+% From the Ericsson Wallet Platform CV (2026-12-05), checked against new_repos/Swedish-Disclosure-RAG (commit f020ebb):
+% README (ingestion twice per weekday into SQLite, indexes and BigQuery; 50-row limit; daily cap), infra/ (service
+% account per part), pytest --collect-only (58 tests), ci.yml.
+\cvproject{Multi-Agent RAG over Swedish Company Disclosures}{Python, LangGraph, FastAPI, Google Cloud}{Swedish-Disclosure-RAG}{https://github.com/douglasf01/Swedish-Disclosure-RAG}{2026}
+\begin{cvitems}
+  \item Built and deployed an assistant for questions about Nasdaq Stockholm companies, with a live demo on Cloud Run. A
+        supervisor routes each question to specialist agents with search and SQL tools, and a judge agent merges their
+        findings into a cited answer.
+  \item Safety rules enforced in code: an answer that cites no retrieved source is replaced by a refusal, the SQL agent
+        may run only a read-only query on one view (at most 50 rows), each part of the service has its own service
+        account, and a daily cap limits use.
+  \item Validated on 32 labelled questions: the agent team answered 25 of 25 answerable and refused 6 of 7 unanswerable,
+        against 18 of 25 for one agent. CI runs 58 tests against a scripted model with no network.
+  \item A scheduled data pipeline collects press releases, report PDFs and insider trades twice per weekday, cleans
+        them into a database and rebuilds the search indexes.
+\end{cvitems}

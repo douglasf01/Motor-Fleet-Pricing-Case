@@ -1,0 +1,52 @@
+% Personligt brev till Trollhättans Stad, AI-specialist (ref. 2026/475).
+% Utan datum- och ämnesrad, som i de senaste breven (Douglas önskemål, se Ericsson-ansökningarna).
+% Bygg från cv/-roten:
+%   latexmk -pdf -outdir=build/applications/2026-12-trollhattans-stad-ai-specialist applications/2026-12-trollhattans-stad-ai-specialist/cover-letter.tex
+%   cp build/applications/2026-12-trollhattans-stad-ai-specialist/cover-letter.pdf applications/2026-12-trollhattans-stad-ai-specialist/Personligt_brev_Douglas_Fernstedt.pdf
+% Fakta: Swedish-Disclosure-RAG README (commit f020ebb): "Grounded or refuse", "Bounded SQL", 25 mot 18, kostnad
+% 0,064 mot 0,058 dollar, logg per fråga. Partille och Himode som i CV:t.
+\documentclass{cv}
+\usepackage[swedish]{babel}
+\geometry{hmargin=2.4cm,top=1.6cm,bottom=2cm}
+\AtBeginDocument{\hypersetup{pdftitle={Douglas Fernstedt -- Personligt brev}}}
+
+\input{applications/2026-12-trollhattans-stad-ai-specialist/header}
+
+\begin{document}
+\makecvheader
+\fontsize{10.5}{14.5}\selectfont
+\setlength{\parskip}{9pt}
+\vspace{18pt}
+
+Hej Anders,
+
+Jag söker tjänsten som AI-specialist på Utvecklingsenheten (referensnummer 2026/475). I januari 2027 tar jag min
+masterexamen i matematisk statistik med inriktning statistisk inlärning och AI vid Göteborgs universitet.
+
+Rollen lockar mig eftersom den handlar om att få AI att göra nytta i en kommuns vardag, en vardag jag känner till
+efter fyra år på Partille kommuns ekonomiavdelning vid sidan av studierna. Där tog jag reda på vad kollegorna behövde
+och byggde Power BI-rapporter över inköpskostnader för IT, som förvaltningarna sedan använde i budgetarbetet. Jag
+testade också om automatisk fakturaskanning kunde minska den manuella sorteringen av fakturor.
+
+Jag använder Claude Code dagligen i min egen utveckling, där det senaste projektet är en assistent med flera
+AI-agenter som svarar på frågor om svenska börsbolag via en enkel webbsida. Ansvarsfull användning är inbyggd i koden
+genom att varje påstående måste hänvisa till en hämtad källa, annars avstår systemet från att svara. Agenten som
+skriver SQL kan bara läsa data och varje fråga loggas med sin kostnad. När jag jämförde agentteamet med en ensam agent
+besvarade teamet alla 25 testfrågor som gick att besvara, mot 18 för den ensamma agenten, till en något högre kostnad.
+Det är samma avvägning mellan nytta, kostnad och säkerhet som ni beskriver i annonsen.
+
+Eftersom rollen innehåller mycket utbildning och handledning vill jag också nämna att jag varje fredag ideellt
+undervisar ett särbegåvat barn i matematik. I somras presenterade jag dessutom för grundaren av investeringsfirman
+Himode vilka idéer som höll och vilka som inte gjorde det.
+
+EU:s AI-förordning och de nationella riktlinjerna för generativ AI i offentlig förvaltning har jag ännu inte arbetat
+med i praktiken. Det är det första jag vill sätta mig in i, eftersom de avgör vilka verktyg staden kan rekommendera.
+
+Jag bor i Göteborg och flyttar till Trollhättan för tjänsten. Start i februari 2027 passar mig bra och jag berättar
+gärna mer i en intervju.
+
+Med vänliga hälsningar,
+
+Douglas Fernstedt
+
+\end{document}

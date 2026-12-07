@@ -1,0 +1,14 @@
+Dear hiring team,
+
+I finish my master's in mathematical statistics at the University of Gothenburg in January 2027, and I am applying for the Portfolio Manager role in Market Operations at Volvo Group Treasury.
+
+My thesis, written with the investment firm Himode, is about how the choice of risk objective shapes a portfolio. A reinforcement learning agent allocates a Swedish equity portfolio in which every trade pays commissions, spreads and market impact. Rewards based on the differential Sharpe ratio gave the strongest information ratio with little turnover, while rewards based on conditional value-at-risk cut volatility and drawdowns at the cost of return. The strategy now runs every week in paper trading, so the follow-up is automated as well.
+
+For four years alongside my studies I worked in Partille Municipality's finance office, where I executed payment files of up to SEK 100 million a day and kept the accounts for about SEK 1 billion in fund investments. I also built Power BI reports that the departments used in their budget planning.
+
+I have not yet worked with FX, interest rate or funding risk, or used derivatives to hedge them. That is what I would most like to learn from your team.
+
+I live in Gothenburg and can start in February 2027. I would be glad to tell you more in an interview.
+
+Kind regards,
+Douglas Fernstedt

@@ -1,0 +1,12 @@
+Dear hiring team,
+
+I finish my master's in mathematical statistics (statistical learning and AI) at the University of Gothenburg in January 2027, and I am applying for the AI Security Developer role in Product Security.
+
+What draws me to the role is using AI agents to speed up vulnerability analysis without weakening the result. My latest project is a multi-agent RAG assistant, deployed on Google Cloud Run, where a supervisor routes each question to agents with search and SQL tools. I built the safety rules into the code rather than the prompts: an answer that cites no retrieved source is replaced by a refusal, and the SQL agent can only run a read-only query on one view. Before trusting the design I validated it on 32 labelled questions, where the agent team answered all 25 answerable ones against 18 for a single agent, and CI runs 58 tests on every change. I think the same rule fits VA reporting: an automated finding should point to its evidence or not be reported.
+
+My interest in security comes from building a password manager in C++, where I wrote down what the vault protects against and what it does not, and tested that a tampered file is rejected. I have not worked with vulnerability analysis or telecom products, and I would learn the VA workflow from your experienced colleagues before automating any part of it.
+
+I live in Gothenburg, will move to Stockholm and can start in February 2027. I would be glad to tell you more in an interview.
+
+Kind regards,
+Douglas Fernstedt

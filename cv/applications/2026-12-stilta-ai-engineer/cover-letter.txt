@@ -1,0 +1,12 @@
+Dear hiring team,
+
+I finish my master's in mathematical statistics (statistical learning and AI) at the University of Gothenburg in January 2027, and I am applying for the AI Engineer role at Stilta.
+
+Your ad asks for someone who can take an AI capability from sketch to production alone, and that is how I built my latest project: a multi-agent assistant that answers questions about Swedish listed companies from press releases, report PDFs and the regulator's insider-trade register. Everything a tool shows a model is a numbered source, and an answer that cites none is replaced by a refusal. Every search is cut off at the question's date, much like a prior-art search is bounded by a priority date. The evaluation set has 49 labelled questions, including traps whose answers were published too late to use. On the dev split the agent team answered all 25 answerable questions against 18 for a single agent, and the evaluation also showed where the design fell short: hybrid search did worse than embeddings alone on press releases, because the keyword ranking has no Swedish stemming.
+
+The system covers thousands of documents, not hundreds of millions, and keeps its indexes in memory rather than in a vector database. Retrieval at your scale is where I would have the most to learn. Last summer at the investment firm Himode I fine-tuned and served language models on cloud GPUs and documented which ideas held up and which did not, and I use Claude Code every day.
+
+I live in Gothenburg, will move to Stockholm and can start in February 2027. I would be glad to tell you more in an interview.
+
+Kind regards,
+Douglas Fernstedt

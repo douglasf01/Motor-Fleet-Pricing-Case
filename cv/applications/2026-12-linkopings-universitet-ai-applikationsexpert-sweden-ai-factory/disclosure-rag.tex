@@ -1,0 +1,12 @@
+% Kontrollerat 2026-12-03 och 2026-12-05 mot new_repos/Swedish-Disclosure-RAG (commit f020ebb): Cloud Run, schemalagd
+% insamling, BigQuery, Terraform, tjänstekontona runtime, ingest och deployer (infra/*.tf), "Grounded or refuse",
+% "Bounded SQL", 25 av 25 och 6 av 7, 58 tester, begränsningarna i README.
+\cvproject{AI-assistent med flera agenter för svenska börsbolag}{Python, LangGraph, FastAPI, Terraform}{Swedish-Disclosure-RAG}{https://github.com/douglasf01/Swedish-Disclosure-RAG}{2026}
+\begin{cvitems}
+  \item Byggde och driftsatte en assistent som svarar på frågor om bolag på Nasdaq Stockholm. Tjänsten körs som
+        container på Google Cloud Run med ett schemalagt dataflöde, BigQuery och infrastruktur som kod i Terraform.
+  \item Ett svar utan hämtad källa ersätts med beskedet att frågan inte går att besvara, agenten som skriver SQL får
+        bara läsa och tjänsten, dataflödet och driftsättningen har var sitt tjänstekonto.
+  \item Utvärderad på 32 testfrågor med facit, där systemet besvarade alla 25 som går att besvara och avstod från 6 av
+        de 7 som saknar svar. GitHub Actions kör 58 tester vid varje kodändring och systemets begränsningar står i README.
+\end{cvitems}

@@ -1,0 +1,44 @@
+% Personligt brev till Solita, AI Software Developer, Stockholm. Kort, på Douglas begäran.
+% Utan datum- och ämnesrad, som i de senaste breven. "Hej Jacob" (Jacob Beck, rekryteringsansvarig enligt annonsen).
+% Fakta: Swedish-Disclosure-RAG (commit f020ebb) som i CV:t. Partille som i CV:t.
+% Bygg från cv/-roten:
+%   latexmk -pdf -outdir=build/applications/2026-12-solita-ai-software-developer applications/2026-12-solita-ai-software-developer/cover-letter.tex
+%   cp build/applications/2026-12-solita-ai-software-developer/cover-letter.pdf applications/2026-12-solita-ai-software-developer/Personligt_brev_Douglas_Fernstedt.pdf
+\documentclass{cv}
+\usepackage[swedish]{babel}
+\geometry{hmargin=2.4cm,top=1.6cm,bottom=2cm}
+\AtBeginDocument{\hypersetup{pdftitle={Douglas Fernstedt -- Personligt brev}}}
+
+\input{applications/2026-12-solita-ai-software-developer/header}
+
+\begin{document}
+\makecvheader
+\fontsize{10.5}{14.5}\selectfont
+\setlength{\parskip}{9pt}
+\vspace{18pt}
+
+Hej Jacob,
+
+Jag söker tjänsten som AI Software Developer på Solita i Stockholm och tar min masterexamen i matematisk statistik
+med inriktning statistisk inlärning och AI vid Göteborgs universitet i januari 2027.
+
+Det som lockar mig är att hjälpa kunder att omvandla AI-experiment till skalbara och säkra lösningar, eftersom det är
+just det steget jag har tagit i mitt senaste projekt. Där designade, byggde och driftsatte jag en assistent med flera
+AI-agenter som svarar på frågor om svenska börsbolag. Agenterna gör verktygsanrop för sökning och SQL, medan
+säkerhetsreglerna ligger i koden så att ett svar utan hämtad källa aldrig når användaren. Tjänsten körs på Google
+Cloud Run med infrastruktur som kod i Terraform och GitHub Actions kör 58 tester vid varje kodändring. Innan jag
+kallade upplägget lyckat mätte jag det mot en ensam agent på 32 testfrågor med facit, där teamet besvarade alla 25
+som går att besvara mot 18.
+
+Konsult har jag inte varit, men under fyra år på Partille kommuns ekonomiavdelning vid sidan av studierna tog jag reda
+på vad kollegorna behövde och byggde Power BI-rapporter som förvaltningarna använde i budgetarbetet. Att snabbt sätta
+mig in i en verksamhet och utgå från dess behov är det jag vill ta med mig till era kunduppdrag.
+
+Jag bor i Göteborg och flyttar till Stockholm för tjänsten. Start i februari 2027 passar mig bra och jag berättar gärna
+mer i en intervju.
+
+Med vänliga hälsningar,
+
+Douglas Fernstedt
+
+\end{document}

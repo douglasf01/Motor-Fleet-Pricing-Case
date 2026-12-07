@@ -1,0 +1,14 @@
+Hej Paula,
+
+Jag söker tjänsten som AI Developer på Development and TechOps i Malmö och tar min masterexamen i matematisk statistik med inriktning statistisk inlärning och AI vid Göteborgs universitet i januari 2027.
+
+Det som lockar mig är att AI hos er används både i produkterna och i hur ni utvecklar dem, i system som kommuner förlitar sig på varje dag. Kommunal verksamhet har jag sett inifrån under fyra år på Partille kommuns ekonomiavdelning vid sidan av studierna.
+
+Jag använder Claude Code dagligen i min egen utveckling, där det senaste projektet är en assistent med flera AI-agenter som svarar på frågor om svenska börsbolag. Agenterna gör verktygsanrop för sökning och SQL medan säkerhetsreglerna ligger i koden, så att ett svar utan hämtad källa aldrig når användaren och agenten som skriver SQL bara kan läsa data. På 32 testfrågor med facit besvarade agentteamet alla 25 som går att besvara mot 18 för en ensam agent. Tjänsten körs på Google Cloud Run och GitHub Actions kör 58 tester vid varje kodändring, oavsett om koden är skriven av mig eller med hjälp av ett AI-verktyg.
+
+På investeringsfirman Himode i somras lade jag till en andra inferensmotor vid sidan av vLLM och åtgärdade körningar som fick slut på GPU-minne. Arbetet redovisade jag varje vecka för teamet, där vi gick igenom problem och tänkbara lösningar tillsammans.
+
+Jag bor i Göteborg och flyttar till Malmö för tjänsten. Start i februari 2027 passar mig bra och jag berättar gärna mer i en intervju.
+
+Med vänliga hälsningar,
+Douglas Fernstedt

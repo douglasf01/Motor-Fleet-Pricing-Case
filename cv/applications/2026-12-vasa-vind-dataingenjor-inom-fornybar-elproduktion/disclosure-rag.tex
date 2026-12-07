@@ -1,0 +1,14 @@
+% Kontrollerat 2026-12-07 mot new_repos/Swedish-Disclosure-RAG (commit f020ebb): README ("Collecting data, twice per
+% weekday": Nasdaqs nyhetstjänst och Finansinspektionens register till SQLite, sökindex i en bucket och tabellen över
+% insynsaffärer i BigQuery; dataflödena ritade som diagram; "The daily job only embeds what is new"), infra/ (Terraform,
+% ett tjänstekonto per del), monitoring.tf (dashboard), 58 tester enligt pytest --collect-only.
+\cvproject{Dataflöde och AI-assistent för svenska börsbolag}{Python, SQL, BigQuery, Terraform}{Swedish-Disclosure-RAG}{https://github.com/douglasf01/Swedish-Disclosure-RAG}{2026}
+\begin{cvitems}
+  \item Byggde ett automatiserat dataflöde som två gånger per vardag hämtar pressmeddelanden och rapporter från Nasdaqs
+        nyhetstjänst och insynsaffärer från Finansinspektionens register. Varje körning lagrar datan i SQLite och BigQuery
+        och bearbetar bara det som har tillkommit.
+  \item Ovanpå datan svarar en assistent med flera AI-agenter på frågor. Varje påstående måste hänvisa till en hämtad
+        källa och agenten som skriver SQL får bara läsa från en enda vy.
+  \item Tjänsten körs på Google Cloud med infrastruktur i Terraform och ett eget tjänstekonto för varje del. GitHub
+        Actions kör 58 tester vid varje kodändring och dataflödena är dokumenterade med diagram.
+\end{cvitems}

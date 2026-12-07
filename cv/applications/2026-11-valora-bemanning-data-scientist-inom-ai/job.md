@@ -84,3 +84,4 @@ statistics coursework, password manager, drawing program, home cluster, tutoring
 
 - 2026-11-30: created, CV built (one page), no email text yet
 - 2026-12-01: Himode described as "en nystartad investeringsfirma" and the NATO standing added (23 of 57, ahead of several defence contractors), both from Douglas, CV rebuilt
+- 2026-12-05: NATO standing updated to 15 of 79 (Douglas), CV rebuilt

@@ -1,0 +1,16 @@
+% Kontrollerat 2026-12-03 och 2026-12-05 mot new_repos/Swedish-Disclosure-RAG (commit f020ebb): Cloud Run, schemalagd
+% insamling, BigQuery, Terraform, JSON-logg per fråga till en dashboard, 58 tester, svarstabellen (25 och 6 av 7 för
+% teamet, 18 för en agent, 3,4 mot 2,7 s, 0,064 mot 0,058 dollar), "Grounded or refuse", "Bounded SQL".
+\cvproject{AI-assistent med flera agenter för svenska börsbolag}{Python, LangGraph, FastAPI, Google Cloud}{Swedish-Disclosure-RAG}{https://github.com/douglasf01/Swedish-Disclosure-RAG}{2026}
+\begin{cvitems}
+  \item Designade, byggde och driftsatte en assistent som svarar på frågor om bolag på Nasdaq Stockholm. En
+        koordinerande agent skickar varje fråga till specialistagenter som söker i text eller skriver SQL, medan en
+        sista agent sammanställer svaret med källor.
+  \item Tjänsten körs som container på Google Cloud Run med ett schemalagt dataflöde, BigQuery och infrastruktur i
+        Terraform. Varje fråga loggas med svarstid och kostnad till en dashboard och GitHub Actions kör 58 tester vid
+        varje kodändring.
+  \item Jämförde teamet av agenter med en ensam agent på 32 testfrågor med facit. Teamet besvarade alla 25 som går att
+        besvara mot 18 för den ensamma agenten, till något högre kostnad och svarstid (3,4 mot 2,7 sekunder).
+  \item Ett svar utan hämtad källa ersätts med beskedet att frågan inte går att besvara och agenten som skriver SQL får
+        bara läsa.
+\end{cvitems}

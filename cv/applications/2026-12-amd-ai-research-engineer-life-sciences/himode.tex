@@ -1,0 +1,13 @@
+% Facts from entries/experience/himode.tex (journals read 2026-11-14): H100 GPUs via Lightning AI and AMD ROCm
+% machines, vLLM memory cap and cache release during the backward pass, the 64 GiB vision encoder, SGLang.
+% The founder (a C-suite executive at Plejd) from Douglas on 2026-11-30.
+\cventry{Quantitative Researcher}{Himode}{summer position at an investment firm, on-site}{Jun 2026 -- Aug 2026}
+\begin{cvitems}
+  \item Built a pipeline that fine-tunes Gemma and Qwen language models (supervised fine-tuning, then GRPO with LoRA
+        adapters) to give buy, hold or sell signals from company news, benchmarked against CatBoost classifiers.
+  \item Ran multi-GPU training on cloud H100 GPUs and AMD ROCm machines with vLLM inference and MLflow tracking, and
+        added an SGLang backend that swaps LoRA adapters per request instead of reloading the model.
+  \item Ran inference and training on one GPU by capping vLLM's memory share and releasing its cache during the backward
+        pass. Traced out-of-memory failures to their cause, such as a vision encoder allocating about 64 GiB at startup.
+  \item Documented every experiment, negative results included, and presented to the founder which ideas held up.
+\end{cvitems}

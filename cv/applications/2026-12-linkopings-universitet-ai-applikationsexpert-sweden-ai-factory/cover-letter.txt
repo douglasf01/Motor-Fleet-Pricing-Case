@@ -1,0 +1,16 @@
+Hej,
+
+Jag söker tjänsten som AI-applikationsexpert till Sweden AI Factory (referens LiU-2026-05358). I januari 2027 tar jag min masterexamen i matematisk statistik med inriktning statistisk inlärning och AI vid Göteborgs universitet.
+
+Under studierna tränade jag bildklassificerare på Chalmers GPU-kluster med jobb som schemalades i Slurm. I somras finjusterade jag språkmodellerna Gemma och Qwen på investeringsfirman Himode och körde träningen på flera H100-GPU:er via en molntjänst och på AMD-maskiner med ROCm. Mycket av arbetet handlade om själva beräkningsmiljön, där jag fick inferensmotorn vLLM och träningen att dela samma GPU och spårade körningar som fick slut på minne till orsaken, i ett fall en bildkodare som försökte allokera cirka 64 GiB.
+
+Mitt senaste projekt är en AI-assistent med flera agenter som svarar på frågor om svenska börsbolag. Den körs som container på Google Cloud Run med ett schemalagt dataflöde, infrastruktur som kod i Terraform och 58 tester som körs vid varje kodändring. I projektets README beskriver jag också vad systemet inte klarar, eftersom den som ska använda ett verktyg behöver veta var gränserna går.
+
+Under fyra år på Partille kommuns ekonomiavdelning vid sidan av studierna tog jag reda på vad kollegorna behövde, byggde Power BI-rapporter som förvaltningarna använde i budgetarbetet och utvärderade om automatisk fakturaskanning i Python kunde minska den manuella sorteringen.
+
+Inom autonoma system deltar jag i NATO NCIA:s datautmaning om drönarbekämpning, där jag för närvarande ligger på plats 15 av 79 med ett system som följer små drönare utifrån radar-, radio-, kamera- och akustikrapporter.
+
+Jag är svensk medborgare och flyttar till Linköping, där jag kan börja i februari 2027. Jag berättar gärna mer om arbetet med GPU-miljöerna i en intervju.
+
+Med vänliga hälsningar,
+Douglas Fernstedt

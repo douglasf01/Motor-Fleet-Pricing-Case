@@ -1,0 +1,14 @@
+Hej,
+
+Jag söker tjänsten som Pricing Analyst hos Rexel (referens teamtailor-8779300-2322199). I januari 2027 tar jag min masterexamen i matematisk statistik vid Göteborgs universitet.
+
+Rollen lockar mig eftersom den handlar om att använda statistik och simulering för bättre prisbeslut. Det närmaste jag har gjort är ett prissättningscase från ett försäkringsbolag, där jag prissatte en fordonsflotta utifrån fyra års skador. Med 100 000 simulerade år tog jag fram sannolikheten att skadorna överstiger varje premienivå. Rekommendationen blev en premie 11 % under närmaste konkurrent, med en förväntad skadekvot på 65 %. Jag redovisade ett skäl för varje antagande och testade hur resultatet påverkas av inflationen och av vilka år som används.
+
+Under fyra år vid sidan av studierna arbetade jag på Partille kommuns ekonomiavdelning. Där tog jag reda på vad kollegorna behövde och byggde Power BI-rapporter som förvaltningarna använde i budgetarbetet. I somras analyserade jag bolagsnyheter med SQL och maskininlärning på investeringsfirman Himode. Resultaten presenterade jag för grundaren, även de idéer som inte höll.
+
+Premien i caset byggde på vad skadorna förväntas kosta, inte på hur kunder reagerar på ett pris. Priskänslighet är därför det jag vill lära mig av kollegorna som kan affären.
+
+Jag bor i Göteborg och kan börja i februari 2027. Jag berättar gärna mer i en intervju.
+
+Med vänliga hälsningar,
+Douglas Fernstedt

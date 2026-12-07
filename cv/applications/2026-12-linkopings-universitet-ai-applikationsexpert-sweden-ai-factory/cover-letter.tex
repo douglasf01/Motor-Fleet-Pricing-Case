@@ -1,0 +1,50 @@
+% Ansökningsbrev till Linköpings universitet (NAISS), AI-applikationsexpert till Sweden AI Factory (LiU-2026-05358).
+% Utan datum- och ämnesrad, som i de senaste breven (Douglas önskemål, se Ericsson-ansökningarna).
+% Bygg från cv/-roten:
+%   latexmk -pdf -outdir=build/applications/2026-12-linkopings-universitet-ai-applikationsexpert-sweden-ai-factory applications/2026-12-linkopings-universitet-ai-applikationsexpert-sweden-ai-factory/cover-letter.tex
+%   cp build/applications/2026-12-linkopings-universitet-ai-applikationsexpert-sweden-ai-factory/cover-letter.pdf applications/2026-12-linkopings-universitet-ai-applikationsexpert-sweden-ai-factory/Personligt_brev_Douglas_Fernstedt.pdf
+% Fakta: Himode från sv/entries och entries/experience/himode.tex (H100 via Lightning AI, AMD ROCm, vLLM och träning
+% på samma GPU, 64 GiB). Assistenten mot README och infra/*.tf (commit f020ebb). NATO 15 av 79 och Slurm på Chalmers GPU-kluster enligt Douglas 2026-12-05.
+\documentclass{cv}
+\usepackage[swedish]{babel}
+\geometry{hmargin=2.4cm,top=1.6cm,bottom=2cm}
+\AtBeginDocument{\hypersetup{pdftitle={Douglas Fernstedt -- Personligt brev}}}
+
+\input{applications/2026-12-linkopings-universitet-ai-applikationsexpert-sweden-ai-factory/header}
+
+\begin{document}
+\makecvheader
+\fontsize{10.5}{14.5}\selectfont
+\setlength{\parskip}{9pt}
+\vspace{18pt}
+
+Hej,
+
+Jag söker tjänsten som AI-applikationsexpert till Sweden AI Factory (referens LiU-2026-05358). I januari 2027 tar jag
+min masterexamen i matematisk statistik med inriktning statistisk inlärning och AI vid Göteborgs universitet.
+
+Under studierna tränade jag bildklassificerare på Chalmers GPU-kluster med jobb som schemalades i Slurm. I somras
+finjusterade jag språkmodellerna Gemma och Qwen på investeringsfirman Himode och körde träningen på flera
+H100-GPU:er via en molntjänst och på AMD-maskiner med ROCm. Mycket av arbetet handlade om själva beräkningsmiljön,
+där jag fick inferensmotorn vLLM och träningen att dela samma GPU och spårade körningar som fick slut på minne till
+orsaken, i ett fall en bildkodare som försökte allokera cirka 64~GiB.
+
+Mitt senaste projekt är en AI-assistent med flera agenter som svarar på frågor om svenska börsbolag. Den körs som
+container på Google Cloud Run med ett schemalagt dataflöde, infrastruktur som kod i Terraform och 58 tester som körs
+vid varje kodändring. I projektets README beskriver jag också vad systemet inte klarar, eftersom den som ska använda
+ett verktyg behöver veta var gränserna går.
+
+Under fyra år på Partille kommuns ekonomiavdelning vid sidan av studierna tog jag reda på vad kollegorna behövde, byggde Power BI-rapporter som förvaltningarna använde i
+budgetarbetet och utvärderade om automatisk fakturaskanning i Python kunde minska den manuella sorteringen.
+
+Inom autonoma system deltar jag i NATO NCIA:s datautmaning om drönarbekämpning, där jag för närvarande ligger på plats 15
+av 79 med ett system som följer små drönare utifrån radar-, radio-, kamera- och akustikrapporter.
+
+Jag är svensk medborgare och flyttar till Linköping, där jag kan börja i februari 2027. Jag berättar gärna mer om
+arbetet med GPU-miljöerna i en intervju.
+
+Med vänliga hälsningar,
+
+Douglas Fernstedt
+
+\end{document}

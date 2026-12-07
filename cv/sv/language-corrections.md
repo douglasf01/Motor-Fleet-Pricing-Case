@@ -38,6 +38,7 @@ said and then say what was actually done, in plain Swedish.
 | Wrong | Right | Why |
 | --- | --- | --- |
 | ..., och ... | Two sentences, "samt", or parentheses | No comma before "och". |
+| Rollen ... i en kommuns vardag. Den vardagen känner jag till. I fyra år arbetade jag på Partille kommuns ekonomiavdelning ... | Rollen ... i en kommuns vardag, en vardag jag känner till efter fyra år på Partille kommuns ekonomiavdelning ... | No short, clipped sentences in Swedish (Douglas, Trollhättan letter 2026-12-03). Join them to the sentence before or after. The same day "Agenten som skriver SQL kan bara läsa." and "Antalet frågor per dag har ett tak." were joined or lengthened on the CV. |
 | ... placeringar; byggde Power BI-rapporter ... | ... placeringar. Byggde Power BI-rapporter ... | No semicolons. Write two sentences. |
 | akustikrapporter: en spårare ... (AUC 0,92 per rapport); alla modeller validerade ... | akustikrapporter. En spårare ... (AUC 0,92 per rapport). Alla modeller är validerade ... | One long sentence with a colon and a semicolon becomes three plain ones. The last one also needs its verb ("är"). |
 | Kurser bland annat: ... | Bland kurserna: ... | The first form lacks a comma or a verb. "Kurser: ..." is also fine. |
@@ -57,6 +58,8 @@ said and then say what was actually done, in plain Swedish.
 | En koordinerande agent skickar varje fråga till rätt specialistagenter. | En koordinerande agent skickar varje fråga till den eller de specialistagenter som behövs. | The reader could not tell whether a question goes to one agent or several. It goes to one or more. |
 | Modellerna utvärderas efter alla kostnader och på data som de inte har sett. | Bygger statistiska modeller ... i Python, R och SQL, senast i ett examensarbete om riskjusterad avkastning efter verkliga kostnader. | A sentence about method with no result is weak. A result dropped into the profile as its own sentence feels thrown in. Fold the example into the sentence before it. |
 | Har simulerat effekten av olika premienivåer i ett prissättningscase. | Bygger statistiska modeller i Python, R och SQL, från rådata till ett beslutsunderlag, senast för prissättningen av en fordonsflotta. | Weak (Douglas, Rexel 2026-12-03): a method with no result, and "prissättningscase" makes it sound small. Same fix as the row above: fold the example into the sentence before it and leave the details to the project. |
+| ... som körs som molntjänst med tester, loggning av svarstid och kostnad samt infrastruktur som kod. | ... som körs som molntjänst, där varje fråga loggas med svarstid och kostnad. | A list of nouns hung on "med" reads like a keyword list, not a sentence (Douglas, Axfood 2026-12-05: "konstig formulering"). Say what happens instead, and leave tests and Terraform to the project bullets. |
+| ... med vLLM. Lade till SGLang som inferensmotor ... | ... med inferensmotorerna vLLM och SGLang ... / Lade till SGLang som en andra inferensmotor vid sidan av vLLM. | vLLM and SGLang are the same kind of tool, both inference engines. Naming only one of them as an engine made them read as different things (Douglas, Knowit 2026-12-03). Fixed in the shared Himode entries and skills rows, in both languages. |
 | Intresserad av hur AI kan automatisera analysarbete. | (removed) | A stated interest carries little weight. Let the experience and the projects show it. |
 | A bullet about Qlib and LEAN on a CV for an insurance analyst | (removed for that job) | Drop a bullet that needs several sentences of jargon and does not concern the role. |
 
@@ -72,6 +75,9 @@ said and then say what was actually done, in plain Swedish.
 - 2026-11-24: FMV, AI-utvecklare. The row about "passage".
 - 2026-11-30: Deloitte, Juniora Analysts. The rows about "egna Power BI-rapporter" and "mattestöd". The Satellite Group CV
   (sent 2026-11-29) has the old wording and keeps it as sent.
+- 2026-12-05: Axfood, Senior AI Engineer. The row about the noun list after "med".
+- 2026-12-03: Knowit, Junior AI-utvecklare. The row about vLLM and SGLang.
+- 2026-12-03: Trollhättans Stad, AI-specialist. The row about short sentences ("Den vardagen känner jag till").
 - 2026-12-03: Rexel via Bravura, Pricing Analyst. The row about "premienivåer i ett prissättningscase".
 - 2026-12-03: Soros Consulting, Data Scientist. The row about "datalager".
 - 2026-11-29: A Hub, R&D Engineer. The row about "en modell per radar", applied to `sv/entries/projects/nato-cuas.tex` the same day.

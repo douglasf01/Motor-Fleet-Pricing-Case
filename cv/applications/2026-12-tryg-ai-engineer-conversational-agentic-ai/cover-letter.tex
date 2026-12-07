@@ -1,0 +1,43 @@
+% Cover letter for Tryg (Trygg-Hansa), AI Engineer - Conversational & Agentic AI, Nordic Chatbot CoE, Malmö.
+% Format as in the Ericsson letters: no date, subject or Req ID lines (Douglas's preference). Short, at his request.
+% Facts: Swedish-Disclosure-RAG (commit f020ebb) as in the CV and job.md; the demo answered /health on 2026-12-07.
+% Build from the cv/ root:
+%   latexmk -pdf -outdir=build/applications/2026-12-tryg-ai-engineer-conversational-agentic-ai applications/2026-12-tryg-ai-engineer-conversational-agentic-ai/cover-letter.tex
+%   cp build/applications/2026-12-tryg-ai-engineer-conversational-agentic-ai/cover-letter.pdf applications/2026-12-tryg-ai-engineer-conversational-agentic-ai/Cover_Letter_Douglas_Fernstedt.pdf
+\documentclass{cv}
+\geometry{hmargin=2.4cm,top=1.6cm,bottom=2cm}
+\AtBeginDocument{\hypersetup{pdftitle={Douglas Fernstedt -- Cover letter}}}
+
+\input{applications/2026-12-tryg-ai-engineer-conversational-agentic-ai/header}
+
+\begin{document}
+\makecvheader
+\fontsize{10.5}{14.5}\selectfont
+\setlength{\parskip}{9pt}
+\vspace{18pt}
+
+Dear hiring team,
+
+I finish my master's in mathematical statistics (statistical learning and AI) at the University of Gothenburg in
+January 2027, and I am applying for the AI Engineer role in the Nordic Chatbot Centre of Excellence.
+
+My latest project is a multi-agent assistant that I designed, built and still run on Google Cloud Run. A supervisor
+routes each question to specialist agents that call search and SQL tools, and the guardrails live in code: an answer
+without a retrieved source becomes a refusal, and the SQL tool can only read. Model and cloud access sit behind one
+module, so the agents stay unchanged if the provider changes. On 32 labelled questions the agent team answered all 25
+answerable ones, against 18 for a single agent. Structured logs track latency, tokens and cost for every question, and
+when cold starts made the first answer slow, I kept one instance warm and accepted the higher cost.
+
+At the investment firm Himode last summer I served fine-tuned language models with vLLM and SGLang and traced
+out-of-memory failures to their cause. Before that, four years in a municipal finance office taught me to start from
+what colleagues need, which is how I would approach your advisors and customers.
+
+I have not yet worked with Boost.ai or multi-turn conversations, and I would start by learning how your twelve
+solutions in production are built. I live in Gothenburg, will move to Malmö and can start in February 2027. I would be
+glad to tell you more in an interview.
+
+Kind regards,
+
+Douglas Fernstedt
+
+\end{document}

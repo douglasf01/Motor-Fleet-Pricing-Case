@@ -1,0 +1,48 @@
+% Cover letter for AMD (AMD Silo AI), AI Research Engineer Life Sciences, Stockholm (Req ID 102466). Short.
+% Format as in the Ericsson letters: no date, subject or Req ID lines (Douglas's preference).
+% Facts: Himode from entries/experience/himode.tex (ROCm machines, vLLM memory cap, out-of-memory failures); thesis
+% from the Redeploy CV and entries/education/msc-thesis.tex; TabPFN from entries/projects/tabpfn-knn.tex; Data Science
+% for Biomedicine VG from grades.md and the Statistics-Coursework README.
+% Build from the cv/ root:
+%   latexmk -pdf -outdir=build/applications/2026-12-amd-ai-research-engineer-life-sciences applications/2026-12-amd-ai-research-engineer-life-sciences/cover-letter.tex
+%   cp build/applications/2026-12-amd-ai-research-engineer-life-sciences/cover-letter.pdf applications/2026-12-amd-ai-research-engineer-life-sciences/Cover_Letter_Douglas_Fernstedt.pdf
+\documentclass{cv}
+\geometry{hmargin=2.4cm,top=1.6cm,bottom=2cm}
+\AtBeginDocument{\hypersetup{pdftitle={Douglas Fernstedt -- Cover letter}}}
+
+\input{applications/2026-12-amd-ai-research-engineer-life-sciences/header}
+
+\begin{document}
+\makecvheader
+\fontsize{10.5}{14.5}\selectfont
+\setlength{\parskip}{9pt}
+\vspace{18pt}
+
+Dear hiring team,
+
+I finish my master's in mathematical statistics (statistical learning and AI) at the University of Gothenburg in
+January 2027, and I am applying for the AI Research Engineer role in the Life Sciences workstream of AMD Silo AI.
+
+Your ad mentions adapting published models to run reliably and efficiently on AMD hardware. Last summer at the
+investment firm Himode I fine-tuned and served language models on both cloud H100 GPUs and AMD ROCm machines. I ran
+inference and training on the same GPU by capping the inference engine's memory, and traced out-of-memory failures to
+their cause.
+
+I take validation seriously. In my thesis I validated a reinforcement learning model over 40 seeds and a sealed
+holdout, with a correction for the number of models tried. In a course project we extracted attention from two tabular
+foundation models to test whether they behave like nearest-neighbour classifiers, and packaged the work so that it can
+be reproduced. I have also built and deployed an agentic system that orchestrates search and SQL tools, the same
+pattern as the agentic workflows in your ad, applied to financial documents rather than science.
+
+I have not worked in drug discovery. The nearest I have come is the course Data Science for Biomedicine, where I got
+the top grade for labs in survival analysis, mixed models and clinical trial simulation. Protein and molecular models
+would be new to me, and I would start by learning them from your computational scientists.
+
+I live in Gothenburg, will move to Stockholm and can start in February 2027. I would be glad to tell you more in an
+interview.
+
+Kind regards,
+
+Douglas Fernstedt
+
+\end{document}

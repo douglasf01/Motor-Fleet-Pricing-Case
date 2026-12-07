@@ -1,0 +1,14 @@
+Hej Erik,
+
+Jag söker tjänsten som dataingenjör inom förnybar elproduktion och tar min masterexamen i matematisk statistik med inriktning statistisk inlärning och AI vid Göteborgs universitet i januari 2027.
+
+Det som lockar mig är att rollen ligger i gränslandet mellan data engineering och analys, nära både drift och elhandel. I mitt senaste projekt byggde jag ett automatiserat dataflöde som två gånger per vardag hämtar pressmeddelanden, rapporter och insynsaffärer från två externa källor, lagrar dem i SQLite och BigQuery samt bygger om sökindexen. Ovanpå datan svarar en assistent med AI-agenter på frågor, där koden kräver en hämtad källa för varje påstående. Dataflödena är dokumenterade med diagram och tjänsten körs på Google Cloud med ett eget tjänstekonto för varje del.
+
+Prognoser har jag arbetat med i ett projekt i finansiella tidsserier, där vi fyllde luckor i prisserier med hjälp av de andra serierna och tog fram prognosintervall på 95 % som täckte 93–96 % av utfallen. I mitt examensarbete fattar en modell beslut om en aktieportfölj varje vecka, där varje beslut belastas med handelskostnader och systemet körs och rapporterar automatiskt.
+
+Visualisering och beslutsstöd känner jag från fyra år på Partille kommuns ekonomiavdelning vid sidan av studierna, där jag byggde Power BI-rapporter som förvaltningarna använde i budgetarbetet.
+
+Jag bor i Göteborg och flyttar till Stockholm för tjänsten. Start i februari 2027 passar mig bra och jag berättar gärna mer i en intervju.
+
+Med vänliga hälsningar,
+Douglas Fernstedt

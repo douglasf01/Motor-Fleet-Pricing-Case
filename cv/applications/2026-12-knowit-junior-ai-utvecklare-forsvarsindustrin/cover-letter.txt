@@ -1,0 +1,10 @@
+Hej,
+
+Jag söker tjänsten som junior AI-utvecklare till försvarsindustrin i Linköping (referens teamtailor-8825228-2324563) och tar min masterexamen i matematisk statistik vid Göteborgs universitet i januari 2027.
+
+Mitt examensarbete, Risk-Adjusted Reinforcement Learning for Dynamic Equity Portfolios Under Realistic Trading Costs, handlar om en agent för förstärkningsinlärning som viktar en aktieportfölj och nu körs automatiskt varje vecka. Språkmodeller arbetade jag med på investeringsfirman Himode i somras, där jag finjusterade Gemma och Qwen med GRPO. Backend för AI har jag byggt i en assistent med flera agenter bakom ett REST API i FastAPI på Google Cloud Run, medan .NET är nytt för mig och något jag gärna lär mig. I NATO NCIA:s datautmaning om drönarbekämpning ligger jag på plats 23 av 57, före flera försvarsföretag.
+
+Jag är svensk medborgare, införstådd med att uppdraget kräver säkerhetsprövning och flyttar till Linköping för att kunna börja i februari 2027.
+
+Med vänliga hälsningar,
+Douglas Fernstedt

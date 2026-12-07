@@ -26,6 +26,7 @@ Needs `latexmk` and `pdflatex` (TeX Live with `XCharter` and `fontawesome5`), an
 | `applications/` | One folder per job applied to, plus `tracker.csv`. |
 | `apply.py` | Creates, builds and tracks applications. |
 | `linkedin.md` | Copy-paste text for the LinkedIn profile. |
+| `vad-jag-kan-bygga.md` | In Swedish: what each job and project shows Douglas can build, for form answers and interviews. |
 
 ## Applications
 
@@ -114,8 +115,11 @@ Settled while reviewing the Nexer application line by line:
 
 - No comma before "och". Split into two sentences, use "samt", or put the
   aside in parentheses.
-- Short sentences. One long sentence with a colon or semicolon is better as
-  two or three plain ones.
+- Plain sentences of normal length. One long sentence with a colon or
+  semicolon is better as two or three plain ones, but do not chop the text
+  into clipped sentences for effect either ("Den vardagen känner jag till.",
+  "Antalet frågor per dag har ett tak."). Join a short sentence to the one
+  before or after it, with a relative clause or "där" (Douglas, 2026-12-03).
 - Do not repeat a small word back to back ("i grupp i", "med Kalmanfilter
   med"). Repeat the noun ("systemet") when "det" or "den" could point at
   something else.

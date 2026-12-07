@@ -1,0 +1,12 @@
+% Kontrollerat 2026-12-03 mot new_repos/Swedish-Disclosure-RAG (commit f020ebb): README (FastAPI, Cloud Run, data två
+% gånger per vardag, "Grounded or refuse", "Bounded SQL", 25 av 25 och 6 av 7, pytest utan nätverk eller modell),
+% infra/*.tf (tjänstekontona runtime, ingest och deployer), pytest --collect-only (58 tester).
+\cvproject{RAG-assistent med flera agenter för svenska börsbolag}{Python, FastAPI, LangGraph, Docker}{Swedish-Disclosure-RAG}{https://github.com/douglasf01/Swedish-Disclosure-RAG}{2026}
+\begin{cvitems}
+  \item Byggde och driftsatte en assistent som svarar på frågor om svenska börsbolag. Backend är ett REST API i FastAPI som
+        körs som container på Google Cloud Run, med ett schemalagt dataflöde som hämtar nya dokument två gånger per vardag.
+  \item En koordinerande agent skickar varje fråga till specialistagenter som söker i textavsnitt eller skriver SQL med bara
+        läsrätt. Ett svar utan hämtad källa ersätts med beskedet att frågan inte går att besvara.
+  \item Utvärderad på 32 testfrågor med facit, där systemet besvarade alla 25 som går att besvara och avstod från 6 av de 7
+        som saknar svar. GitHub Actions kör 58 tester mot en simulerad språkmodell utan nätverk.
+\end{cvitems}

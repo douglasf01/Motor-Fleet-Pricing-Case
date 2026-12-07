@@ -1,0 +1,15 @@
+% Kontrollerat 2026-12-03 mot repots README (commit f020ebb): datainsamling två gånger per vardag, webbklient, en enda
+% SELECT mot en vy för insynsagenten, 25 av 25 och 6 av 7 för teamet, 18 av 25 för en ensam agent, kostnad 0,064 mot
+% 0,058 dollar och svarstid 3,4 mot 2,7 s för 32 frågor, högst 50 frågor per dag, logg över volym, svarstid och kostnad.
+\cvproject{AI-assistent med flera agenter för svenska börsbolag}{Python, LangGraph, Gemini, BigQuery}{Swedish-Disclosure-RAG}{https://github.com/douglasf01/Swedish-Disclosure-RAG}{2026}
+\begin{cvitems}
+  \item Byggde och driftsatte en assistent som svarar på frågor om bolag på Nasdaq Stockholm. En koordinerande agent
+        skickar varje fråga till den eller de specialistagenter som behövs. Agenterna anropar verktyg för sökning och SQL.
+        Användarna ställer frågor via en enkel webbsida.
+  \item Varje påstående måste hänvisa till en hämtad källa, annars avstår systemet från att svara. Agenten som skriver
+        SQL får bara köra en läsfråga mot en enda vy.
+  \item Utvärderade systemet på 32 testfrågor med facit. Agentteamet besvarade alla 25 som går att besvara och avstod
+        från 6 av de 7 som saknar svar. En ensam agent besvarade 18 av 25, till något lägre kostnad och svarstid.
+  \item Tjänsten körs på Google Cloud Run, där varje fråga loggas med svarstid och kostnad
+        och antalet frågor per dag har ett tak.
+\end{cvitems}

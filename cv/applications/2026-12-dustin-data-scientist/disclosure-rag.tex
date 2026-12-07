@@ -1,0 +1,8 @@
+% Facts checked 2026-12-07 against new_repos/Swedish-Disclosure-RAG (commit f020ebb): README, 58 tests, ci.yml, infra/.
+\cvproject{Multi-Agent RAG over Swedish Company Disclosures}{Python, LangGraph, Vertex AI, BigQuery}{Swedish-Disclosure-RAG}{https://github.com/douglasf01/Swedish-Disclosure-RAG}{2026}
+\begin{cvitems}
+  \item Built and deployed an agentic system for questions about Nasdaq Stockholm companies: a supervisor routes each
+        question to search and SQL agents, and a judge agent merges their findings with a source for every claim.
+  \item Evaluated on 32 labelled questions: the agent team answered all 25 answerable, against 18 for one agent. Runs on
+        Google Cloud Run with Terraform, 58 tests in CI and a dashboard of latency and cost.
+\end{cvitems}

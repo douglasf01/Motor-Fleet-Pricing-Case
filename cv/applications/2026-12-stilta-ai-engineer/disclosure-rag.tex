@@ -1,0 +1,21 @@
+% Facts checked 2026-12-07 against new_repos/Swedish-Disclosure-RAG (commit f020ebb): README (3,045 press releases,
+% 682 report PDFs, 49 labelled questions with traps, 32-question dev split: 25 of 25, 6 of 7, no leaks, 18 of 25),
+% disclosures/agents/base.py (every tool output registered as a numbered source, CITATION check, MAX_STEPS = 5),
+% disclosures/retrieve.py (BM25 and E5 fused by reciprocal rank fusion; no reranker; no vector database),
+% infra/ (service accounts runtime, ingest, scheduler, deployer; the runtime only reads the bucket and BigQuery),
+% config.py (rate limit), pytest --collect-only (58 tests), ci.yml (ruff and pytest).
+\cvproject{Multi-Agent RAG over Swedish Company Disclosures}{Python, LangGraph, FastAPI, Pydantic}{Swedish-Disclosure-RAG}{https://github.com/douglasf01/Swedish-Disclosure-RAG}{2026}
+\begin{cvitems}
+  \item Designed, built and deployed an assistant that answers questions about Nasdaq Stockholm companies from 3,045
+        press releases, 682 report PDFs and the regulator's insider-trade register. A supervisor routes each question
+        to specialist agents that call search and SQL tools in parallel, and a judge agent merges their findings.
+  \item Context rules in code, not in prompts: everything a tool shows a model is a numbered source, an answer that
+        cites none is replaced by a refusal, and every search is cut off at the question's date, so no agent sees later
+        documents. The SQL tool runs one read-only SELECT on one view.
+  \item Hybrid retrieval with multilingual E5 embeddings and BM25 fused by rank, with report passages cited by page.
+  \item Built an evaluation set of 49 labelled questions, including traps answered only by later documents. On the
+        32-question dev split the agent team answered 25 of 25 answerable and refused 6 of 7 unanswerable with no
+        leaks, against 18 of 25 for one agent.
+  \item Runs on Google Cloud Run with Terraform, a service account per component and a rate limit. CI runs lint and 58
+        tests against a scripted fake model, and structured logs feed a dashboard of latency, tokens and cost.
+\end{cvitems}
