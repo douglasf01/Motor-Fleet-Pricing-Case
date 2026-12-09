@@ -1,0 +1,23 @@
+% Facts checked 2026-11-30 (Redeploy CV) and 2026-12-07 against new_repos/Swedish-Disclosure-RAG (commit f020ebb):
+% README (agents, tables, limits), disclosures/agents/base.py (MAX_STEPS = 5 rounds of tool calls),
+% disclosures/retrieve.py (BM25 and E5 fused by reciprocal rank fusion; no reranking model), disclosures/cloud/
+% (the only module that imports a cloud SDK; llm.py: agents use only bind_tools, with_structured_output and invoke,
+% a new provider is one branch in chat_model), infra/run.tf (min and max one instance: kept warm after cold starts,
+% commit f020ebb), config.py (6 questions per minute per address, 50 per day), pytest --collect-only (58 tests).
+% Single-turn questions: no conversation history, so "conversational" is not claimed.
+% Advania: evaluation bullet from evals/retrieval.py and evals/answers.py (as in the Hailey CV, 2026-12-09).
+\cvproject{Multi-Agent RAG over Swedish Company Disclosures}{Python, LangGraph, FastAPI, Pydantic}{Swedish-Disclosure-RAG}{https://github.com/douglasf01/Swedish-Disclosure-RAG}{2026}
+\begin{cvitems}
+  \item Designed, built and deployed an assistant with an HTTP API and a web client that answers questions about Nasdaq
+        Stockholm companies. A supervisor routes each question to specialist agents that call search and SQL tools in
+        parallel, each within five rounds of tool calls, and a judge agent merges their findings with sources.
+  \item Hybrid retrieval over 3,045 press releases and 682 report PDFs: E5 embeddings and BM25 with rank fusion.
+  \item Guardrails in code, not in prompts: an answer that cites no retrieved source is replaced by a refusal, no agent
+        sees data published after the question's date, and the SQL tool runs one read-only SELECT on one view.
+  \item Wrote the evaluation scripts: a retrieval benchmark (hit@k, MRR, look-ahead leakage) and an end-to-end run that scores
+        answers, refusals, routing and citations on labelled questions. The agent team answered 25 of 25 answerable
+        and refused 6 of 7 unanswerable questions with no look-ahead leakage, against 18 of 25 for one agent alone.
+  \item Runs on Google Cloud Run in Docker with Terraform and a rate limit, and CI runs lint and 58 tests. Structured
+        logs feed a dashboard of latency, tokens and cost. Kept one instance warm after cold starts slowed first answers.
+  \item Model and cloud access sit behind adapters in one module, so the agents stay unchanged if the provider changes.
+\end{cvitems}

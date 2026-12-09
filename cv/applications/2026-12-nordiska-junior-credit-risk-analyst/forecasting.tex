@@ -1,0 +1,10 @@
+% From the Resurs Bank credit risk CV (2026-11-14): the validation story first, for "validate models".
+% README: one-day quantiles summed over the horizon, 14 times too wide at 200 days; GARCH(1,1) with resampled residuals covers 93-96 %.
+\cvproject{Multi-Asset Time Series Forecasting}{Python, statsmodels, arch, scikit-learn}{Financial-Time-Series-Forecasting}{https://github.com/douglasf01/Financial-Time-Series-Forecasting}{2026}
+\begin{cvitems}
+  \item Team course project in Financial Time Series. Found in a rolling backtest that the 95\% intervals in use covered
+        100\% of outcomes, because one-day ranges were summed over the horizon. Replaced them with simulated price paths
+        from a GARCH model, whose intervals cover 93--96\%.
+  \item Found a data error in which each 50-day gap had become one false daily return (30\% where the largest real
+        one is 6\%), corrected it, and documented what was wrong in the original analysis and what changed.
+\end{cvitems}

@@ -1,0 +1,13 @@
+Dear hiring team,
+
+I am applying for the role of Junior Credit Risk Analyst. I finish my master's in mathematical statistics at the University of Gothenburg in January 2027.
+
+What draws me to the role is that the models directly shape lending decisions, so they have to be both right and understood. The closest I have come is a recruitment case from an insurer, where I priced a motor fleet from four years of claims with one model for how often claims occur and one for how large they are. I separated the uncertainty in the estimate from the random variation of a single year, listed every assumption with its reason and tested how the price changed with inflation and with the years used. I have not yet worked with credit data, IFRS 9 or Basel, which I would learn in the role.
+
+Validation is where I am most careful. In a course project on financial time series I tested our 95% forecast intervals against history and found that they covered every outcome. The method added up one-day ranges over the whole 200-day horizon, which made the intervals 14 times too wide. I replaced it with simulated price paths from a GARCH model, which lets the size of daily moves change over time, and those intervals covered 93 to 96% of outcomes. At the investment firm Himode I built CatBoost classifiers and documented every experiment, also the ones that failed.
+
+I live in Gothenburg and will move to Stockholm. I can start in February 2027 and would be glad to tell you more in an interview.
+
+Kind regards,
+
+Douglas Fernstedt

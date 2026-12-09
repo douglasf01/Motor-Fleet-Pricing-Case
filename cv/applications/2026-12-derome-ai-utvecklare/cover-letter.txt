@@ -1,0 +1,12 @@
+Hej Christian,
+
+Jag söker tjänsten som AI-utvecklare på Derome och tar min masterexamen i matematisk statistik med inriktning statistisk inlärning och AI vid Göteborgs universitet i januari 2027.
+
+Att gå från idé och behov till en lösning som fungerar i praktiken är det jag har gjort i mitt senaste projekt. Där byggde och driftsatte jag en assistent med flera AI-agenter som svarar på frågor om svenska börsbolag utifrån pressmeddelanden, rapporter och en SQL-databas som ett automatiserat dataflöde håller uppdaterad. Säkerhetsreglerna ligger i koden och varje del av tjänsten har bara den behörighet den behöver. GitHub Actions kör 58 tester vid varje kodändring och innan jag kallade upplägget lyckat mätte jag det på 32 testfrågor med facit.
+
+Under fyra år på Partille kommuns ekonomiavdelning vid sidan av studierna tog jag reda på vad kollegorna behövde och byggde Power BI-rapporter som förvaltningarna använde i budgetarbetet. Att utgå från verksamhetens behov är det jag vill ta med mig till Derome.
+
+Jag bor i Göteborg och kan börja hos er i februari 2027. Jag berättar gärna mer om projekten i en intervju.
+
+Med vänliga hälsningar,
+Douglas Fernstedt

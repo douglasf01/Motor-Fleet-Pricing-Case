@@ -1,0 +1,13 @@
+Dear hiring team,
+
+I am applying for the role of AI Enablement Engineer. I finish my master's in mathematical statistics at the University of Gothenburg in January 2027, with a specialisation in statistical learning and AI.
+
+The hands-on part of the role is what I do most today. I built and deployed a multi-agent assistant in which agents call search and SQL tools, and an MCP server that gives an LLM assistant a shipment lookup tool. The questions your ad lists came up there too: each part of the assistant runs with only the access it needs, the SQL tool can only read one view, and a dashboard shows latency, tokens and cost per question. I use Claude Code every day in my own work.
+
+The enablement part matters as much to me. During four years at Partille Municipality's finance office I found out what colleagues needed and built it for them, such as Power BI reports the departments used in their budget work. Every Friday I tutor a child in mathematics as a volunteer, which has taught me to explain the same idea in several ways until it lands.
+
+I live in Gothenburg and will move to Stockholm. I can start in February 2027 and would be glad to tell you more in an interview.
+
+Kind regards,
+
+Douglas Fernstedt

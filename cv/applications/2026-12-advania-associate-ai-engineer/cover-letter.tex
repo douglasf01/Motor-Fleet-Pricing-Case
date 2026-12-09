@@ -1,0 +1,33 @@
+% Cover letter for Advania, Associate AI Engineer (Stockholm Liljeholmen). Short (about 200 words), as all letters now.
+% Format: no date, subject or reference lines, "Dear hiring team,".
+% Facts: the Tryg CV's Himode and RAG entries; evaluation numbers from the Swedish-Disclosure-RAG README.
+% Build from the cv/ root:
+%   latexmk -pdf -outdir=build/applications/2026-12-advania-associate-ai-engineer applications/2026-12-advania-associate-ai-engineer/cover-letter.tex
+%   cp build/applications/2026-12-advania-associate-ai-engineer/cover-letter.pdf applications/2026-12-advania-associate-ai-engineer/Cover_Letter_Douglas_Fernstedt.pdf
+\documentclass{cv}
+\geometry{hmargin=2.4cm,top=1.6cm,bottom=2cm}
+\AtBeginDocument{\hypersetup{pdftitle={Douglas Fernstedt -- Cover letter}}}
+
+\input{applications/2026-12-advania-associate-ai-engineer/header}
+
+\begin{document}
+\makecvheader
+\fontsize{10.5}{14.5}\selectfont
+\setlength{\parskip}{9pt}
+\vspace{18pt}
+
+Dear hiring team,
+
+I am applying for the role of Associate AI Engineer. I finish my master's in mathematical statistics at the University of Gothenburg in January 2027, with a specialisation in statistical learning and AI.
+
+Your ad says that the team selects, evaluates and runs its own models rather than only calling external APIs, and that is the work I want to grow in. At the investment firm Himode last summer I fine-tuned Gemma and Qwen, served them with the inference server vLLM and added SGLang as a second inference server, so that LoRA adapters could be swapped per request instead of reloading the model. When runs failed with out-of-memory errors, I traced them to their cause and fixed them.
+
+On my own I built and deployed a multi-agent RAG assistant over Swedish company disclosures, with hybrid search over E5 embeddings and BM25. Its guardrails are in code, so an answer that cites no retrieved source is replaced by a refusal. I also wrote its evaluation scripts, which showed that the full agent team answered 25 of 25 answerable questions against 18 for one agent alone.
+
+I live in Gothenburg and will move to Stockholm. I can start in February 2027 and would be glad to tell you more in an interview.
+
+Kind regards,
+
+Douglas Fernstedt
+
+\end{document}

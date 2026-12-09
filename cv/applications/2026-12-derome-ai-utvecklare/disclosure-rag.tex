@@ -1,0 +1,18 @@
+% Kontrollerat 2026-12-07 mot new_repos/Swedish-Disclosure-RAG (commit f020ebb), som i Solita-CV:t. 3 045 pressmeddelanden
+% och 682 rapporter som i Advania-CV:t. Dataflödet (två gånger per vardag, Nasdaq och Finansinspektionen, SQLite och
+% BigQuery) och flödesdiagrammen som i Region Uppsala-CV:t. Tjänstekonton med bara läsrätt enligt infra/*.tf.
+\cvproject{AI-assistent med flera agenter för svenska börsbolag}{Python, LangGraph, FastAPI, Google Cloud}{Swedish-Disclosure-RAG}{https://github.com/douglasf01/Swedish-Disclosure-RAG}{2026}
+\begin{cvitems}
+  \item Designade, byggde och driftsatte en assistent som via ett API och en webbsida svarar på frågor om bolag på
+        Nasdaq Stockholm. En koordinerande agent skickar varje fråga till specialistagenter som gör verktygsanrop för
+        sökning (RAG) i 3\,045 pressmeddelanden och 682 rapporter eller för SQL mot BigQuery.
+  \item Ett automatiserat dataflöde hämtar pressmeddelanden och rapporter från Nasdaq och insynsaffärer från
+        Finansinspektionen två gånger per vardag och sparar dem i SQLite och BigQuery.
+  \item Säkerhetsreglerna ligger i koden och inte i promptarna. Ett svar utan hämtad källa når aldrig användaren och
+        agenten som skriver SQL får bara läsa från en enda vy. Varje del av tjänsten kör med ett eget tjänstekonto som
+        bara har den behörighet den behöver.
+  \item Utvärderade systemet på 32 testfrågor med facit. Teamet av agenter besvarade alla 25 som går att besvara mot 18
+        för en ensam agent, till något högre kostnad och svarstid som loggas för varje fråga.
+  \item Tjänsten körs som container på Google Cloud Run med infrastruktur som kod i Terraform. GitHub Actions kör 58
+        tester vid varje kodändring och dataflödena är dokumenterade med flödesdiagram.
+\end{cvitems}

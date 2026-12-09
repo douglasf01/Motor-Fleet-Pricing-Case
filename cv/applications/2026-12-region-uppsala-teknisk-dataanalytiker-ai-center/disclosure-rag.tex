@@ -1,0 +1,11 @@
+% Från Vasa Vind-CV:t (kontrollerat 2026-12-07 mot new_repos/Swedish-Disclosure-RAG, commit f020ebb), utan "datan".
+% Datumgränsen ("ingen agent ser något som har publicerats efter frågans datum") från sv/entries/projects/disclosure-rag.tex.
+\cvproject{Dataflöde och AI-assistent för svenska börsbolag}{Python, SQL, BigQuery, Terraform}{Swedish-Disclosure-RAG}{https://github.com/douglasf01/Swedish-Disclosure-RAG}{2026}
+\begin{cvitems}
+  \item Byggde ett automatiserat dataflöde som två gånger per vardag hämtar pressmeddelanden och rapporter från Nasdaq och
+        insynsaffärer från Finansinspektionen. Varje körning sparar allt i SQLite och BigQuery men bearbetar bara det nya.
+  \item En assistent med flera AI-agenter svarar på frågor om bolagen. Varje påstående måste hänvisa till en hämtad
+        källa och ingen agent ser något som har publicerats efter frågans datum.
+  \item GitHub Actions kör 58 tester vid varje kodändring. Dataflödena är dokumenterade med flödesdiagram och tjänsten körs
+        på Google Cloud med infrastruktur i Terraform.
+\end{cvitems}

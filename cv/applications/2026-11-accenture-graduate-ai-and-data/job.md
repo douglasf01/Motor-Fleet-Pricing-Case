@@ -55,3 +55,4 @@ Next stage for those who progress: assessments of analytical and problem-solving
 - 2026-11-15: created, CV built
 - 2026-11-15: complete print added. GPA, tutoring, cover letter, transcripts and a combined PDF added
 - 2026-11-17: applied
+- 2026-12-09: cover letter shortened from about 450 to about 300 words and the date and subject lines removed. The sent version is in git, and `Application_Douglas_Fernstedt.pdf` still contains it

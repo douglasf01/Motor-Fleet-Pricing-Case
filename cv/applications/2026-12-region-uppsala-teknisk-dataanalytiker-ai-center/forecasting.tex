@@ -1,0 +1,13 @@
+% Källa: new_repos/Financial-Time-Series-Forecasting/README.md ("Changes from the original notebooks" och "Tests"):
+% bortfallna rader gav dagsavkastningar på 30 % mot verkliga högst 6 %, avvikande dagar togs bort med hårdkodade
+% radnummer och hittas nu på värdet, paket med skript och enhetstester, låsta beroenden (uv sync --locked).
+\cvproject{Prognoser för flera tidsserier}{Python, pandas, statsmodels, pytest}{Financial-Time-Series-Forecasting}{https://github.com/douglasf01/Financial-Time-Series-Forecasting}{2026}
+\begin{cvitems}
+  \item Grupparbete på sju prisserier med luckor och platshållarvärden. Hittade och rättade ett fel i gruppens notebooks, där
+        varje lucka på 50 dagar räknades som en enda dag. I en serie gav det en dagsavkastning på 30~\%, fast ingen
+        verklig dag rörde sig mer än 6~\%.
+  \item Gjorde om analysen till ett litet Python-paket med skript, låsta beroenden och enhetstester. Testerna
+        kontrollerar bland annat att ingen avkastning räknas över en lucka och att backtesten inte kan se framtida data.
+  \item Fyllde luckor på 50 dagar med hjälp av de andra serierna, vilket minskade interpolationsfelet med 22~\%.
+        Prognosintervallen på 95~\% täckte 93--96~\% av utfallen i ett rullande backtest.
+\end{cvitems}

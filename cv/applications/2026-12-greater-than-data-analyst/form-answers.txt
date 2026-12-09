@@ -1,0 +1,23 @@
+Har du erfarenhet av praktiskt dataanalysarbete och av att arbeta med stora eller komplexa datamängder? Berätta gärna kort!
+
+Ja, i NATO NCIA:s datautmaning om drönarbekämpning analyserar jag rapporter från radar, radiosensorer, kameror och akustiska sensorer, där jag har korrigerat varje radars systematiska positionsfel och skilt drönare från störningar. Mitt system ligger just nu på plats 15 av 79. Hos Himode i somras byggde jag dataset över svenska bolagshändelser med SQL i PostgreSQL och DuckDB och tränade modeller på dem. I ett eget projekt byggde jag ett dataflöde som två gånger per vardag hämtar pressmeddelanden, rapporter och insynsaffärer. Det omfattar i dag drygt 3 000 pressmeddelanden, 682 rapporter i PDF-format och 3 725 affärer.
+
+
+Hur ser din erfarenhet ut av att identifiera mönster och omvandla analysresultat till tydliga och användbara insikter i en tidigare arbetsroll? Berätta kort.
+
+Hos Himode undersökte jag om svenska bolagsnyheter innehåller information som går att handla på. Jag prövade idéerna i backtest med kostnader och redovisade på veckomöten och för grundaren vilka som höll och vilka som inte gjorde det. Alla experiment dokumenterades, även de som misslyckades, så att kollegorna kunde se vad som redan var prövat. På Partille kommun byggde jag Power BI-rapporter över inköpskostnader för IT, som förvaltningarna använde i budgetarbetet.
+
+
+Hur kommer det sig att du söker just denna tjänst? Berätta gärna kort vad som lockar med tjänsten.
+
+Det som lockar mig är att fokus ligger på att förstå vad data faktiskt visar snarare än på rapportering samt att analyserna används direkt i produkten och i kunddialogen. Er analys av körrelaterade risker ligger nära ett case jag nyligen gjorde i en rekryteringsprocess hos ett försäkringsbolag, där jag prissatte en fordonsflotta utifrån fyra års skador och skilde osäkerheten i skattningen från den slumpmässiga variationen. Jag vill gärna fortsätta med den sortens frågor med betydligt rikare data.
+
+
+Berätta gärna kort om du har erfarenhet av en liknande roll/roller sedan innan.
+
+Jag har inte haft en analytikerroll på heltid, men närmast kommer sommaren som Quantitative Researcher hos Himode, där jag analyserade data, byggde modeller och presenterade resultaten för grundaren. Dessutom arbetade jag i fyra år på Partille kommuns ekonomiavdelning vid sidan av studierna, där jag byggde Power BI-rapporter åt förvaltningarna.
+
+
+Hur ser din tillgänglighet ut för att tillträda tjänsten?
+
+Jag tar min masterexamen i januari 2027 och kan börja i februari 2027. Jag bor i Göteborg och flyttar till Stockholm för tjänsten.

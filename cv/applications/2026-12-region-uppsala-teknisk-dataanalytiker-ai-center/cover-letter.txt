@@ -1,0 +1,15 @@
+Hej Anneli,
+
+Jag söker tjänsten som teknisk dataanalytiker till AI Center och tar min masterexamen i matematisk statistik vid Göteborgs universitet i januari 2027.
+
+Det som lockar mig är att rollen omfattar både att bedöma vad data visar och att bygga testad kod som andra kan förvalta. Så arbetade jag i ett projekt i finansiella tidsserier, där jag gick igenom gruppens notebooks och fann att varje lucka på 50 dagar räknades som en enda dag. I en serie gav det en dagsavkastning på 30 %, fast ingen verklig dag rörde sig mer än 6 %. Sedan gjorde jag om analysen till ett Python-paket med enhetstester som fångar den sortens fel.
+
+Spårbarhet har jag arbetat med i mitt examensarbete, där varje körning kan återskapas från sparad random seed, konfiguration och kodversion. I ett annat projekt byggde jag ett dataflöde från Nasdaq och Finansinspektionen som är dokumenterat med flödesdiagram. DuckDB och Parquet-filer, som ni använder, arbetade jag med under sommaren hos Himode.
+
+Offentlig verksamhet känner jag från fyra år på Partille kommuns ekonomiavdelning vid sidan av studierna, där jag byggde Power BI-rapporter som förvaltningarna använde i budgetarbetet.
+
+Jag bor i Göteborg och flyttar till Uppsala för tjänsten. Start i februari 2027 passar mig bra och jag berättar gärna mer i en intervju.
+
+Med vänliga hälsningar,
+
+Douglas Fernstedt
