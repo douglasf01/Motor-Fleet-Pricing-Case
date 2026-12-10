@@ -130,9 +130,10 @@ Profile → Add section → Recommended → Add projects. One entry per project.
 - Link: https://github.com/douglasf01/Swedish-Disclosure-RAG (live demo: https://disclosures-api-bgfm7xmzdq-lz.a.run.app)
 
 ```
-• Built and deployed an assistant that answers questions about Nasdaq Stockholm companies from press releases, financial reports and insider trades. A supervisor routes each question to three specialist agents (two use hybrid search, one writes SQL) and a final agent merges their findings into one answer with sources.
-• Enforced in code that every claim cites a retrieved source and that no agent sees anything published after the question's date. On 32 labelled test questions the system answered 24 of the 25 answerable ones with no date leaks.
-• Runs on Google Cloud Run with scheduled data ingestion, BigQuery and infrastructure defined in Terraform, with 58 unit tests run in CI.
+• Built and deployed an assistant that answers questions about Nasdaq Stockholm companies from press releases, financial reports and insider trades. A supervisor sends each question to the specialist agents it needs (two use hybrid search, one writes SQL) and a final agent merges their findings into one answer with sources.
+• Visualised every answer as a clickable diagram of the agents that were queried, showing the question each one got, its searches or SQL with what they returned, and the time and tokens of each step.
+• Enforced in code that every claim cites a retrieved source and that no agent sees anything published after the question's date. On 32 labelled test questions the system answered all 25 answerable ones with no date leaks.
+• Runs on Google Cloud Run with new data ingested twice every weekday, BigQuery and infrastructure defined in Terraform, with 69 unit tests run in CI.
 ```
 
 Skills to attach: Python, Large Language Models (LLM), Retrieval-Augmented Generation (RAG), LangGraph, Google Cloud Platform (GCP), Terraform.

@@ -1,0 +1,12 @@
+% From the Sandvik CV (2026-12-09), vLLM and SGLang as inference servers. Journals bullet from the pool
+% (entries/experience/himode.tex) for the ad's experimental design. Presentations: communication with engineers
+% and managers.
+\cventry{Quantitative Researcher}{Himode}{summer position at a startup firm, on-site}{Jun 2026 -- Aug 2026}
+\begin{cvitems}
+  \item Built a pipeline that fine-tunes Gemma and Qwen language models (supervised fine-tuning, then GRPO with LoRA
+        adapters) to give buy, hold or sell signals from company news, with CatBoost classifiers as the baseline.
+        Documented all experiments, including negative results, in shared journals.
+  \item Served the models with the inference servers vLLM and SGLang, adding SGLang so that LoRA adapters are swapped
+        per request instead of reloading the model. Traced out-of-memory failures to their cause and fixed them.
+  \item Presented progress weekly to the team and the findings to the founder, a C-suite executive at Plejd.
+\end{cvitems}

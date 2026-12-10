@@ -261,11 +261,6 @@ INPUT ./entries/education/msc-thesis.tex
 INPUT ./entries/education/msc-thesis.tex
 INPUT ./entries/education/msc-thesis.tex
 INPUT entries/education/msc-thesis.tex
-INPUT ./entries/education/bsc.tex
-INPUT ./entries/education/bsc.tex
-INPUT ./entries/education/bsc.tex
-INPUT ./entries/education/bsc.tex
-INPUT entries/education/bsc.tex
 INPUT /usr/share/texlive/texmf-dist/fonts/vf/public/xcharter/XCharter-Roman-tlf-sc-t1.vf
 INPUT /usr/share/texlive/texmf-dist/fonts/tfm/public/xcharter/XCharter-Roman-tlf-sc-t1--base.tfm
 INPUT /var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map
@@ -290,6 +285,11 @@ INPUT /usr/share/texlive/texmf-dist/fonts/tfm/public/xcharter/XCharter-Bold-tlf-
 INPUT /usr/share/texlive/texmf-dist/fonts/vf/public/xcharter/XCharter1-Roman-ts1.vf
 INPUT /usr/share/texlive/texmf-dist/fonts/tfm/public/xcharter/XCharter1-Roman-ts1--base.tfm
 INPUT /usr/share/texlive/texmf-dist/fonts/enc/dvips/xcharter/xch1_co4ru4.enc
+INPUT ./entries/education/bsc.tex
+INPUT ./entries/education/bsc.tex
+INPUT ./entries/education/bsc.tex
+INPUT ./entries/education/bsc.tex
+INPUT entries/education/bsc.tex
 INPUT ./entries/education/freestanding.tex
 INPUT ./entries/education/freestanding.tex
 INPUT ./entries/education/freestanding.tex

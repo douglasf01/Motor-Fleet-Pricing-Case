@@ -1,0 +1,33 @@
+% Cover letter for Tata Technologies Nordics, Applied AI Engineer (Gothenburg, on-site). The ad is in English, apply by e-mail.
+% Short (about 200 words), no date, subject or reference lines, "Dear hiring team,".
+% Facts: the Tata CV entries (RAG checked against the repo at commit 3ddeab3), Partille and Himode from the Sandvik CV.
+% Build from the cv/ root:
+%   latexmk -pdf -outdir=build/applications/2026-12-tata-technologies-applied-ai-engineer applications/2026-12-tata-technologies-applied-ai-engineer/cover-letter.tex
+%   cp build/applications/2026-12-tata-technologies-applied-ai-engineer/cover-letter.pdf applications/2026-12-tata-technologies-applied-ai-engineer/Cover_Letter_Douglas_Fernstedt.pdf
+\documentclass{cv}
+\geometry{hmargin=2.4cm,top=1.6cm,bottom=2cm}
+\AtBeginDocument{\hypersetup{pdftitle={Douglas Fernstedt -- Cover letter}}}
+
+\input{applications/2026-12-tata-technologies-applied-ai-engineer/header}
+
+\begin{document}
+\makecvheader
+\fontsize{10.5}{14.5}\selectfont
+\setlength{\parskip}{9pt}
+\vspace{18pt}
+
+Dear hiring team,
+
+I am applying for the role of Applied AI Engineer in your Engineering AI team. I finish my master's in mathematical statistics at the University of Gothenburg in January 2027, with a specialisation in statistical learning and AI.
+
+On my own initiative I built and deployed a multi-agent assistant that answers questions about Swedish listed companies. A supervisor sends each question to agents that call search and SQL tools, and an answer that cites no retrieved source is replaced by a refusal in code. To check that the agent team was worth it, I wrote evals on labelled questions, where the team answered 25 of 25 answerable questions against 18 for one agent alone. A new version goes live only if the retrieval evaluation passes.
+
+During four years at Partille Municipality's finance office I found out what colleagues needed and built it, such as Power BI reports that the departments used in their budget planning. At the startup firm Himode I fine-tuned open LLMs and presented the results weekly to the team and to the founder.
+
+My cloud work so far is on Google Cloud rather than Azure, and I look forward to building in Copilot Studio and Azure AI Foundry. I live in Gothenburg, can start in February 2027 and would be glad to tell you more in an interview.
+
+Kind regards,
+
+Douglas Fernstedt
+
+\end{document}

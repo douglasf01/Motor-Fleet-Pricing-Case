@@ -1,0 +1,22 @@
+% Facts checked 2026-12-10 against new_repos/Swedish-Disclosure-RAG (commit 3ddeab3): README (agents, sources,
+% evaluation tables, deploy, limits), .github/workflows/deploy.yml (tests and the retrieval evaluation with
+% --min-hit-rate run before build and deploy), pytest --collect-only (73 tests; the pool says 69, counted before
+% commit 3ddeab3). The ingestion fix is commit 6021b4d (job restarts the service and waits for the new indexes),
+% the warm instance commit f020ebb, the answer diagram commit f4ed7dd. Service accounts and keyless deploys from
+% infra/*.tf (checked for the FMV and Sandvik CVs). Note: deploys through GitHub Actions have not run yet (README).
+\cvproject{Multi-Agent RAG over Swedish Company Disclosures}{Python, LangGraph, Gemini, FastAPI, Terraform}{Swedish-Disclosure-RAG}{https://github.com/douglasf01/Swedish-Disclosure-RAG}{2026}
+\begin{cvitems}
+  \item Designed, built and deployed an assistant that answers questions about Nasdaq Stockholm
+        companies. A supervisor sends each question to the specialist agents it needs, which call search and SQL tools
+        in parallel within five rounds of tool calls, and a judge agent merges their findings with sources.
+  \item Ingests press releases, report PDFs and insider trades from two sources twice every weekday, with hybrid
+        retrieval (E5 embeddings and BM25 with rank fusion) over 3,045 press releases and 682 report PDFs.
+  \item Guardrails in code, not in prompts: an answer that cites no retrieved source is replaced by a refusal, no agent
+        sees data published after the question's date, and the SQL tool runs one read-only SELECT on one view.
+  \item Evaluated on labelled questions: the agent team answered 25 of 25 answerable and refused 6 of 7 unanswerable,
+        against 18 of 25 for one agent alone, with no date leaks. A deploy goes ahead only if the retrieval evaluation passes.
+  \item Fixed what broke in production: new data did not reach search until a restart, so the ingestion job now starts
+        a new revision and waits until it has loaded the new indexes, and one instance is kept warm after cold starts.
+  \item Each part runs under its own service account with only the access it needs, and GitHub Actions deploys without
+        stored keys. Structured logs feed a dashboard of latency, tokens and cost, and CI runs 73 tests.
+\end{cvitems}

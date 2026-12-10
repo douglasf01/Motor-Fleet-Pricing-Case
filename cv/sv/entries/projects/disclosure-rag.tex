@@ -5,9 +5,11 @@
         specialistagenter som behövs.
         Två av dem använder hybridsökning i text och den tredje skriver SQL. En sista agent sammanställer deras
         resultat till ett svar med källhänvisningar.
+  \item Under varje svar ritar webbgränssnittet ett klickbart diagram över de agenter som anropades. Där syns frågan
+        som varje agent fick, dess sökningar eller SQL-frågor med resultat samt tid och antal tokens för varje steg.
   \item Koden garanterar att varje påstående hänvisar till en hämtad källa samt att ingen agent ser något som har
-        publicerats efter frågans datum. På 32 testfrågor med facit besvarade systemet 24 av de 25 som går att besvara.
+        publicerats efter frågans datum. På 32 testfrågor med facit besvarade systemet alla 25 som går att besvara.
         Inget svar byggde på senare information.
-  \item Systemet körs som molntjänst på Google Cloud Run med schemalagd datainsamling, BigQuery och infrastruktur
-        som är definierad i Terraform. Vid varje kodändring körs 58 enhetstester automatiskt.
+  \item Systemet körs som molntjänst på Google Cloud Run med datainsamling två gånger varje vardag, BigQuery och
+        infrastruktur som är definierad i Terraform. Vid varje kodändring körs 69 enhetstester automatiskt.
 \end{cvitems}

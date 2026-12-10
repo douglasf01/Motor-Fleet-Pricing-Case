@@ -1,0 +1,13 @@
+To: isabelle.perry1@tatatechnologies.com
+Subject: Application: Applied AI Engineer (Platsbanken 31838395)
+Attachments: CV_Douglas_Fernstedt.pdf, Cover_Letter_Douglas_Fernstedt.pdf
+
+Hi Isabelle,
+
+I am applying for the Applied AI Engineer role in the Engineering AI team in Gothenburg. My CV and cover letter are attached.
+
+In short: I finish my master's in mathematical statistics at the University of Gothenburg in January 2027, and I have built and deployed a multi-agent RAG assistant with tool calling, guardrails and evals. I live in Gothenburg and can start in February 2027.
+
+Kind regards,
+Douglas Fernstedt
++46 76 027 99 59

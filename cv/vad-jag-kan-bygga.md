@@ -53,10 +53,15 @@ produktion och fysiskt arbete.
 
 - En koordinerande agent, specialistagenter för hybridsökning eller SQL samt en sista agent som skriver svaret med
   källor (LangGraph, Gemini via Vertex AI).
+- Ett klickbart diagram under varje svar som visar vilka agenter som anropades, vilken fråga var och en fick, deras
+  sökningar eller SQL-frågor med resultat samt tid och antal tokens per steg. Diagrammet ritas utifrån API-svaret,
+  så det kostar inga extra modellanrop.
 - Säkerhetsregler i koden: ett svar utan källa blir ett besked om att frågan inte går att besvara och agenten som
   skriver SQL får bara läsa från en enda vy.
-- En FastAPI-tjänst som container på Google Cloud Run med Terraform, schemalagd datainsamling, BigQuery, loggning av
-  svarstid och kostnad samt 58 tester i GitHub Actions.
+- En FastAPI-tjänst som container på Google Cloud Run med Terraform, datainsamling två gånger varje vardag, BigQuery,
+  loggning av svarstid och kostnad samt 69 tester i GitHub Actions.
+- När datainsamlingen har publicerat nya sökindex startar jobbet en ny version av tjänsten och väntar tills den har
+  laddat dem, medan den gamla versionen fortsätter att svara på frågor.
 - Utvärderad på 32 testfrågor med facit, där agentteamet besvarade 25 av 25 mot 18 för en ensam agent.
 
 ### MCP-server för försändelser (DB-Schenker-Shipment-MCP-Server)
