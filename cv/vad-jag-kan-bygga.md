@@ -78,7 +78,7 @@ produktion och fysiskt arbete.
 
 - En spårare med Kalmanfilter och transformermodeller som skiljer drönare från störningar (AUC 0,92 per rapport).
 - En egen modell som korrigerar varje radars positionsfel, där medianfelet minskar från 30–49 m till 10–20 m.
-- Plats 15 av 79 deltagare, resultaten är inte klara.
+- Plats 26 av 101 deltagare, resultaten är inte klara.
 
 ### TabPFN och TabICL mot KNN (TabPFN-TabICL-vs-KNN)
 

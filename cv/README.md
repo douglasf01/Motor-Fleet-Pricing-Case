@@ -23,9 +23,9 @@ Needs `latexmk` and `pdflatex` (TeX Live with `XCharter` and `fontawesome5`), an
 | `entries/experience/` | One file per job. |
 | `entries/education/` | One file per degree, plus the master's thesis. |
 | `entries/projects/` | One file per project. |
+| `entries/certifications/` | One file per certificate. |
 | `applications/` | One folder per job applied to, plus `tracker.csv`. |
 | `apply.py` | Creates, builds and tracks applications. |
-| `linkedin.md` | Copy-paste text for the LinkedIn profile. |
 | `vad-jag-kan-bygga.md` | In Swedish: what each job and project shows Douglas can build, for form answers and interviews. |
 
 ## Applications
